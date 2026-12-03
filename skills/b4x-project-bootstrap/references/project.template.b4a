@@ -1,38 +1,28 @@
-﻿Build1=Default,com.example.myapp
+Build1=Default,com.example.myapp
 Group=Default Group
-Library1=ac_leafletview
-Library10=geocoder
-Library11=gps
-Library12=ime
-Library13=javaobject
-Library14=json
-Library15=mediachooser
-Library16=okhttp
-Library17=okhttputils2
-Library18=pdfium
-Library19=reflection
-Library2=ac_nativedialogs
-Library20=runtimepermissions
-Library21=shinebutton
-Library22=simplemediamanager
-Library23=sql
-Library24=stringutils
-Library25=xcustomlistview
-Library26=xui
-Library27=xui views
-Library28=b4xbitmapeffects
-Library29=b4xdaisyuikit
-Library3=b4xpages
-Library4=bitmapcreator
-Library5=contentresolver
-Library6=core
-Library7=dateutils
-Library8=fileprovider
-Library9=fusedlocationprovider
-ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="5" android:targetSdkVersion="35"/>~\n~<uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION" />~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~SetApplicationAttribute(android:debuggable, "true")~\n~SetApplicationAttribute(android:theme, "@style/LightTheme")~\n~CreateResource(values, theme.xml,~\n~<resources>~\n~    <style~\n~        name="LightTheme" parent="@android:style/Theme.Material.Light">~\n~       <item name="android:actionMenuTextAppearance">@style/LowerCaseMenu</item>~\n~       <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>~\n~    </style>~\n~     <style name="LowerCaseMenu" parent="android:TextAppearance.Material.Widget.ActionBar.Menu">~\n~        <item name="android:textAllCaps">false</item>~\n~    </style>~\n~</resources>~\n~)~\n~'End of default text.~\n~SetActivityAttribute(Main, android:windowSoftInputMode, adjustResize|stateHidden)~\n~AddPermission(android.permission.CAMERA)~\n~AddApplicationText(~\n~  <provider~\n~  android:name="android.support.v4.content.FileProvider"~\n~  android:authorities="$PACKAGE$.provider"~\n~  android:exported="false"~\n~  android:grantUriPermissions="true">~\n~  <meta-data~\n~  android:name="android.support.FILE_PROVIDER_PATHS"~\n~  android:resource="@xml/provider_paths"/>~\n~  </provider>~\n~)~\n~CreateResource(xml, provider_paths,~\n~   <files-path name="name" path="shared" />~\n~)~\n~AddPermission(android.permission.RECORD_AUDIO)~\n~AddManifestText(<uses-permission~\n~    android:name="android.permission.WRITE_EXTERNAL_STORAGE"~\n~    android:maxSdkVersion="19" />~\n~)~\n~CreateResourceFromFile(Macro, Core.NetworkClearText)~\n~AddPermission(android.permission.FOREGROUND_SERVICE)~\n~SetServiceAttribute(KeepRunningService, android:foregroundServiceType, shortService)~\n~AddPermission(android.permission.ACCESS_FINE_LOCATION)~\n~AddPermission(android.permission.ACCESS_COARSE_LOCATION)~\n~AddApplicationText(<meta-data~\n~    android:name="com.google.android.gms.version"~\n~    android:value="@integer/google_play_services_version" />)
+Library1=b4xdaisyuikit
+Library2=b4xpages
+Library3=bitmapcreator
+Library4=contentresolver
+Library5=core
+Library6=dateutils
+Library7=fileprovider
+Library8=ime
+Library9=javaobject
+Library10=json
+Library11=okhttp
+Library12=okhttputils2
+Library13=reflection
+Library14=runtimepermissions
+Library15=sql
+Library16=stringutils
+Library17=xcustomlistview
+Library18=xui
+Library19=xui views
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="21" android:targetSdkVersion="36"/>~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~SetApplicationAttribute(android:theme, "@style/LightTheme")~\n~CreateResource(values, theme.xml,~\n~<resources>~\n~    <style~\n~        name="LightTheme" parent="@android:style/Theme.Material.Light">~\n~       <item name="android:actionMenuTextAppearance">@style/LowerCaseMenu</item>~\n~    </style>~\n~     <style name="LowerCaseMenu" parent="android:TextAppearance.Material.Widget.ActionBar.Menu">~\n~        <item name="android:textAllCaps">false</item>~\n~    </style>~\n~</resources>~\n~)~\n~'End of default text.~\n~SetActivityAttribute(Main, android:windowSoftInputMode, adjustResize|stateHidden)~\n~AddApplicationText(~\n~  <provider~\n~  android:name="android.support.v4.content.FileProvider"~\n~  android:authorities="$PACKAGE$.provider"~\n~  android:exported="false"~\n~  android:grantUriPermissions="true">~\n~  <meta-data~\n~  android:name="android.support.FILE_PROVIDER_PATHS"~\n~  android:resource="@xml/provider_paths"/>~\n~  </provider>~\n~)~\n~CreateResource(xml, provider_paths,~\n~   <files-path name="name" path="shared" />~\n~)
 Module1=B4XMainPage
 NumberOfFiles=0
-NumberOfLibraries=29
+NumberOfLibraries=19
 NumberOfModules=1
 Version=13.7
 @EndOfDesignText@
@@ -64,11 +54,14 @@ Version=13.7
 '#AdditionalJar: yoga-3.2.1-release.aar
 '#AdditionalJar: soloader-0.10.5.aar
 '#AdditionalJar: nativeloader-0.10.5.jar
-'getting gps location
-#AdditionalJar: com.android.support:support-v4
-#AdditionalJar: com.google.android.gms:play-services-location
-#AdditionalJar: android-pdf-viewer.aar
-#AdditionalJar: Pdfium.androidx.aar
+' Optional third-party #AdditionalJar directives (uncomment only if the feature requires them):
+' For SithasoMPACharts (also add LibraryN=sithasompacharts and bump NumberOfLibraries):
+' #AdditionalJar: mpChartLib
+' #AdditionalJar: kotlin-stdlib-2.0.21
+' #AdditionalJar: com.android.support:support-v4
+' #AdditionalJar: com.google.android.gms:play-services-location
+' #AdditionalJar: android-pdf-viewer.aar
+' #AdditionalJar: Pdfium.androidx.aar
 
 'Download URLs:
 'Yoga AAR:

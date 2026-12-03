@@ -146,11 +146,11 @@ End Sub
 
 Private Sub B4XPage_Created(Root1 As B4XView)
     Root = Root1
-    Root.Color = xui.Color_White
     Root.RemoveAllViews
 
     ' 1. Inset PageScroll between navbar (top) and dock (bottom), sent to back
     pageScroll.Initialize(Me, "pageScroll")
+    pageScroll.BackgroundVariant = "base-100"
     pageScroll.AddToParent(Root, 0, NAVBAR_H, Root.Width, Root.Height - NAVBAR_H - DOCK_H)
     pageScroll.SendToBack
     pnlHost = pageScroll.Panel

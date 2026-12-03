@@ -100,14 +100,14 @@ Consider loading, populated, empty, and error for each relevant data source or o
 
 ## 5. Screen Design Direction
 
-Complete this short direction before selecting components. Record it in the screen contract so implementation and screenshot review share the same intent.
+Complete this direction before selecting components. For a new app, sketch three distinct visual routes grounded in its product and audience; vary composition, material, imagery, type, or interaction, not just colors. Choose one and record the decision in the screen contract. For a bounded screen in an established app, inherit its approved route unless the request calls for a redesign.
 
-1. **Relationship to the existing system**: Inherit, extend, or replace? Name the screen or app visual system being carried forward. Preserve it by default; replacement requires a redesign request or an approved change.
-2. **User and operating context**: What is the user's primary task, how often do they do it, and where or how will they use this screen?
-3. **Visual character**: Describe the intended feel and one distinctive visual idea that supports the product and task. Avoid generic category styling and decorative ideas that compete with the task.
-4. **Hierarchy and density**: State the primary information/action, supporting content, density level, and thumb-zone versus top-context placement.
-5. **Native visual system**: Map semantic color roles, available typography, spacing, and surface treatments to supported B4XDaisyUIKit tokens and demonstrated components. Do not invent fonts, component members, or theme APIs.
-6. **Interaction and states**: Describe relevant feedback or motion and how the states this screen can actually reach retain the same hierarchy and visual character. Use loading, populated, empty, error, and confirmation as applicable; do not invent unreachable states.
-7. **Guardrails and review**: Name what must remain consistent and what to avoid. Write one or more observable screenshot criteria that show whether the direction was achieved.
+1. **Product and user**: What is the user's primary task, how often do they do it, and where or how will they use this screen?
+2. **Chosen visual route**: State the visual thesis, three concrete character traits, and the composition/material/image/type choices that make them visible. Name the hero moment, a memorable first-view element or interaction that expresses product value or makes a meaningful task satisfying.
+3. **Relationship to the existing system**: Inherit, extend, or replace? Name the screen or app visual system being carried forward. Preserve it by default; replacement requires a redesign request or approved change.
+4. **Hierarchy and density**: State the focal point, primary information/action, supporting content, density level, and thumb-zone versus top-context placement. Use contrast in scale, color, shape, imagery, or surface deliberately; do not make every element equally prominent.
+5. **Native visual system**: Map semantic color roles, available typography, spacing, and surface treatments to supported B4XDaisyUIKit tokens and demonstrated components. Use coordinated colors and expressive treatments when they serve the selected route. Do not invent fonts, component members, or theme APIs.
+6. **Interaction and states**: Describe what motion communicates (cause/effect, focus, orientation, or continuity), the signature interaction if one exists, and how reachable states retain the same hierarchy and character. Keep decorative motion restrained and ensure essential meaning remains without it. Cover loading, populated, empty, error, and confirmation only when applicable.
+7. **Guardrails and review**: Name what must remain consistent and what would undermine this route. Write observable screenshot criteria for task clarity, visual character, and the hero moment.
 
 If the request or existing app already settles these choices, carry them through without asking the user to choose an aesthetic. Ask only when a missing product, brand, or usage fact would materially change the direction. Accessibility, B4X platform conventions, approved product requirements, and verified component APIs remain binding constraints.

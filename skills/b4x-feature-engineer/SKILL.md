@@ -54,5 +54,5 @@ Skip this pass for greenfield work already governed by the application plan and 
 9. Add failure detection, user recovery, and appropriate logging.
 10. Run acceptance, static verification, build, runtime, and regression checks required by the risk.
 
-Use [feature-implementation-checklist.md](../b4x-orchestrator/skills/b4x-feature-engineer/references/feature-implementation-checklist.md) and [state-machine.template.md](../b4x-orchestrator/skills/b4x-feature-engineer/references/state-machine.template.md). Maintain traceability in the form `REQ → FEATURE → RULE → SCREEN → COMPONENT → CODE → TEST`.
+Use [feature-implementation-checklist.md](references/feature-implementation-checklist.md) and [state-machine.template.md](references/state-machine.template.md). Maintain traceability in the form `REQ → FEATURE → RULE → SCREEN → COMPONENT → CODE → TEST`.
 

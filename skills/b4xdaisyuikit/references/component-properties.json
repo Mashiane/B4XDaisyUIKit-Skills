@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-07 01:17 UTC",
+  "generated": "2026-12-02 13:37 UTC",
   "components": {
     "B4XDaisyAccordion": {
       "designer": [
@@ -3581,6 +3581,81 @@
       ],
       "types": []
     },
+    "B4XDaisyColumn": {
+      "designer": [
+        {
+          "key": "Spacing",
+          "displayName": "Item Spacing",
+          "type": "Int",
+          "default": "12",
+          "list": "",
+          "description": "Vertical spacing between child elements in dip."
+        },
+        {
+          "key": "PaddingLeft",
+          "displayName": "Padding Left",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Left padding in dip."
+        },
+        {
+          "key": "PaddingTop",
+          "displayName": "Padding Top",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Top padding in dip."
+        },
+        {
+          "key": "PaddingRight",
+          "displayName": "Padding Right",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Right padding in dip."
+        },
+        {
+          "key": "PaddingBottom",
+          "displayName": "Padding Bottom",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Bottom padding in dip."
+        },
+        {
+          "key": "HorizontalAlignment",
+          "displayName": "Horizontal Alignment",
+          "type": "String",
+          "default": "Start",
+          "list": "Start|Center|End",
+          "description": "Horizontal gravity alignment."
+        },
+        {
+          "key": "VerticalAlignment",
+          "displayName": "Vertical Alignment",
+          "type": "String",
+          "default": "Top",
+          "list": "Top|Center|Bottom",
+          "description": "Vertical gravity alignment."
+        },
+        {
+          "key": "BackgroundColor",
+          "displayName": "Background Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Background color."
+        }
+      ],
+      "fields": [
+        {
+          "name": "mBase",
+          "type": "B4XView"
+        }
+      ],
+      "types": []
+    },
     "B4XDaisyCountdown": {
       "designer": [
         {
@@ -5585,7 +5660,12 @@
           "description": "Adds a red star * to the Legend/Label when LabelAbove = True"
         }
       ],
-      "fields": [],
+      "fields": [
+        {
+          "name": "mBase",
+          "type": "B4XView"
+        }
+      ],
       "types": []
     },
     "B4XDaisyFileHandler": {
@@ -5979,6 +6059,14 @@
           "default": "300",
           "list": "",
           "description": "Layout transition duration in milliseconds (0 to disable)."
+        },
+        {
+          "key": "LabelAbove",
+          "displayName": "Label Above",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Optional label text displayed above the filter."
         },
         {
           "key": "Width",
@@ -7335,7 +7423,424 @@
       "types": []
     },
     "B4XDaisyInput": {
-      "designer": [],
+      "designer": [
+        {
+          "key": "Variant",
+          "displayName": "Variant",
+          "type": "String",
+          "default": "none",
+          "list": "none|ghost|neutral|primary|secondary|accent|info|success|warning|error",
+          "description": "DaisyUI color variant applied To border color."
+        },
+        {
+          "key": "Size",
+          "displayName": "Size",
+          "type": "String",
+          "default": "md",
+          "list": "md|lg|xl",
+          "description": "DaisyUI size variant controlling height And font-size."
+        },
+        {
+          "key": "Text",
+          "displayName": "Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Current input text value."
+        },
+        {
+          "key": "Placeholder",
+          "displayName": "Placeholder",
+          "type": "String",
+          "default": "Type here",
+          "list": "",
+          "description": "Placeholder text shown inside the input when empty."
+        },
+        {
+          "key": "HintText",
+          "displayName": "Hint Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Helper text displayed below the input (maps To CSS .label standalone pattern)."
+        },
+        {
+          "key": "ErrorText",
+          "displayName": "Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Text displayed below the input when in the error validation state."
+        },
+        {
+          "key": "RequiredErrorText",
+          "displayName": "Required Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Error text shown when the required field is empty."
+        },
+        {
+          "key": "MinLengthErrorText",
+          "displayName": "Min Length Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Error text shown when the input is shorter than Min Length."
+        },
+        {
+          "key": "MaxLengthErrorText",
+          "displayName": "Max Length Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Error text shown when the input exceeds Max Length."
+        },
+        {
+          "key": "PatternErrorText",
+          "displayName": "Pattern Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Error text shown when the Validation Pattern does not match."
+        },
+        {
+          "key": "LabelAbove",
+          "displayName": "Label",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Label text. When FloatingLabel=True this becomes the floating label; otherwise shown above the input."
+        },
+        {
+          "key": "InputType",
+          "displayName": "Input Type",
+          "type": "String",
+          "default": "text",
+          "list": "text|number|decimal|phone|email|url|password|date|time|datetime|stepper|search|color",
+          "description": "Keyboard input Type For the native EditText."
+        },
+        {
+          "key": "DateFormat",
+          "displayName": "Date Format",
+          "type": "String",
+          "default": "yyyy-MM-dd",
+          "list": "",
+          "description": "Date format string for date picker (e.g. yyyy-MM-dd, dd/MM/yyyy)."
+        },
+        {
+          "key": "TimeFormat",
+          "displayName": "Time Format",
+          "type": "String",
+          "default": "HH:mm",
+          "list": "",
+          "description": "Time format string for time picker (e.g. HH:mm, hh:mm a)."
+        },
+        {
+          "key": "Is24Hours",
+          "displayName": "Is 24 Hours",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Use 24-hour format for time picker."
+        },
+        {
+          "key": "MinValue",
+          "displayName": "Min Value",
+          "type": "String",
+          "default": "0",
+          "list": "",
+          "description": "Minimum value for stepper input type."
+        },
+        {
+          "key": "MaxValue",
+          "displayName": "Max Value",
+          "type": "String",
+          "default": "100",
+          "list": "",
+          "description": "Maximum value for stepper input type."
+        },
+        {
+          "key": "StepValue",
+          "displayName": "Step Value",
+          "type": "String",
+          "default": "1",
+          "list": "",
+          "description": "Increment/decrement amount for stepper input type."
+        },
+        {
+          "key": "PasswordChar",
+          "displayName": "Password Character",
+          "type": "String",
+          "default": "*",
+          "list": "",
+          "description": "Character to use for password masking. Defaults to * (asterisk)."
+        },
+        {
+          "key": "IconLeft",
+          "displayName": "Icon Left",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Left-side SVG icon asset filename."
+        },
+        {
+          "key": "IconRight",
+          "displayName": "Icon Right",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Right-side SVG icon asset filename."
+        },
+        {
+          "key": "LabelLeft",
+          "displayName": "Label Left",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Left-side text label inside input."
+        },
+        {
+          "key": "LabelRight",
+          "displayName": "Label Right",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Right-side text label inside input."
+        },
+        {
+          "key": "FloatingLabel",
+          "displayName": "Floating Label",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "If True the label floats between placeholder and above-input positions."
+        },
+        {
+          "key": "Required",
+          "displayName": "Required",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Whether this field is required."
+        },
+        {
+          "key": "ValidationPattern",
+          "displayName": "Validation Pattern",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Regular expression pattern For validation."
+        },
+        {
+          "key": "MinLength",
+          "displayName": "Min Length",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Minimum character count."
+        },
+        {
+          "key": "MaxLength",
+          "displayName": "Max Length",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Maximum character count."
+        },
+        {
+          "key": "Radius",
+          "displayName": "Corner Radius",
+          "type": "String",
+          "default": "theme",
+          "list": "theme|rounded-none|rounded-sm|rounded|rounded-md|rounded-lg|rounded-xl|rounded-2xl|rounded-3xl|rounded-full",
+          "description": "Corner radius token."
+        },
+        {
+          "key": "Enabled",
+          "displayName": "Enabled",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Whether the input is enabled."
+        },
+        {
+          "key": "SingleLine",
+          "displayName": "Single Line",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Restrict input To a single line."
+        },
+        {
+          "key": "Visible",
+          "displayName": "Visible",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Controls view visibility."
+        },
+        {
+          "key": "BackgroundColor",
+          "displayName": "Background Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Override background color."
+        },
+        {
+          "key": "TextColor",
+          "displayName": "Text Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Override text color."
+        },
+        {
+          "key": "PlaceholderColor",
+          "displayName": "Placeholder Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Override placeholder color."
+        },
+        {
+          "key": "Padding",
+          "displayName": "Padding",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Tailwind spacing utility."
+        },
+        {
+          "key": "Shadow",
+          "displayName": "Shadow",
+          "type": "String",
+          "default": "none",
+          "list": "none|xs|sm|md|lg|xl|2xl",
+          "description": "Elevation shadow level."
+        },
+        {
+          "key": "ImeOptions",
+          "displayName": "IME Options",
+          "type": "String",
+          "default": "normal",
+          "list": "normal|actionNext|actionGo|actionSearch|actionSend|actionDone|actionNone",
+          "description": "Keyboard action button (IME options) For the native EditText."
+        },
+        {
+          "key": "SearchIcon",
+          "displayName": "Search Icon",
+          "type": "String",
+          "default": "magnifying-glass-solid.svg",
+          "list": "",
+          "description": "Leading search icon asset (used when InputType = search and IconLeft is empty)."
+        },
+        {
+          "key": "ClearIcon",
+          "displayName": "Clear Icon",
+          "type": "String",
+          "default": "xmark-solid.svg",
+          "list": "",
+          "description": "Trailing clear button icon asset (used when InputType = search)."
+        },
+        {
+          "key": "ShowClearButton",
+          "displayName": "Show Clear Button",
+          "type": "String",
+          "default": "always",
+          "list": "never|focus|always",
+          "description": "When to show the search clear button (InputType = search)."
+        },
+        {
+          "key": "Gravity",
+          "displayName": "Text Gravity",
+          "type": "String",
+          "default": "LEFT",
+          "list": "LEFT|CENTER|RIGHT",
+          "description": "Horizontal text alignment within the input."
+        },
+        {
+          "key": "Typeface",
+          "displayName": "Typeface",
+          "type": "String",
+          "default": "DEFAULT",
+          "list": "DEFAULT|DEFAULT_BOLD|MONOSPACE|SANS_SERIF|SERIF",
+          "description": "Font family For the input text."
+        },
+        {
+          "key": "MaxLines",
+          "displayName": "Max Lines",
+          "type": "Int",
+          "default": "1",
+          "list": "",
+          "description": "Maximum visible lines (set > 1 For multiline input)."
+        },
+        {
+          "key": "MinLines",
+          "displayName": "Min Lines",
+          "type": "Int",
+          "default": "1",
+          "list": "",
+          "description": "Minimum visible lines For multiline input."
+        },
+        {
+          "key": "AllCaps",
+          "displayName": "All Caps",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Force all input text To uppercase."
+        },
+        {
+          "key": "ReadOnly",
+          "displayName": "Read Only",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Makes the input read-only (selectable but Not editable)."
+        },
+        {
+          "key": "CursorVisible",
+          "displayName": "Cursor Visible",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Whether the text cursor is visible."
+        },
+        {
+          "key": "LetterSpacing",
+          "displayName": "Letter Spacing",
+          "type": "Float",
+          "default": "0",
+          "list": "",
+          "description": "Extra spacing between characters (em units, 0 = normal)."
+        },
+        {
+          "key": "Alpha",
+          "displayName": "Alpha",
+          "type": "Float",
+          "default": "1.0",
+          "list": "",
+          "description": "View opacity from 0 (invisible) To 1 (fully opaque)."
+        },
+        {
+          "key": "AutoHeight",
+          "displayName": "Auto Height",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Auto-grow height based on text lines (multiline only)."
+        },
+        {
+          "key": "NoAutoFill",
+          "displayName": "No Autofill",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Prevent Android autofill service and yellow background highlight overlay."
+        }
+      ],
       "fields": [
         {
           "name": "mBase",
@@ -10200,6 +10705,196 @@
       ],
       "types": []
     },
+    "B4XDaisyRow": {
+      "designer": [
+        {
+          "key": "Spacing",
+          "displayName": "Item Spacing",
+          "type": "Int",
+          "default": "12",
+          "list": "",
+          "description": "Horizontal spacing between child elements in dip."
+        },
+        {
+          "key": "PaddingLeft",
+          "displayName": "Padding Left",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Left padding in dip."
+        },
+        {
+          "key": "PaddingTop",
+          "displayName": "Padding Top",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Top padding in dip."
+        },
+        {
+          "key": "PaddingRight",
+          "displayName": "Padding Right",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Right padding in dip."
+        },
+        {
+          "key": "PaddingBottom",
+          "displayName": "Padding Bottom",
+          "type": "Int",
+          "default": "0",
+          "list": "",
+          "description": "Bottom padding in dip."
+        },
+        {
+          "key": "HorizontalAlignment",
+          "displayName": "Horizontal Alignment",
+          "type": "String",
+          "default": "Start",
+          "list": "Start|Center|End",
+          "description": "Horizontal gravity alignment."
+        },
+        {
+          "key": "VerticalAlignment",
+          "displayName": "Vertical Alignment",
+          "type": "String",
+          "default": "Center",
+          "list": "Top|Center|Bottom",
+          "description": "Vertical gravity alignment."
+        },
+        {
+          "key": "BackgroundColor",
+          "displayName": "Background Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Background color."
+        },
+        {
+          "key": "WeightSum",
+          "displayName": "Weight Sum",
+          "type": "Float",
+          "default": "-1",
+          "list": "",
+          "description": "Optional total weight sum (-1 = automatic)."
+        }
+      ],
+      "fields": [
+        {
+          "name": "mBase",
+          "type": "B4XView"
+        }
+      ],
+      "types": []
+    },
+    "B4XDaisyScaffold": {
+      "designer": [
+        {
+          "key": "NavbarHeight",
+          "displayName": "Navbar Height",
+          "type": "Int",
+          "default": "56",
+          "list": "",
+          "description": "Top navbar height in dip."
+        },
+        {
+          "key": "HasNavbar",
+          "displayName": "Has Navbar",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Show top navbar."
+        },
+        {
+          "key": "Title",
+          "displayName": "Title",
+          "type": "String",
+          "default": "Title",
+          "list": "",
+          "description": "Top navbar title."
+        },
+        {
+          "key": "Variant",
+          "displayName": "Variant",
+          "type": "String",
+          "default": "base-100",
+          "list": "base-100|neutral|primary|secondary|accent|info|success|warning|error",
+          "description": "Navbar color variant."
+        },
+        {
+          "key": "WithBackNavigation",
+          "displayName": "Back Navigation",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Show back navigation button."
+        },
+        {
+          "key": "BottomBarHeight",
+          "displayName": "Bottom Bar Height",
+          "type": "Int",
+          "default": "64",
+          "list": "",
+          "description": "Bottom dock / bar height in dip."
+        },
+        {
+          "key": "HasBottomBar",
+          "displayName": "Has Bottom Bar",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Show bottom dock / bar."
+        },
+        {
+          "key": "HasFab",
+          "displayName": "Has FAB",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Show floating action button."
+        },
+        {
+          "key": "FabSize",
+          "displayName": "FAB Size",
+          "type": "Int",
+          "default": "56",
+          "list": "",
+          "description": "Floating action button size in dip."
+        },
+        {
+          "key": "FabMargin",
+          "displayName": "FAB Margin",
+          "type": "Int",
+          "default": "16",
+          "list": "",
+          "description": "Floating action button margin from corner in dip."
+        },
+        {
+          "key": "BodyPadding",
+          "displayName": "Body Padding",
+          "type": "Int",
+          "default": "16",
+          "list": "",
+          "description": "Padding around scrollable body column in dip."
+        },
+        {
+          "key": "BodySpacing",
+          "displayName": "Body Spacing",
+          "type": "Int",
+          "default": "12",
+          "list": "",
+          "description": "Vertical spacing between body elements in dip."
+        }
+      ],
+      "fields": [
+        {
+          "name": "mBase",
+          "type": "B4XView"
+        }
+      ],
+      "types": []
+    },
     "B4XDaisySegment": {
       "designer": [
         {
@@ -10346,7 +11041,136 @@
       ]
     },
     "B4XDaisySelect": {
-      "designer": [],
+      "designer": [
+        {
+          "key": "Variant",
+          "displayName": "Variant",
+          "type": "String",
+          "default": "none",
+          "list": "none|ghost|neutral|primary|secondary|accent|info|success|warning|error",
+          "description": "DaisyUI color variant applied to border and focus outline."
+        },
+        {
+          "key": "Size",
+          "displayName": "Size",
+          "type": "String",
+          "default": "md",
+          "list": "md|lg|xl",
+          "description": "DaisyUI size variant controlling height and font-size."
+        },
+        {
+          "key": "Placeholder",
+          "displayName": "Placeholder",
+          "type": "String",
+          "default": "Pick an option",
+          "list": "",
+          "description": "Placeholder text shown when no item is selected."
+        },
+        {
+          "key": "LabelAbove",
+          "displayName": "Label Above",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Optional label text displayed above the select trigger."
+        },
+        {
+          "key": "HintText",
+          "displayName": "Hint Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Helper text displayed below the select trigger."
+        },
+        {
+          "key": "Required",
+          "displayName": "Required",
+          "type": "Boolean",
+          "default": "False",
+          "list": "",
+          "description": "Whether an option must be selected."
+        },
+        {
+          "key": "ErrorText",
+          "displayName": "Error Text",
+          "type": "String",
+          "default": "",
+          "list": "",
+          "description": "Error text displayed below the select when validation fails."
+        },
+        {
+          "key": "Radius",
+          "displayName": "Corner Radius",
+          "type": "String",
+          "default": "theme",
+          "list": "theme|rounded-none|rounded-sm|rounded|rounded-md|rounded-lg|rounded-xl|rounded-2xl|rounded-3xl|rounded-full",
+          "description": "Corner radius token for the select trigger."
+        },
+        {
+          "key": "Enabled",
+          "displayName": "Enabled",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Whether the select is enabled."
+        },
+        {
+          "key": "Visible",
+          "displayName": "Visible",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Controls view visibility."
+        },
+        {
+          "key": "BackgroundColor",
+          "displayName": "Background Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Override background color for the trigger."
+        },
+        {
+          "key": "TextColor",
+          "displayName": "Text Color",
+          "type": "Color",
+          "default": "0x00000000",
+          "list": "",
+          "description": "Override text color for the selected value."
+        },
+        {
+          "key": "Shadow",
+          "displayName": "Shadow",
+          "type": "String",
+          "default": "none",
+          "list": "none|xs|sm|md|lg|xl|2xl",
+          "description": "Elevation shadow level for the trigger."
+        },
+        {
+          "key": "Alpha",
+          "displayName": "Alpha",
+          "type": "Float",
+          "default": "1.0",
+          "list": "",
+          "description": "View opacity from 0 (invisible) to 1 (fully opaque)."
+        },
+        {
+          "key": "MaxDropdownRows",
+          "displayName": "Max Dropdown Rows",
+          "type": "Int",
+          "default": "5",
+          "list": "",
+          "description": "Maximum number of visible rows in the dropdown before scrolling."
+        },
+        {
+          "key": "ActiveColor",
+          "displayName": "Active Color",
+          "type": "String",
+          "default": "none",
+          "list": "none|neutral|primary|secondary|accent|info|success|warning|error",
+          "description": "Variant applied to the background and content color of the selected item in the dropdown. none = follow Variant."
+        }
+      ],
       "fields": [
         {
           "name": "mBase",
@@ -13701,7 +14525,12 @@
           "description": "Automatically grow/shrink height to fit content panel children."
         }
       ],
-      "fields": [],
+      "fields": [
+        {
+          "name": "mBase",
+          "type": "B4XView"
+        }
+      ],
       "types": []
     }
   }

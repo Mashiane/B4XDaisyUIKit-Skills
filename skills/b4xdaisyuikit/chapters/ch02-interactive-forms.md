@@ -34,11 +34,11 @@ End Sub
 
 Private Sub B4XPage_Created(Root1 As B4XView)
     Root = Root1
-    Root.Color = xui.Color_White
     Root.RemoveAllViews
     
     ' Initialize standard scrolling parent
     pageScroll.Initialize(Me, "pageScroll")
+    pageScroll.BackgroundVariant = "base-100"
     pageScroll.AddToParent(Root, 0, 0, Root.Width, Root.Height)
     pnlHost = pageScroll.Panel
     

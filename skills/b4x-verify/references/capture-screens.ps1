@@ -7,7 +7,8 @@
     review can run on what the user actually sees, not the source.
 
     Auto path: use adb to screencap the currently-connected device/emulator,
-    pull the PNG to <AppFolder>/ux-review/screens/<Label>-<n>.png.
+    pull the PNG to <AppFolder>/ux-review/screens/<Label>-<n>.png, and bind
+    SHA-256 hashes of source + PNGs into <AppFolder>/ux-review/visual-evidence.json.
     Fallback path: if no device is attached, print a clear message and
     leave it to the user to drop PNGs into <AppFolder>/ux-review/screens/.
 
@@ -39,6 +40,10 @@
 .PARAMETER DeviceId
     Optional adb -s device id. If omitted, the first device is used.
 
+.PARAMETER VerifyReceipt
+    Validate <AppFolder>/ux-review/visual-evidence.json against current source
+    and PNG SHA-256 hashes, failing if any file is missing, invalid, or stale.
+
 .EXAMPLE
     pwsh -File capture-screens.ps1 -AppFolder C:\b4a\workspace\MyStore -Label "LoginPage"
     # Launch app, capture the home/login screen, save one PNG.
@@ -60,16 +65,72 @@ param(
     [string]$Activity = ".main",
     [int]$Count = 1,
     [int]$DelaySec = 5,
-    [string]$DeviceId = ""
+    [string]$DeviceId = "",
+    [switch]$VerifyReceipt
 )
 
 $ErrorActionPreference = "Stop"
+
+function Get-FileSha256Hex([string]$Path) {
+    return (Get-FileHash -Path $Path -Algorithm SHA256).Hash.ToLowerInvariant()
+}
+
+function Test-PngSignature([string]$Path) {
+    try {
+        $fs = [System.IO.File]::OpenRead($Path)
+        try {
+            if ($fs.Length -lt 8) { return $false }
+            $buf = New-Object byte[] 8
+            $null = $fs.Read($buf, 0, 8)
+            return ($buf[0] -eq 137 -and $buf[1] -eq 80 -and $buf[2] -eq 78 -and $buf[3] -eq 71 -and $buf[4] -eq 13 -and $buf[5] -eq 10 -and $buf[6] -eq 26 -and $buf[7] -eq 10)
+        } finally {
+            $fs.Dispose()
+        }
+    } catch {
+        return $false
+    }
+}
+
+$receiptPath = Join-Path $AppFolder "ux-review\visual-evidence.json"
+
+if ($VerifyReceipt) {
+    if (-not (Test-Path $receiptPath)) {
+        Write-Host "FAIL: visual-evidence.json not found at $receiptPath" -ForegroundColor Red
+        exit 1
+    }
+    $receipt = Get-Content -Path $receiptPath -Raw | ConvertFrom-Json
+    $receiptErrors = @()
+    if ($receipt.schemaVersion -ne 'b4x.visual-evidence.v1') { $receiptErrors += 'Unsupported schemaVersion in visual-evidence.json' }
+    if ($receipt.platform -ne 'android') { $receiptErrors += 'platform must be android' }
+    if (-not $receipt.sources -or $receipt.sources.Count -eq 0) { $receiptErrors += 'No source hashes recorded' }
+    foreach ($s in $receipt.sources) {
+        $sp = Join-Path $AppFolder $s.path
+        if (-not (Test-Path $sp)) { $receiptErrors += "Missing source file: $($s.path)"; continue }
+        if ((Get-FileSha256Hex $sp) -ne $s.sha256) { $receiptErrors += "Stale capture: source changed since screenshot ($($s.path))" }
+    }
+    if (-not $receipt.captures -or $receipt.captures.Count -eq 0) { $receiptErrors += 'No PNG captures recorded' }
+    foreach ($cap in $receipt.captures) {
+        $cp = Join-Path $AppFolder $cap.path
+        if (-not (Test-Path $cp)) { $receiptErrors += "Missing screenshot: $($cap.path)"; continue }
+        if (-not (Test-PngSignature $cp)) { $receiptErrors += "Invalid PNG file: $($cap.path)"; continue }
+        if ((Get-FileSha256Hex $cp) -ne $cap.sha256) { $receiptErrors += "Modified screenshot hash mismatch: $($cap.path)" }
+    }
+    if ($receiptErrors.Count -gt 0) {
+        Write-Host "FAIL: visual evidence integrity check failed:" -ForegroundColor Red
+        foreach ($re in $receiptErrors) { Write-Host "  - $re" -ForegroundColor Red }
+        exit 1
+    }
+    Write-Host "PASS: visual-evidence.json verified ($($receipt.sources.Count) source(s), $($receipt.captures.Count) PNG capture(s))" -ForegroundColor Green
+    exit 0
+}
 
 # --- resolve adb ---
 function Resolve-Adb {
     $candidates = @()
     if ($env:ANDROID_HOME) { $candidates += Join-Path $env:ANDROID_HOME "platform-tools\adb.exe" }
     if ($env:ANDROID_SDK_ROOT) { $candidates += Join-Path $env:ANDROID_SDK_ROOT "platform-tools\adb.exe" }
+    $candidates += "C:\b4a\sdk\platform-tools\adb.exe"
+    $candidates += "C:\Program Files\Anywhere Software\B4A\Platforms\android-sdk\platform-tools\adb.exe"
     $candidates += "$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe"
     $candidates += "adb.exe"
     foreach ($c in $candidates) {
@@ -132,23 +193,52 @@ if ($Package) {
 }
 
 # --- capture loop ---
+$capturedNow = @()
 for ($i = 1; $i -le $Count; $i++) {
     if ($i -gt 1 -and $DelaySec -gt 0) {
         Write-Host "Waiting ${DelaySec}s (navigate the app now)..." -ForegroundColor Gray
         Start-Sleep -Seconds $DelaySec
     }
     $devicePath = "/sdcard/ux_review_$([System.Guid]::NewGuid().ToString('N').Substring(0,8)).png"
+    $prevEap = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
     & $adb @deviceArgs shell screencap -p $devicePath 2>&1 | Out-Null
     $suffix = if ($Count -gt 1) { "-$i" } else { "" }
     $file = "$Label$suffix.png"
     $localPath = Join-Path $outDir $file
     & $adb @deviceArgs pull $devicePath "$localPath" 2>&1 | Out-Null
     & $adb @deviceArgs shell "rm -f $devicePath" 2>&1 | Out-Null
+    $ErrorActionPreference = $prevEap
     if (Test-Path $localPath) {
         Write-Host "CAPTURED: $localPath" -ForegroundColor Green
+        $capturedNow += $localPath
     } else {
         Write-Host "FAILED to capture (screencap/pull error). Is the screen unlocked?" -ForegroundColor Red
     }
+}
+
+# --- write SHA-256 visual evidence receipt (source-to-capture hash binding) ---
+if ($capturedNow.Count -gt 0) {
+    $wmSize = (& $adb @deviceArgs shell wm size 2>$null | Out-String).Trim()
+    $sourceList = @()
+    foreach ($sf in (Get-ChildItem -Path $AppFolder -File | Where-Object { ($_.Extension -eq '.b4a' -or ($_.Extension -eq '.bas' -and $_.Name -notlike 'B4XDaisy*.bas')) })) {
+        $sourceList += [PSCustomObject]@{ path = $sf.Name; sha256 = (Get-FileSha256Hex $sf.FullName) }
+    }
+    $captureList = @()
+    foreach ($cf in (Get-ChildItem -Path $outDir -Filter '*.png' -File | Sort-Object Name)) {
+        $captureList += [PSCustomObject]@{ path = "ux-review/screens/$($cf.Name)"; sha256 = (Get-FileSha256Hex $cf.FullName) }
+    }
+    $receiptObj = [PSCustomObject]@{
+        schemaVersion = 'b4x.visual-evidence.v1'
+        platform      = 'android'
+        device        = if ($serial) { $serial } else { $DeviceId }
+        viewport      = if ($wmSize) { $wmSize } else { 'unknown' }
+        capturedAt    = (Get-Date).ToString('o')
+        sources       = $sourceList
+        captures      = $captureList
+    }
+    $receiptObj | ConvertTo-Json -Depth 4 | Set-Content -Path $receiptPath -Encoding UTF8
+    Write-Host "Receipt saved: $receiptPath" -ForegroundColor Cyan
 }
 
 Write-Host ""

@@ -8,10 +8,7 @@ sees on the rendered screen.
 This is a **visual** review, not a code review. The evidence is the
 screenshot, not the `.bas` source. Review what is rendered.
 
-This is the canonical audit spec, merged from the three source specs in
-`Releases/` (`Mobile UX Review Skill.md`, `mobile_app_audit_skill.md`, and
-`mobile_app_design_auditor_pro.md`), with B4X-specific overlays added at the
-end. Apply both the generic spec and the overlays.
+This is the canonical mobile UX audit spec, with B4X-specific overlays added at the end. Apply both the generic spec and the overlays.
 
 ## Role and Mission
 
@@ -193,6 +190,11 @@ navigation, spacing, border radius, typography, colors, interaction states.
 For B4XDaisy apps, check whether visually similar components stay consistent
 across screens. Do not force web-specific conventions onto native Android
 UX when they conflict with mobile usability.
+Also compare the rendered screen with its approved Visual Direction: is its
+product-specific character visible, does its hero moment serve the task, and
+do its expressive choices remain clear and accessible? Consistency supports
+the chosen design route; it does not mean every app or every screen must look
+the same.
 
 ### 14. Conversion and Task Completion (full; when a measurable goal exists)
 For registration, login, checkout, payment, booking, data capture,
@@ -438,10 +440,8 @@ Rules: unmeasured = not satisfied. No "ready with caveats" — a caveat is a war
 
 1. Build + install: `./install.ps1`.
 2. Capture: `pwsh -File <skill>/references/capture-screens.ps1 -AppFolder <app>`.
-   Navigate to each page and re-run with `-Label <PageName>`.
-3. Review: run this pass over the PNGs in `ux-review/screens/`. State the mode
-   (`quick` or `full`).
+   Navigate to each page and re-run with `-Label <PageName>`. Verify source-to-screenshot freshness with `-VerifyReceipt` (`ux-review/visual-evidence.json` SHA-256 receipt).
+3. Review: run this pass over the PNGs in `ux-review/screens/` in a fresh subagent/critic context when possible (do not grade your own render blindly). Check interactive state transitions too (error recovery clearing stale markers, double-tap guards, chart taps, and motion/animation frames rather than stills alone). State the mode (`quick` or `full`).
 4. Apply: user unlocks the flagged `.bas`, pastes the drafted fix ticket,
    re-locks. Do not apply fixes yourself.
-5. Re-verify: re-run static gate + re-capture + re-review until no severity
-   >= 4 remains.
+5. Re-verify: re-run static gate + re-capture + re-review (keeping the best candidate across the cap-3 loop, not blindly the last) until no severity >= 4 remains.

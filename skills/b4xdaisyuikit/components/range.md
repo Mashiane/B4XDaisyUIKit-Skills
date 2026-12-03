@@ -6,7 +6,7 @@ DaisyUI `Range` component for B4X (B4A Android).
 - **Class**: `B4XDaisyRange`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyRange.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyRange.bas)
-- **Demo Reference**: B4XPageCanvasSpinner.bas, B4XPageEnjoyHint.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageRange.bas, B4XPageSignaturePad.bas, B4XPageTagSphere.bas
+- **Demo Reference**: B4XPageCanvasSpinner.bas, B4XPageDeclarativeDemo.bas, B4XPageEnjoyHint.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageRange.bas, B4XPageSignaturePad.bas, B4XPageTagSphere.bas
 - **Web DaisyUI Mapping**: `.range` → `B4XDaisyRange`
 
 ## DaisyUI Web Class Translation
@@ -171,6 +171,7 @@ Private Sub RenderExamples(Width As Int, Height As Int)
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`

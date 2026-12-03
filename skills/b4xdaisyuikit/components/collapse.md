@@ -6,7 +6,7 @@ DaisyUI `Collapse` component for B4X (B4A Android).
 - **Class**: `B4XDaisyCollapse`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyCollapse.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyCollapse.bas)
-- **Demo Reference**: B4XPageAccordion.bas, B4XPageCollapse.bas
+- **Demo Reference**: B4XPageAccordion.bas, B4XPageCollapse.bas, B4XPageDeclarativeDemo.bas
 - **Web DaisyUI Mapping**: `.collapse` → `B4XDaisyCollapse`
 
 ## DaisyUI Web Class Translation
@@ -14,7 +14,7 @@ DaisyUI `Collapse` component for B4X (B4A Android).
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `component` | ``collapse`` | Member | `.SetComponent(...)` | Native configuration |
-| `part` | ``collapse-title`, `collapse-content`` | Sub-Panel | `GetTitlePanel`, `GetContentPanel`, `GetActionsPanel` | Mount child views inside target sub-panel |
+| `part` | ``collapse-title`, `collapse-content`` | Sub-Panel | `getContentView` | Mount child views inside target sub-panel |
 | `modifier` | ``collapse-arrow`, `collapse-plus`, `collapse-open`, `collapse-close`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 
 ### Web DaisyUI HTML Syntax
@@ -91,6 +91,8 @@ y = y + col.GetComputedHeight + 16dip
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `UpdateTheme`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `setOpened(Value As Boolean)`
 - `setOpen(Value As Boolean)`
 - `getOpened As Boolean`
@@ -152,6 +154,7 @@ y = y + col.GetComputedHeight + 16dip
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

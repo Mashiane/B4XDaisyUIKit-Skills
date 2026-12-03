@@ -193,6 +193,7 @@ End Sub
 - `GetComputedHeight As Int`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `CreateView(Parent As B4XView, Tag As Object)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`

@@ -76,6 +76,7 @@ End Sub
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `UpdateTheme`

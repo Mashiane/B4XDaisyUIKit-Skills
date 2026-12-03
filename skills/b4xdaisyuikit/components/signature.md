@@ -95,6 +95,7 @@ y = y + sig.GetComputedHeight + 16dip
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`

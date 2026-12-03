@@ -6,7 +6,7 @@ DaisyUI `Navbar` component for B4X (B4A Android).
 - **Class**: `B4XDaisyNavbar`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyNavbar.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyNavbar.bas)
-- **Demo Reference**: B4XPageColorWheel.bas, B4XPageDrawer.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageDualRange.bas, B4XPageEnjoyHint.bas, B4XPageFabNavbar.bas, B4XPageNavScrollDock.bas, B4XPageNavbar.bas, B4XPagePDFView.bas, B4XPagePicker.bas, B4XPageSheetModal.bas
+- **Demo Reference**: B4XPageColorWheel.bas, B4XPageDrawer.bas, B4XPageDrawerDock.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageDualRange.bas, B4XPageEnjoyHint.bas, B4XPageFabNavbar.bas, B4XPageNavScrollDock.bas, B4XPageNavbar.bas, B4XPagePDFView.bas, B4XPagePicker.bas, B4XPageSheetModal.bas
 - **Web DaisyUI Mapping**: `.navbar` → `B4XDaisyNavbar`
 
 ## DaisyUI Web Class Translation
@@ -197,6 +197,7 @@ End Sub
 - `getHeight As Float`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`

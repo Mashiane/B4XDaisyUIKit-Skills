@@ -48,8 +48,7 @@ generic app shell. Do not hand-write the shell from scratch.
 3. **Genericize the package name and label in `<AppName>.b4a`.**
    - `Build1=Default,com.example.myapp` -> your reverse-DNS package.
    - `#ApplicationLabel: My App` -> your app display name.
-   - `com.example.myapp.main` inside `TryPinToHomeScreen` -> `<pkg>.main`.
-   - `"My App"` short/long labels in the `#If Java` `_pinToHome` block.
+   - Only add sensitive permissions (`CAMERA`, `ACCESS_FINE_LOCATION`, etc.) or `#AdditionalJar` directives if an approved feature contract requires them.
 
 4. **Wire app pages in `B4XMainPage.bas` at the three wiring spots (by
    location, not inline markers, the template carries none).**
@@ -96,14 +95,9 @@ generic app shell. Do not hand-write the shell from scratch.
      file throws KeyNotFoundException at build.
    - No `res/` folder or `#AdditionalRes: res` is needed.
 
-7. **Prune unused libraries** in `<AppName>.b4a` (optional but recommended).
-   The template ships the standard component library set. Drop what the app does not use
-   (gps, geocoder, fusedlocationprovider, ac_leafletview, pdfium,
-   shinebutton, mediachooser, simplemediamanager, b4xbitmapeffects) and their matching
-   `#AdditionalJar` lines + manifest permissions. Keep the minimum set:
-   `b4xpages, xui, xui views, xcustomlistview, json, okhttp, okhttputils2,
-   stringutils, javaobject, reflection, runtimepermissions, sql,
-   bitmapcreator, core, fileprovider, contentresolver, b4xdaisyuikit`.
+7. **Optional libraries & companion chart wiring** in `<AppName>.b4a`.
+   The template ships the minimal core library set (`b4xdaisyuikit`, `b4xpages`, `xui`, `xui views`, `xcustomlistview`, `json`, `okhttp`, `okhttputils2`, `stringutils`, `javaobject`, `reflection`, `runtimepermissions`, `sql`, `bitmapcreator`, `core`, `fileprovider`, `contentresolver`, `ime`, `dateutils`). Add optional libraries (`gps`, `geocoder`, `fusedlocationprovider`, `ac_leafletview`, `pdfium`, `shinebutton`, `mediachooser`, `simplemediamanager`, `b4xbitmapeffects`) and their `#AdditionalJar` / manifest permissions only when a feature contract requires them.
+   - **Charts (`SithasoMPACharts`):** When a screen contract requires real charts, verify `SithasoMPACharts.jar`, `SithasoMPACharts.xml`, `mpChartLib.jar`, and `kotlin-stdlib-2.0.21.jar` exist in the configured B4A Additional Libraries folder (commonly `C:\b4a\libraries\`), add `LibraryN=sithasompacharts` (bumping `NumberOfLibraries`), and uncomment `#AdditionalJar: mpChartLib` and `#AdditionalJar: kotlin-stdlib-2.0.21` in `<AppName>.b4a`.
 
 8. **Build and install.** From the app folder run:
    ```

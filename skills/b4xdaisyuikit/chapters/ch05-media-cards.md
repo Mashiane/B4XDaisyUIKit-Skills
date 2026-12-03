@@ -26,7 +26,7 @@ heroTitle.Text = "Discover the Unseen"
 heroTitle.Heading = "h1"
 heroTitle.Variant = "primary"
 heroTitle.FontBold = True
-heroBanner.GetContentPanel.AddView(heroTitle.getView, 16dip, 40dip, maxW - 32dip, 48dip)
+heroBanner.GetContentPanel.AddView(heroTitle.View, 16dip, 40dip, maxW - 32dip, 48dip)
 
 ' Add call to action button
 Dim btnCta As B4XDaisyButton
@@ -34,7 +34,7 @@ btnCta.Initialize(Me, "btnCta")
 btnCta.Text = "Explore Now"
 btnCta.Variant = "primary"
 btnCta.Style = "solid"
-heroBanner.GetContentPanel.AddView(btnCta.getView, (maxW - 140dip) / 2, 100dip, 140dip, 44dip)
+heroBanner.GetContentPanel.AddView(btnCta.View, (maxW - 140dip) / 2, 100dip, 140dip, 44dip)
 
 y = y + heroBanner.GetComputedHeight + gap
 
@@ -60,7 +60,7 @@ Dim cardDesc As B4XDaisyText
 cardDesc.Initialize(Me, "cardDesc")
 cardDesc.Text = "Premium acoustics with active noise cancellation and 40-hour battery life."
 cardDesc.TextSize = "text-sm"
-productCard.getBodyContainer.AddView(cardDesc.getView, 0, 0, productCard.getBodyContainer.Width, 50dip)
+productCard.getBodyContainer.AddView(cardDesc.View, 0, 0, productCard.getBodyContainer.Width, 50dip)
 
 ' Add action buttons
 Dim btnBuy As B4XDaisyButton

@@ -7,7 +7,7 @@ description: Anti-hallucination rules for B4XDaisyUIKit. Documented anti-pattern
 
 Documented anti-patterns and common agent mistakes when building native Android applications with B4XDaisyUIKit. Each item outlines **the wrong thing** agents tend to produce, **the architectural reality** why it fails, and **the verified correct pattern**. Cite `NEG-*` IDs in reasoning traces and gate reviews.
 
-Grounded in: 108 verified native B4XDaisy custom view classes + 104 demo source files in `B4A/` + audit of common LLM failure modes.
+Grounded in: 107 verified native B4XDaisy custom view classes + 100 demo source files in `B4A/` + audit of common LLM failure modes.
 
 ---
 
@@ -33,7 +33,7 @@ btnSubmit.Styles = "background-color: blue; padding: 16px;"
 **Reality**: Native Android views do not have a DOM, CSS engine, or classList parser. `Classes` and `Styles` properties do not exist on B4XDaisyUIKit components.
 **Correct**: Use dedicated semantic properties and methods exposed on the component:
 ```vb
-btnSubmit.setColor("primary")
+btnSubmit.setVariant("primary")
 btnSubmit.setStyle("soft")
 ```
 
@@ -53,7 +53,7 @@ myCard.Width = "full"
 ### NEG-004 — Wrapping Screens in a WebView
 **Wrong**: Generating an Android `WebView` to load web DaisyUI HTML instead of creating native views.
 **Reality**: B4XDaisyUIKit was built specifically to eliminate WebView overhead, delivering true 60fps native Android view hierarchies, native input handling, and hardware acceleration.
-**Correct**: Build native screens using the 108 verified `B4XDaisy*` custom views.
+**Correct**: Build native screens using the 107 verified `B4XDaisy*` custom views.
 
 ---
 
@@ -96,15 +96,15 @@ myButton.Height = 44dip
 myGrid.Initialize(Me, "grid")
 myGrid.AddToParent(Root, 0, 0, Root.Width, Root.Height)
 ```
-**Reality**: `B4XDaisyGrid`, `B4XDaisyFlexLayout`, and `B4XDaisyFlexItem` are classified as **Documented-only** with zero verified demo implementations. They fail to compute proper scroll container height.
-**Correct**: Always use `B4XDaisyPageScroll` as the primary scrollable page host container.
+**Reality**: `B4XDaisyGrid`, `B4XDaisyFlexLayout`, and `B4XDaisyFlexItem` are banned legacy layout primitives. Use `B4XDaisyPageScroll` (imperative) or `B4XDaisyScaffold` + `B4XDaisyColumn` + `B4XDaisyRow` (declarative).
+**Correct**: Use `B4XDaisyPageScroll` or `B4XDaisyScaffold` as the primary scrollable page host container.
 
 ---
 
-### NEG-009 — Misusing `B4XDaisyFlexPanel` as a Screen Wrapper
-**Wrong**: Wrapping entire forms or page screens in `B4XDaisyFlexPanel`.
-**Reality**: `B4XDaisyFlexPanel` is demonstrated ONLY for inline joined controls (e.g. joined search input + button in `B4XPageInput.bas`). It is not designed to host whole screens.
-**Correct**: Use `B4XDaisyPageScroll` for screen structure; restrict `B4XDaisyFlexPanel` to inline horizontal button/input groups.
+### NEG-009 — Banned `B4XDaisyFlexPanel` Container
+**Wrong**: Using `B4XDaisyFlexPanel` for page layout or form grouping (`pre-scan.ps1` hard-fails on `B4XDaisyFlexPanel`).
+**Reality**: `B4XDaisyFlexPanel` is banned for generated app UI.
+**Correct**: Use `B4XDaisyRow` inside `B4XDaisyColumn`/`B4XDaisyScaffold` for declarative horizontal groups, or explicit side-by-side X-coordinate math inside `B4XDaisyPageScroll`.
 
 ---
 
@@ -227,8 +227,13 @@ B4XPages.ShowPageAndRemovePreviousPages("home")
 **Correct**: Implement `B4XPage_CloseRequest`:
 ```vb
 Sub B4XPage_CloseRequest As ResumableSub
-    Wait For (swal.ShowConfirmAsync("Discard Changes?", "You have unsaved edits.")) Complete (bConfirmed As Boolean)
-    Return bConfirmed
+    swal.Initialize(Me, Root, "swal")
+    swal.Title = "Discard Changes?"
+    swal.Text = "You have unsaved edits."
+    swal.Icon = "question"
+    swal.ShowCancelButton = True
+    Wait For (swal.ShowAsync) Complete (tResult As B4XDaisySweetAlertResult)
+    Return tResult.IsConfirmed
 End Sub
 ```
 
@@ -242,18 +247,28 @@ End Sub
 **Correct**: Invoke `DisallowParentIntercept(Action)` on `ACTION_DOWN` (0) and `ACTION_MOVE` (2) in the touch handler:
 ```vb
 #If B4A
-Private Sub DisallowParentIntercept(Action As Int)
-    If Action = 0 Or Action = 2 Then
-        Dim current As JavaObject = mBase
-        Do While current.IsInitialized
-            Dim parentView As JavaObject
-            Try : parentView = current.RunMethod("getParent", Null) : Catch : Exit : End Try
-            If parentView.IsInitialized = False Then Exit
-            Try : parentView.RunMethod("requestDisallowInterceptTouchEvent", Array(True)) : Catch : End Try
+Private Sub DisallowParentIntercept(iAction As Int)
+    If iAction = 0 Or iAction = 2 Then
+        Dim joCurrent As JavaObject = mBase
+        Do While joCurrent.IsInitialized
+            Dim joParent As JavaObject
             Try
-                If GetType(parentView).Contains("ViewRootImpl") Then Exit
-            Catch : Exit : End Try
-            current = parentView
+                joParent = joCurrent.RunMethod("getParent", Null)
+            Catch
+                Exit
+            End Try
+            If joParent.IsInitialized = False Then Exit
+            Try
+                joParent.RunMethod("requestDisallowInterceptTouchEvent", Array(True))
+            Catch
+                ' Platform intercept permission may fail on certain root wrappers; safe to continue
+            End Try
+            Try
+                If GetType(joParent).Contains("ViewRootImpl") Then Exit
+            Catch
+                Exit
+            End Try
+            joCurrent = joParent
         Loop
     End If
 End Sub
@@ -286,17 +301,17 @@ navbar.getView.BringToFront
 
 ---
 
-### NEG-025 — Multiple Primary CTAs on One Viewport
-**Wrong**: Placing multiple buttons with `.setColor("primary")` on the same screen.
+### NEG-025 — Competing Primary CTAs on One Viewport
+**Wrong**: Placing multiple buttons with `.setVariant("primary")` on the same screen.
 **Reality**: Destroys visual hierarchy; users cannot discern the primary conversion goal.
-**Correct**: Exactly one primary CTA button (`.setColor("primary")`) per viewport. Secondary actions use `secondary`, `neutral`, `soft`, or `ghost`.
+**Correct**: Use one dominant primary CTA by default, with secondary actions visually quieter. When a task presents genuinely parallel choices (for example, accept or decline), style both as clear, equally important actions instead of falsely demoting one. Keep the choice set small and visually distinct.
 
 ---
 
 ### NEG-026 — Immediate Destructive Actions Without Confirmation
 **Wrong**: Deleting records or clearing accounts directly on a single button tap.
 **Reality**: Accidental touch contacts lead to immediate, irreversible data loss.
-**Correct**: Always gate destructive actions with `swal.ShowConfirmAsync` + `Wait For`.
+**Correct**: Always gate destructive actions with `B4XDaisySweetAlert` (`ShowCancelButton = True` + `Wait For (swal.ShowAsync) Complete (tResult As B4XDaisySweetAlertResult)`).
 
 ---
 
@@ -340,9 +355,9 @@ togActive.setText("Active Status")
 **Reality**: These sub-components are internal structures. Direct instantiation creates unattached orphan views.
 **Correct**: Instantiate `B4XDaisyCard` and retrieve child layout panels via:
 ```vb
-Dim pnlContent As B4XView = myCard.GetContentPanel
-Dim pnlActions As B4XView = myCard.GetActionsPanel
-Dim pnlTitle   As B4XView = myCard.GetTitlePanel
+Dim pnlContent As B4XView = myCard.getBodyContainer
+Dim pnlActions As B4XView = myCard.getActionsContainer
+Dim pnlTitle   As B4XView = myCard.getTitleContainer
 ```
 
 ---
@@ -377,16 +392,19 @@ swal.Initialize(Me, Root, "swal")
 
 ---
 
-### NEG-032 — Calling `swal.ShowAsync` Without `Wait For`
+### NEG-032 — Calling `swal.ShowAsync` Without `Wait For` (or Passing Arguments)
 **Wrong**:
 ```vb
-swal.ShowAsync("Title", "Message", "success")
+swal.ShowAsync
 ' Code proceeds immediately before user dismisses dialog!
 ```
-**Reality**: The method executes asynchronously. Without `Wait For`, execution continues immediately, bypassing user confirmation.
+**Reality**: `ShowAsync` takes zero arguments (configure `Title`, `Text`, `Icon` properties first) and executes asynchronously. Without `Wait For`, execution continues immediately, bypassing user confirmation.
 **Correct**:
 ```vb
-Wait For (swal.ShowAsync("Title", "Message", "success")) Complete (oResult As Object)
+swal.Title = "Title"
+swal.Text = "Message"
+swal.Icon = "success"
+Wait For (swal.ShowAsync) Complete (tResult As B4XDaisySweetAlertResult)
 ```
 
 ---

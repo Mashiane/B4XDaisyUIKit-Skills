@@ -6,7 +6,7 @@ DaisyUI `Hero` component for B4X (B4A Android).
 - **Class**: `B4XDaisyHero`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyHero.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyHero.bas)
-- **Demo Reference**: B4XPageHero.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageHero.bas
 - **Web DaisyUI Mapping**: `.hero` → `B4XDaisyHero`
 
 ## DaisyUI Web Class Translation
@@ -136,7 +136,10 @@ y = y + 220dip + 16dip
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 
 ## 7. Public Fields
 - `mBase As B4XView`

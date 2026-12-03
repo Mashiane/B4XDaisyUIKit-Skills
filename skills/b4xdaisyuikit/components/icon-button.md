@@ -6,7 +6,7 @@ DaisyUI `IconButton` component for B4X (B4A Android).
 - **Class**: `B4XDaisyIconButton`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyIconButton.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyIconButton.bas)
-- **Demo Reference**: B4XPageIconButton.bas, B4XPageList.bas, B4XPageMediaPicker.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageFlexLayoutDemo.bas, B4XPageIconButton.bas, B4XPageList.bas, B4XPageMediaPicker.bas
 - **Web DaisyUI Mapping**: `.icon-button` → `B4XDaisyIconButton`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -122,6 +122,10 @@ row1.Initialize
 - `getClickable As Boolean`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `GetComputedWidth As Int`

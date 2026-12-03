@@ -6,7 +6,7 @@ DaisyUI `Dropdown` component for B4X (B4A Android).
 - **Class**: `B4XDaisyDropdown`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyDropdown.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyDropdown.bas)
-- **Demo Reference**: B4XPageDropdown.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageDropdown.bas
 - **Web DaisyUI Mapping**: `.dropdown` → `B4XDaisyDropdown`
 
 ## DaisyUI Web Class Translation
@@ -135,6 +135,7 @@ dd.AttachTo(triggerView)
 - `UpdateTheme`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

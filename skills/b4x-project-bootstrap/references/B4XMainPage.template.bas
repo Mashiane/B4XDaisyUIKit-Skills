@@ -146,7 +146,6 @@ Public Sub ShowPageWithLoader(PageId As String)
 		Dim jo As JavaObject = LastException
 		jo.RunMethod("printStackTrace", Null)
 		#End If
-		If B4XDaisyApp.DebugLogs Then Log("B4XMainPage.ShowPageWithLoader: " & LastException.Message)
 		If AppLoader.IsInitialized Then AppLoader.Hide
 	End Try
 End Sub
@@ -169,7 +168,6 @@ Public Sub ClosePageWithLoader(Page As Object)
 		Dim jo As JavaObject = LastException
 		jo.RunMethod("printStackTrace", Null)
 		#End If
-		If B4XDaisyApp.DebugLogs Then Log("B4XMainPage.ClosePageWithLoader: " & LastException.Message)
 		If AppLoader.IsInitialized Then AppLoader.Hide
 	End Try
 End Sub

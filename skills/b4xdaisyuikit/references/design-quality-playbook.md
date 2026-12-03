@@ -29,16 +29,20 @@ For every new application, and for any screen undergoing major visual changes, e
 ```text
 Product & Audience:
 Primary Mobile Job:
-Visual Thesis: One sentence describing the feeling and purpose of the mobile interface.
-Character: Three concrete adjectives (e.g. compact, authoritative, calm, high-efficiency).
-Signature Detail: One restrained, repeatable UI element that makes this app memorable (e.g. custom stat card accent, branded chip badge).
-Thumb-Zone Layout: Bottom-weighted for one-handed use; primary actions in natural thumb reach.
-Density: Comfortable (default 16dip padding, 8dip gaps) vs. Compact (data-dense lists).
-Color Roles: Canvas (base-100), Surface (base-200), Accent (primary), Text (base-content).
-Iconography: Clean outline or solid SVG icons from Files/ with consistent stroke weight.
-Motion & Feedback: Responsive button press states, SweetAlert dialogs, and smooth page loader transitions.
-Explicit Exclusions: Visual tropes to avoid (e.g. no raw unrounded cards, no unpadded icons).
+Three visual routes: Distinct concepts grounded in this product, not three palette swaps. Give each a short name, mood, composition or surface idea, and signature interaction or detail. Select the strongest route and record why it fits the job and audience.
+Visual Thesis: One sentence describing the intended feeling and the reason this interface should feel different from a generic app in its category.
+Character: Three concrete adjectives, plus one visual device that makes them visible (for example, editorial type hierarchy, a warm illustrated canvas, or crisp data-led composition).
+Hero Moment: The most memorable first-viewport moment or interaction. It must express the product's value or make a meaningful task satisfying, not add decoration for its own sake.
+Composition: Name the focal point, supporting regions, and one deliberate contrast in scale, color, shape, density, imagery, or surface.
+Thumb-Zone Layout: Place frequent actions for comfortable reach while preserving the intended composition.
+Density: Choose based on task and content. Do not apply one spacing recipe to every screen.
+Color Roles: Map semantic roles to supported theme values. Multiple coordinated hues are allowed when the product direction needs them; keep action hierarchy and text contrast clear.
+Imagery & Iconography: Choose a coherent visual language and use real, product-relevant assets where they improve recognition or emotion. Do not leave generic placeholders in a finished screen.
+Motion & Feedback: State what motion communicates (cause/effect, focus, orientation, or continuity), name any signature interaction, and ensure essential meaning is still clear without motion.
+Explicit Exclusions: Name category clichés or effects that would undermine this particular direction, rather than banning expressive treatments across all apps.
 ```
+
+For app-level design, generate and compare the three routes before component selection. For a bounded screen change, inherit the approved route and create alternatives only when the user asks for a redesign or the current direction conflicts with the task. A signature detail can be expressive, but keep it focused: one hero moment with supporting details, not a collection of competing effects.
 
 ---
 
@@ -54,45 +58,48 @@ Native Android screens require distinct typographic scale steps:
 - **Secondary / Hint Text**: $12\text{dip} - 13\text{dip}$, Muted (`base-content` with alpha or neutral).
 - **Stat / KPI Value**: $24\text{dip} - 32\text{dip}$, Bold.
 
-### Surface Elevation & Contrast
+### Surface, Color & Contrast
 - **Page Canvas (`base-100`)**: The foundational background for all screens.
-- **Elevated Surfaces (`base-200` / `base-300`)**: Used for cards, input containers, and list item tiles to indicate group boundaries.
-- **Primary Accent (`primary`)**: Reserved exclusively for the key conversion action, active navigation tab, and progress indicators.
+- **Surfaces**: Use supported surface roles to create hierarchy. Not every group needs a card; use open space, dividers, imagery, or tonal contrast when they fit the visual direction.
+- **Semantic Colors**: Keep meanings consistent and maintain clear action hierarchy. A direction may use multiple coordinated hues, gradients, illustration, or strong tonal fields when supported by available APIs and assets.
 - **Contrast Ratios**: Strictly adhere to WCAG 2.2 AA ($\ge 4.5:1$ for body copy, $\ge 3:1$ for large headings).
 
 ### Mobile Spacing Rhythm
 - **Outer Page Padding**: Standard $16\text{dip}$ ($12\text{dip}$ on compact screens).
 - **Control Gaps**: Standard $8\text{dip}$ between form inputs, $12\text{dip} - 16\text{dip}$ between sections.
-- **Vertical Navigation Insets**: Reserve $64\text{dip}$ top inset for `B4XDaisyNavbar` and $64\text{dip}$ bottom inset for `B4XDaisyDock`.
+- **Vertical Navigation Insets**: Reserve $56\text{dip}$ top inset for `B4XDaisyNavbar` and $64\text{dip}$ bottom inset for `B4XDaisyDock`.
 
 ---
 
 ## 4. Mobile Composition Rules
 
 1. **Thumb-Zone Prioritization**: Position frequent, high-value actions in the bottom half of the screen where thumbs rest naturally. Avoid putting primary actions solely at the top right of the screen.
-2. **One Primary Action per Viewport**: Never present multiple competing primary buttons on screen. Use `setColor("primary")` for the key path; subordinate actions must use `secondary`, `neutral`, `soft`, or `ghost`.
+2. **One Primary Action per Viewport**: Never present multiple competing primary buttons on screen. Use `setVariant("primary")` for the key path; subordinate actions must use `secondary`, `neutral`, `soft`, or `ghost` style.
 3. **Consistent Vertical Accumulator**: Always calculate `y = y + comp.GetComputedHeight + gap` to ensure dynamic text, translated strings, and larger accessibility fonts never cause layout overlap.
-4. **Mandatory 4-State UI Completeness**: Every asynchronous or data-bound screen must support:
+4. **Reachable State Completeness**: Every asynchronous or data-bound screen must support the states it can actually reach:
    - **Loading**: `B4XDaisyLoading` spinner or `B4XDaisyDivision` skeleton cards.
    - **Populated**: Formatted cards, metric stats, or item lists.
    - **Empty**: Informative graphic/icon + explanatory message + CTA to add data.
    - **Error**: Clear error message + retry action button.
+5. **Purposeful Motion**: Use motion only when it clarifies cause and effect, shows where focus moved, preserves spatial continuity, or gives the hero interaction character. Keep supporting transitions quiet, interruptible where practical, and consistent with the chosen direction. Provide a way to reduce or avoid non-essential motion where the app supports it.
 
 ---
 
 ## 5. Render, Inspect, and Score (The G6 Visual Quality Gate)
 
-Evaluate rendered device/emulator screenshots against these five dimensions (scored 0 to 4):
+Evaluate rendered device/emulator screenshots against these six dimensions (scored 0 to 4):
 
 | Dimension | 0–1: Fail | 2: Weak | 3: Solid | 4: Exceptional |
 | :--- | :--- | :--- | :--- | :--- |
 | **1. Task Clarity & Hierarchy** | Primary action or purpose is ambiguous. | Competing focal points; unclear visual weight. | Clear primary action; easily scannable layout. | Instant comprehension; effortless visual pathway. |
-| **2. System Coherence & Tokens** | Inconsistent colors, fonts, or padding throughout. | Mostly default styles; scattered spacing choices. | Consistent colors, padding, and radii applied across all views. | Unified design system with rhythm and polish. |
+| **2. System Coherence & Tokens** | Inconsistent colors, fonts, or spacing obscure meaning. | Mostly default styles; tokens applied mechanically. | Semantic roles and type/spacing choices support the selected direction. | A coherent visual system with a memorable, product-specific character. |
 | **3. Mobile Ergonomics & Touch** | Touch targets $< 44\text{dip}$; buttons clip screen edge. | Reaching targets requires hand shifting; cramped inputs. | All touch targets $\ge 48\text{dip}$; comfortable spacing. | Optimized thumb-zone placement and touch handling. |
 | **4. Layout & Content Craft** | Overlapping views; unscrollable clipped content. | Awkward white space; uneven vertical gaps. | Consistent vertical accumulator math; proper `AutoFit`. | Flawless vertical flow adapting to variable content. |
-| **5. Finish & State Completeness** | Missing error/empty states; broken icon assets. | Rough transitions; generic empty text with no retry. | All 4 states handled; clean SVG icons from `Files/`. | Polished feedback, clear validation, and SweetAlert dialogs. |
+| **5. Finish & State Completeness** | Reachable states missing; broken or placeholder assets. | Generic states or feedback that leaves users unsure. | Reachable states have clear feedback and recovery. | Details, transitions, and states feel intentionally finished. |
+| **6. Distinctiveness & Hero Moment** | Generic template; no recognizable visual idea. | A stated direction is barely visible in the rendered screen. | Product-specific visual character is clear and supports the task. | A memorable first-view or interaction expresses the product's value without harming usability. |
 
 ### Release Quality Threshold
 - **Minimum score**: No single dimension below **3**.
-- **Average score**: At least **3.5** across all five dimensions.
+- **Average score**: At least **3.5** across all six dimensions.
+- **New app signature**: The primary/home screen must score **4** on Distinctiveness & Hero Moment. Supporting utility screens may score 3 when they clearly inherit the app's chosen visual route and the extra expression would compete with their task.
 - **Hard blockers**: Any clipped view, missing icon, crash on rotation, touch target $< 44\text{dip}$, or unhandled error state is an automatic **FAIL**.

@@ -40,7 +40,7 @@ Every property in the table below renders literal placeholder text when left uns
 | `B4XDaisyModal.YesCaption` | `"Yes"` | Fixed English button label. | `.setYesCaption("Confirm")` |
 | `B4XDaisyModal.NoCaption` | `"No"` | Fixed English button label. | `.setNoCaption("Dismiss")` |
 | `B4XDaisyModal.CancelCaption`| `"Cancel"` | Fixed English button label. | `.setCancelCaption("Abort")` |
-| `B4XDaisyScaffold.Title` | `"Title"` | Emits dummy title `"Title"` in top bar. | `.setTitle("Dashboard")` |
+| `B4XDaisyScaffold.Title` | `"Title"` | Emits dummy title `"Title"` in top bar. | `.Title("Dashboard")` |
 | `B4XDaisySelect.Placeholder` | `"Pick an option"` | English selection placeholder. | `.setPlaceholder("Select country...")` |
 | `B4XDaisySignature.ClearButtonText`| `"Clear"` | English button label. | `.setClearButtonText("Erase")` |
 | `B4XDaisySignature.SaveButtonText` | `"Save"` | English button label. | `.setSaveButtonText("Accept")` |
@@ -99,7 +99,7 @@ These properties control structural and behavioral features that default to `Fal
 
 | Property | Default Value | Blindspot / Reality | Verified Pattern |
 | :--- | :--- | :--- | :--- |
-| `Variant` / `Color` | `"default"` | Does NOT default to `"primary"`. It adopts neutral theme background (`base-100` / `base-200`). | If you want a highlighted CTA, you must explicitly set `.setColor("primary")`. |
+| `Variant` | `"default"` / `"none"` | Does NOT default to `"primary"`. It adopts neutral theme background (`base-100` / `base-200`). | If you want a highlighted CTA, explicitly set `.setVariant("primary")`. |
 | `Style` | `"solid"` | Solid opaque background. | For subtle/ghost actions, set `.setStyle("soft")` or `.setStyle("ghost")`. |
 | `Size` | `"md"` | Standard mobile touch target (~48dip). | For tight navigation bars, use `"sm"`. |
 | `Rounded` | `"theme"` | Follows active theme radius token. | For circular controls, set `"rounded-full"`. |

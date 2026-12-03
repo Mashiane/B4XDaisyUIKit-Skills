@@ -212,6 +212,7 @@ if (Test-Path $buildWatch) {
     & $buildWatch -AppFolder $appFolder -Package $packageName -Activity $launcherActivity -DeviceId $firstDev
     if ($LASTEXITCODE -ne 0) {
         Write-Host "build-watch.ps1 reported runtime errors (see ux-review\BUILD-WATCH-*.md). Do not ship." -ForegroundColor Red
+        exit 1
     }
 } else {
     Write-Host ""

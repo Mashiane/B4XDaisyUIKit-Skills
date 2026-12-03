@@ -35,16 +35,15 @@ End Sub
 ## 3. Native Composition Rules & Gotchas
 ### Lifecycle Sequence
 1. **Declaration:** Declare variable `Dim <var> As B4XDaisySweetAlert` (in `Class_Globals` or local sub).
-2. **Initialization:** Initialize instance with callback and event name: `<var>.Initialize(Me, "<EventName>")`.
-4. **Property Configuration:** Set visual themes, sizes, variants, typography, and content properties.
-5. **Execution / Assembly:** Modal/Dialog/Toast lifecycle requiring `.Show` / `.Present` / `.ShowModal` / `.ShowActionSheet` presentation call after configuration.
-6. **Asynchronous Handling:** Await user response with `Wait For (<var>_EventName(...))`.
+2. **Initialization:** Initialize instance with callback, root parent, and event name: `<var>.Initialize(Me, Root, "<EventName>")`.
+3. **Property Configuration:** Set `Title`, `Text`, `Icon`, and button flags (`ShowConfirmButton`, `ShowCancelButton`, `ShowDenyButton`).
+4. **Execution / Presentation:** Show synchronously with `<var>.Show` or asynchronously with `Wait For (<var>.ShowAsync) Complete (tResult As B4XDaisySweetAlertResult)`.
 
 ### Deviation Mechanism
-- CustomView lacks standard `AddToParent`; requires custom layout attachment or internal instantiation.; Requires asynchronous `Wait For` resumption to complete modal/dialog/action flow or receive return values.; Modal/Dialog/Toast lifecycle requiring `.Show` / `.Present` / `.ShowModal` / `.ShowActionSheet` presentation call after configuration.
+- CustomView lacks standard `AddToParent`; takes `Root` in `Initialize(Me, Root, "swal")` and presents an overlay dialog via `.Show` or `.ShowAsync`.
 
 ### Preconditions & Gotchas
-- Ensure host parent panel has valid positive layout dimensions before calling `AddToParent`.
+- Pass an initialized `Root` `B4XView` to `Initialize`; do not call `AddToParent`.
 
 ### Button Colors
 - Each action button renders from a fixed variant/style pair: confirm = `primary` (solid), deny = `warning` (outline), cancel = `error` (outline), close = `neutral` (ghost).

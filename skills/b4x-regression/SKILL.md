@@ -27,5 +27,5 @@ Create `.agent/impact-analysis.md` with risk and tests for each affected artifac
 
 For bug fixes, reproduce before fixing. For schema changes, document migration and compatibility. For authentication, authorization, persistence, destructive operations, synchronization, or financial logic, require runtime evidence in addition to compilation.
 
-Produce `.agent/REGRESSION.md` containing baseline, impact, tests, failures, pre-existing failures, runtime/visual evidence, and the final release decision. Use [impact-analysis.template.md](../b4x-orchestrator/skills/b4x-regression/references/impact-analysis.template.md) and [regression-report.template.md](../b4x-orchestrator/skills/b4x-regression/references/regression-report.template.md).
+Produce `.agent/REGRESSION.md` containing baseline, impact, tests, failures, pre-existing failures, runtime/visual evidence, and the final release decision. Use [impact-analysis.template.md](references/impact-analysis.template.md) and [regression-report.template.md](references/regression-report.template.md).
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-07 01:17 UTC",
+  "generated": "2026-12-02 13:37 UTC",
   "components": {
     "B4XDaisyAccordion": [
       {
@@ -165,6 +165,14 @@
     "B4XDaisyColorWheel": [
       {
         "signature": "Changed (Color As Int)"
+      }
+    ],
+    "B4XDaisyColumn": [
+      {
+        "signature": "Click"
+      },
+      {
+        "signature": "LongClick"
       }
     ],
     "B4XDaisyCountdown": [],
@@ -333,7 +341,35 @@
         "signature": "Click (Tag As Object)"
       }
     ],
-    "B4XDaisyInput": [],
+    "B4XDaisyInput": [
+      {
+        "signature": "TextChanged (Old As String, New As String)"
+      },
+      {
+        "signature": "EnterPressed (Text As String)"
+      },
+      {
+        "signature": "FocusChanged (HasFocus As Boolean)"
+      },
+      {
+        "signature": "Click (Tag As Object)"
+      },
+      {
+        "signature": "PrependClick"
+      },
+      {
+        "signature": "AppendClick"
+      },
+      {
+        "signature": "Clear"
+      },
+      {
+        "signature": "DateSelected (DateTick As Long, FormattedDate As String)"
+      },
+      {
+        "signature": "TimeSelected (Hour As Int, Minute As Int)"
+      }
+    ],
     "B4XDaisyKbd": [
       {
         "signature": "Click (Tag As Object)"
@@ -442,7 +478,17 @@
         "signature": "Closed (Tag As Object)"
       }
     ],
-    "B4XDaisyPageScroll": [],
+    "B4XDaisyPageScroll": [
+      {
+        "signature": "ScrollStart"
+      },
+      {
+        "signature": "Scrolling (Position As Int)"
+      },
+      {
+        "signature": "ScrollEnd"
+      }
+    ],
     "B4XDaisyPagination": [
       {
         "signature": "Changed (PageIndex As Int, ItemId As String)"
@@ -551,12 +597,38 @@
         "signature": "FocusChanged (HasFocus As Boolean)"
       }
     ],
+    "B4XDaisyRow": [
+      {
+        "signature": "Click"
+      },
+      {
+        "signature": "LongClick"
+      }
+    ],
+    "B4XDaisyScaffold": [
+      {
+        "signature": "Back (Tag As Object)"
+      },
+      {
+        "signature": "FabClick (Tag As Object)"
+      },
+      {
+        "signature": "DockClick (ItemId As String)"
+      }
+    ],
     "B4XDaisySegment": [
       {
         "signature": "Changed (Value As String)"
       }
     ],
-    "B4XDaisySelect": [],
+    "B4XDaisySelect": [
+      {
+        "signature": "Changed (Index As Int, Key As String, Value As String)"
+      },
+      {
+        "signature": "Click (Tag As Object)"
+      }
+    ],
     "B4XDaisySheetModal": [
       {
         "signature": "WillPresent"

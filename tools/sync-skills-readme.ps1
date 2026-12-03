@@ -3,7 +3,7 @@
     Synchronizes README.md with skills-registry.json, intent-to-skill.md, and the physical skill inventory.
 .DESCRIPTION
     Ensures that README.md always accurately reflects:
-    1. Exact component count (skills/b4xdaisyuikit/components/*.md)
+    1. Exact component guidance file count (skills/b4xdaisyuikit/components/*.md)
     2. Exact chapter/cookbook count (skills/b4xdaisyuikit/chapters/*.md)
     3. Exact reference count (skills/b4xdaisyuikit/references/*.md)
     4. Exact skill suite registry matrix (skills-registry.json)
@@ -57,7 +57,7 @@ $Version = $Version.TrimStart('v')
 Write-Host "==> Synchronizing README.md metrics:" -ForegroundColor Cyan
 Write-Host "    Version:     $Version" -ForegroundColor Gray
 Write-Host "    Skills:      $skillsCount modules" -ForegroundColor Gray
-Write-Host "    Components:  $componentCount native components" -ForegroundColor Gray
+Write-Host "    Component guides: $componentCount files" -ForegroundColor Gray
 Write-Host "    Cookbooks:   $chapterCount domain cookbooks" -ForegroundColor Gray
 Write-Host "    References:  $referenceCount doctrine references" -ForegroundColor Gray
 
@@ -102,17 +102,29 @@ $routerMatrixMarkdown = $routerSb.ToString().TrimEnd()
 # 4. Read README.md and Perform In-Place Replacements
 $readmeContent = Get-Content -LiteralPath $readmePath -Raw -Encoding UTF8
 
+$apiPath = Join-Path $RepoRoot 'skills\b4xdaisyuikit\references\component-api.json'
+$apiEntryCount = $componentCount
+if (Test-Path $apiPath) {
+    $apiObj = Get-Content -LiteralPath $apiPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    if ($apiObj -and $apiObj.components) {
+        $apiEntryCount = @($apiObj.components.PSObject.Properties.Name).Count
+    }
+}
+$totalSkillsCount = @($reg.skills).Count
+
 # Update Badges
 $readmeContent = $readmeContent -replace '(\[!\[GitHub Release\]\(https://img\.shields\.io/badge/Release-v)[0-9\.]+(-blue\.svg\))', "`${1}$Version`$2"
-$readmeContent = $readmeContent -replace '(\[!\[Library Parity\]\(https://img\.shields\.io/badge/Components-)[0-9]+(_(?:Classes|Components)-brightgreen\.svg\))', "`${1}$($componentCount)_Components-brightgreen.svg)"
-$readmeContent = $readmeContent -replace '(\[!\[Skills Suite\]\(https://img\.shields\.io/badge/Skills-)[0-9]+(_Modules-purple\.svg\))', "`${1}$($skillsCount)_Modules-purple.svg)"
+$readmeContent = $readmeContent -replace '(\[!\[API Catalog\]\(https://img\.shields\.io/badge/API_Catalog-)[0-9]+(_Entries-brightgreen\.svg\))', "`${1}$($apiEntryCount)_Entries-brightgreen.svg)"
+$readmeContent = $readmeContent -replace '(\[!\[Skills Suite\]\(https://img\.shields\.io/badge/Skills-)[0-9]+(_Modules-purple\.svg\))', "`${1}$($totalSkillsCount)_Modules-purple.svg)"
 
 # Update text references to component count & skills count if present
-$readmeContent = $readmeContent -replace 'The suite is comprised of \d+ specialized skills', "The suite includes $skillsCount production skills"
-$readmeContent = $readmeContent -replace 'Machine-readable skill index \(\d+ skills\)', 'Machine-readable skill index (production skills)'
+$readmeContent = $readmeContent -replace 'The suite (?:is comprised of|includes) \d+ (?:specialized|production) skills', "The suite includes $skillsCount production skills"
+$readmeContent = $readmeContent -replace 'Machine-readable skill index \(\d+ skills\)', "Machine-readable skill index ($totalSkillsCount skills)"
 $readmeContent = $readmeContent -replace '\b[0-9]+ Self-Contained Component Skill Files\b', "$componentCount Self-Contained Component Skill Files"
-$readmeContent = $readmeContent -replace '\bacross [0-9]+ native component classes\b', "across $componentCount native component classes"
-$readmeContent = $readmeContent -replace '\b\([0-9]+ components, [0-9]+ chapters, [0-9]+ references\)\b', "($componentCount components, $chapterCount chapters, $referenceCount references)"
+$readmeContent = $readmeContent -replace '\bacross [0-9]+ native component classes\b', "across $apiEntryCount component API catalog entries"
+$readmeContent = $readmeContent -replace '(API catalog contains )\d+( class entries)', "`${1}$apiEntryCount`$2"
+$readmeContent = $readmeContent -replace '(\*\*)\d+( class entries\*\*)', "`${1}$apiEntryCount`$2"
+$readmeContent = $readmeContent -replace '\([0-9]+ component guidance files, [0-9]+ chapters, [0-9]+ references\)', "($componentCount component guidance files, $chapterCount chapters, $referenceCount references)"
 
 # Replace or inject Skills Matrix between demarcation comments
 if ($readmeContent -match '<!-- AUTOGEN_SKILLS_START -->[\s\S]*?<!-- AUTOGEN_SKILLS_END -->') {

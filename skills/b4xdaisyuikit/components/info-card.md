@@ -6,7 +6,7 @@ DaisyUI `InfoCard` component for B4X (B4A Android).
 - **Class**: `B4XDaisyInfoCard`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyInfoCard.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyInfoCard.bas)
-- **Demo Reference**: B4XPageInfoCard.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageInfoCard.bas
 - **Web DaisyUI Mapping**: `.info-card` → `B4XDaisyInfoCard`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -90,6 +90,7 @@ Private Sub RenderExamples(Width As Int, Height As Int)
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `UpdateTheme`

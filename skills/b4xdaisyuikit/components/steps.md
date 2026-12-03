@@ -6,7 +6,7 @@ DaisyUI `Steps` component for B4X (B4A Android).
 - **Class**: `B4XDaisySteps`
 - **Lifecycle Type**: `Non-standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisySteps.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisySteps.bas)
-- **Demo Reference**: B4XPageSteps.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageSteps.bas
 - **Web DaisyUI Mapping**: `.steps` → `B4XDaisySteps`
 
 ## DaisyUI Web Class Translation
@@ -87,6 +87,7 @@ End Sub
 ## 6. Public Methods & APIs
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddStep(Text As String, Variant As String)`
@@ -127,6 +128,8 @@ End Sub
 - `UpdateTheme`
 - `Refresh`
 - `GetComputedHeight As Int`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

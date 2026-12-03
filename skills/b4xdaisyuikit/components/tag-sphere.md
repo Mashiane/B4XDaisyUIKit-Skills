@@ -6,7 +6,7 @@ DaisyUI `TagSphere` component for B4X (B4A Android).
 - **Class**: `B4XDaisyTagSphere`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyTagSphere.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyTagSphere.bas)
-- **Demo Reference**: B4XPageTagSphere.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageTagSphere.bas
 - **Web DaisyUI Mapping**: `.tag-sphere` → `B4XDaisyTagSphere`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -126,6 +126,7 @@ y = pageScroll.AddSectionTitle("1. Playground - 24 emoji, sliders, easings", y, 
 - `clearTags`
 - `Base_Resize(Width As Double, Height As Double)`
 - `Redraw`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

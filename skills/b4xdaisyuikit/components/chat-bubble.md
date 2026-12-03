@@ -6,7 +6,7 @@ DaisyUI `ChatBubble` component for B4X (B4A Android).
 - **Class**: `B4XDaisyChatBubble`
 - **Lifecycle Type**: `UNVERIFIED (no demo found)`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyChatBubble.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyChatBubble.bas)
-- **Demo Reference**: (none found — Documented-only; API extracted from library source)
+- **Demo Reference**: B4XPageDeclarativeDemo.bas
 - **Web DaisyUI Mapping**: `.chat-bubble` → `B4XDaisyChatBubble`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -59,10 +59,13 @@ bubble.Variant = "primary"
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView)`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `setId(Value As String)`
 - `getId As String`
 - `setFromId(Value As String)`
@@ -83,6 +86,7 @@ bubble.Variant = "primary"
 - `getMargin As String`
 - `SetAvatarVisible(Value As Boolean)`
 - `SetAvatarBitmap(bmpBmp As B4XBitmap, Tag As Object)`
+- `SetAvatarImage(Image As String)`
 - `SetAvatarStatus(Mode As String)`
 - `SetAvatarStatusColors(OnlineColor As Int, OfflineColor As Int)`
 - `GetAvatarOnlineColor As Int`

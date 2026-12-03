@@ -321,6 +321,30 @@ if ($b4aFirst -notlike "Build1=*") {
     $problems += ".b4a first line is '$b4aFirst' but must be 'Build1=...' (no comment/blank before the design-text header)"
 }
 
+# LibraryN wiring
+$libraryNames = @()
+foreach ($m in [regex]::Matches($b4aText, '(?m)^Library\d+=(.+)$')) { $libraryNames += $m.Groups[1].Value.Trim().ToLowerInvariant() }
+$numLibs = -1
+if ($b4aText -match '(?m)^NumberOfLibraries=(\d+)') { $numLibs = [int]$Matches[1] }
+if ($numLibs -ge 0 -and $numLibs -ne $libraryNames.Count) {
+    $problems += "NumberOfLibraries=$numLibs but $($libraryNames.Count) LibraryN lines"
+}
+
+# Companion chart wiring (SithasoMPACharts requires LibraryN=sithasompacharts + both #AdditionalJar directives)
+$allAppText = $b4aText + "`n" + (($basFiles | ForEach-Object { Get-Content $_.FullName -Raw }) -join "`n")
+$nonCommentAppText = (($allAppText -split "`r?`n") | Where-Object { $_ -notmatch "^\s*'" }) -join "`n"
+if ($nonCommentAppText -match '(?i)\bSithasoMPACharts\b') {
+    if ($libraryNames -notcontains "sithasompacharts") {
+        $problems += "SithasoMPACharts referenced in source but 'LibraryN=sithasompacharts' is missing from $($b4a.Name)"
+    }
+    if ($nonCommentAppText -notmatch '(?mi)^\s*#AdditionalJar:\s*mpChartLib(?:\.jar)?\s*$') {
+        $problems += "SithasoMPACharts referenced in source but '#AdditionalJar: mpChartLib' is missing"
+    }
+    if ($nonCommentAppText -notmatch '(?mi)^\s*#AdditionalJar:\s*kotlin-stdlib-2\.0\.21(?:\.jar)?\s*$') {
+        $problems += "SithasoMPACharts referenced in source but '#AdditionalJar: kotlin-stdlib-2.0.21' is missing"
+    }
+}
+
 # ModuleN wiring
 $moduleNames = @()
 foreach ($m in [regex]::Matches($b4aText, '(?m)^Module\d+=(.+)$')) { $moduleNames += $m.Groups[1].Value.Trim() }

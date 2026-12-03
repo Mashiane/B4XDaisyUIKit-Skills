@@ -48,9 +48,9 @@ contract/screens/<screen>.md
 ```
 
 All contract files use the front matter and IDs defined by `docs/contracts/CONTRACT-SCHEMA.md`. Templates:
-- application: [application-contract.template.md](../b4x-orchestrator/skills/b4x-application-planner/references/application-contract.template.md)
-- feature: [feature-contract.template.md](../b4x-orchestrator/skills/b4x-application-planner/references/feature-contract.template.md)
-- screen: [screen-contract.template.md](../b4x-orchestrator/references/screen-contract.template.md).
+- application: [application-contract.template.md](references/application-contract.template.md)
+- feature: [feature-contract.template.md](references/feature-contract.template.md)
+- screen: [screen-contract.template.md](references/screen-contract.template.md).
 
 ## Planning order
 

@@ -117,11 +117,12 @@ pwsh -File skills/b4x-verify/references/verify-conformance.ps1 -AppFolder <AppFo
 ### 8. Capture (L3 evidence)
 ```powershell
 pwsh -File skills/b4x-verify/references/capture-screens.ps1 -AppFolder <AppFolder> -Label <ScreenId>
-# fallback: user drops PNG into ux-review/screens/. With no device attached, capture is blocked — mark G6 OPEN, never PASS on manual drop alone.
+pwsh -File skills/b4x-verify/references/capture-screens.ps1 -AppFolder <AppFolder> -VerifyReceipt
+# fallback: user drops PNG into ux-review/screens/. With no device attached, capture is blocked - mark G6 OPEN, never PASS on manual drop alone. -VerifyReceipt rejects stale captures if .b4a/.bas changed after PNG capture.
 ```
 
 ### 9. Visual Review (L5)
-Run `b4x-verify/references/ux-review.md` `full` mode over `ux-review/screens/*.png` + `BUILD-WATCH-*.md`.
+Run `b4x-verify/references/ux-review.md` `full` mode over `ux-review/screens/*.png` + `BUILD-WATCH-*.md` in a separate critic context when available (avoid self-grading bias; target the highest-impact defect first, and keep the best candidate across the cap-3 loop rather than blindly keeping the last).
 - Mark `Verified at build` items from BUILD-WATCH, not `Verification Required`.
 - Cap severity at 5. Ship blocker = `severity≥4`.
 - Every finding carries `Rule:` + `Fix Ticket` (draft, NOT applied — `.bas` are locked).

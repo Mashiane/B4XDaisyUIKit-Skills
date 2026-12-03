@@ -116,6 +116,7 @@ Dim idx1 As Int = 0
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

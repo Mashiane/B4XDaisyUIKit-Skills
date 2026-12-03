@@ -6,7 +6,7 @@ DaisyUI `Window` component for B4X (B4A Android).
 - **Class**: `B4XDaisyWindow`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyWindow.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyWindow.bas)
-- **Demo Reference**: B4XPageWindow.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageWindow.bas
 - **Web DaisyUI Mapping**: `.window` → `B4XDaisyWindow`
 
 ## DaisyUI Web Class Translation
@@ -92,6 +92,7 @@ y = y + 200dip + 16dip
 - `ClearHeader`
 - `getTag As Object`
 - `setTag(Value As Object)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
@@ -134,5 +135,5 @@ y = y + 200dip + 16dip
 - `getVisible As Boolean`
 
 ## 7. Public Fields
-(none declared in packaged source)
+- `mBase As B4XView`
 

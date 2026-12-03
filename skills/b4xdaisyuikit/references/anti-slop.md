@@ -29,7 +29,7 @@ State the active mode in the first line of your response. If the user asks for a
 1. **At most three material findings**: Order strictly by user impact on mobile ergonomics and task completion. Minor nits go to a bulleted "noted, not blocking" footnote or are dropped. A wall of 15 nits conceals the one critical touch target or hierarchy defect that actually breaks the app.
 2. **Evidence, then the smallest correction**: Each finding must cite concrete observations in the rendered Android UI (specific view, coordinate offset, touch-target bounding box, contrast ratio) and propose the minimal code edit that resolves it.
 3. **Audit does not modify**: A review of existing work reports findings and stops. Never rewrite code under an audit prompt unless explicit instruction is given.
-4. **Polish does not conceal a redesign**: Preserve the screen's architectural structure, component choices, and functional scope. If a complete redesign is genuinely warranted, state the architectural case and request approval first.
+4. **Polish does not conceal a redesign**: Preserve the screen's architecture and functional scope. Visual treatment may change within the requested polish scope when it fixes generic or incoherent presentation. If the change would replace an approved product direction or alter navigation and behavior, state the case and seek direction before proceeding.
 5. **One coherent pass**: Fix related layout and spacing issues together. Do not perform speculative refactoring on regions that already function well.
 6. **Stop when it is coherent**: Once the screen is visually clear, ergonomically sound, and accessible, cease modifications. Avoid endless cosmetic micro-iterations.
 
@@ -41,22 +41,21 @@ When a mobile screen feels overwhelming or clumsy, remove clutter before adding 
 
 - **Strip redundant containers**: Prefer clean vertical spacing (`16dip` padding, `8dip` gap) over nesting every control inside its own `B4XDaisyCard`.
 - **Eliminate decorative noise**: Remove arbitrary horizontal divider lines, redundant badge labels, and decorative container borders that do not aid grouping.
-- **Enforce one primary CTA**: Ensure exactly one button per viewport carries `.setColor("primary")`. Subordinate actions must use `secondary`, `neutral`, `soft`, or `ghost`.
+- **Protect action hierarchy**: Make the main next step obvious. Use primary styling for the key action and subdued styling for secondary actions; use more than one strong action only when the task genuinely has parallel priorities.
 - **Consolidate form fields**: Group related inputs under a single `B4XDaisyFieldset` with a clear legend rather than scattering loose labels.
 - **Never simplify away essentials**: Do not remove field validation errors, touch padding, loading skeletons, empty state recovery actions, or accessibility contrast to make a screen look "cleaner."
 
 ---
 
-## 4. Mobile Calibration & Default Bans
+## 4. Mobile Calibration & Intentional Expression
 
-These defaults are non-negotiable unless explicit brand guidelines mandate an exception:
+These checks protect clarity and craft without forcing every app into the same visual template:
 
-- **One accent hue, locked**: Exactly one hue carries primary user focus across the screen. Neutrals (`base-100`, `base-200`, `base-300`, `base-content`) establish the surface plane; `primary` is reserved for key actions, progress, and active selection.
-- **One grey palette**: Warm greys or cool greys; never mix both in one app.
-- **Shape lock**: Establish a consistent radius scale (e.g. controls `rounded-field`, dialogs/cards `rounded-box`, chips `rounded-full`) and never violate it. Mixed radii read as mismatched widgets.
+- **Color with roles**: Keep semantic meaning and readable contrast consistent. A product may use several coordinated hues when its art direction calls for them; check that they reinforce a clear focal hierarchy.
+- **Shape with intent**: Repeated controls should feel related, but shape contrast can distinguish a hero object, content type, or action. Avoid random variation without meaning.
 - **One label per intent**: Do not mix "Submit", "Save", "Continue", and "Confirm" for the same conceptual action across screens.
 - **Touch target preservation**: No tappable surface smaller than `48dip` $\times$ `48dip` ($44\text{dip}$ absolute floor). Compact icons must be wrapped in `B4XDaisyIconButton`.
-- **No decorative glass or glowing gradients by default**: Use solid surfaces and subtle DaisyUI elevation. Avoid artificial neon borders, aura glows, or complex gradients unless explicitly requested.
+- **Effects earn their place**: Gradients, glow, texture, illustration, layered surfaces, or expressive motion are allowed when supported by available components/assets and tied to the product's character or a clear focal point. Limit them to a few intentional moments; check readability, performance, accessibility, and whether the screen still works without the effect.
 
 ---
 
@@ -66,9 +65,11 @@ Before approving any mobile screen at the G6 gate, verify these deterministic co
 
 | Metric | Required Value | Failure Consequence |
 | :--- | :---: | :--- |
-| **Distinct accent hues** | **1** | Visual competition; unclear primary action |
-| **Primary CTA buttons per viewport** | **1** | Fails visual hierarchy review |
+| **Distinct accent hues** | No fixed count | Fail only when colors obscure semantic roles, contrast, or focal hierarchy |
+| **Primary CTA buttons per viewport** | Usually 1 | Review any additional strong actions for a real parallel task |
 | **Minimum interactive target size** | $\ge 48\text{dip}$ | Fails Fitts's Law / WCAG 2.5.5 |
 | **Bottom dock navigation items** | $\le 5$ | Fails Hick's Law; causes tap collisions |
 | **Empty `Catch` blocks** | **0** | Fails `RULE-CODE-002` / `NEG-043` |
 | **Mandatory `pageScroll.AutoFit`** | **Present** | Fails `RULE-LAYOUT-003` / `NEG-011` |
+
+Run `b4x-verify/references/pre-scan.ps1` to verify the mechanical finish counts (`[FINISH-INERT]`, `[FINISH-CTA]`, `[FINISH-EMOJI]`, `[FINISH-RADIUS]`, `[FINISH-DUP-LABEL]`) programmatically before `verify-conformance.ps1`.

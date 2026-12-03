@@ -6,7 +6,7 @@ DaisyUI `Alert` component for B4X (B4A Android).
 - **Class**: `B4XDaisyAlert`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyAlert.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyAlert.bas)
-- **Demo Reference**: B4XPageAlert.bas
+- **Demo Reference**: B4XPageAlert.bas, B4XPageDeclarativeDemo.bas, B4XPageFlexLayoutDemo.bas
 - **Web DaisyUI Mapping**: `.alert` → `B4XDaisyAlert`
 
 ## DaisyUI Web Class Translation
@@ -84,6 +84,7 @@ End Sub
 | `Shadow` | Shadow | `String` | none | none|xs|sm|md|lg|xl|2xl |
 | `ActionSpacing` | Action Spacing | `Int` | 6 |  |
 | `AutoResize` | Auto Resize | `Boolean` | True |  |
+| `AutoHeight` | Auto Height | `Boolean` | True |  |
 | `BackgroundColor` | Background Color | `Color` | 0x00FFFFFF |  |
 | `BorderColor` | Border Color | `Color` | 0x00FFFFFF |  |
 | `TextColor` | Text Color | `Color` | 0x00FFFFFF |  |
@@ -100,6 +101,9 @@ End Sub
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `ClearActions`
@@ -115,6 +119,8 @@ End Sub
 - `getHeight As Float`
 - `setAutoResize(Value As Boolean)`
 - `getAutoResize As Boolean`
+- `setAutoHeight(Value As Boolean)`
+- `getAutoHeight As Boolean`
 - `setVariant(Value As String)`
 - `getVariant As String`
 - `setStyle(Value As String)`

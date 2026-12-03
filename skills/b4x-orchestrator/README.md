@@ -92,7 +92,7 @@ skills/
   b4x-regression/
 ```
 
-Do not place skill copies below `b4x-orchestrator/skills/`. Nested copies are not reliably discovered by skill loaders. Exception: `b4x-orchestrator/skills/*/references/` holds the canonical contract templates linked from the top-level planner/engineer/regression skills — do not move or duplicate them without updating those links.
+Do not place skill copies below `b4x-orchestrator/skills/`. Each skill (`b4x-application-planner`, `b4x-feature-engineer`, `b4x-regression`) holds its own canonical templates in its `references/` directory so it works standalone.
 
 ## Important design principle
 

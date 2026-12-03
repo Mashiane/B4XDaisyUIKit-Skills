@@ -6,7 +6,7 @@ DaisyUI `Accordion` component for B4X (B4A Android).
 - **Class**: `B4XDaisyAccordion`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyAccordion.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyAccordion.bas)
-- **Demo Reference**: B4XPageAccordion.bas
+- **Demo Reference**: B4XPageAccordion.bas, B4XPageDeclarativeDemo.bas
 - **Web DaisyUI Mapping**: `.accordion` → `B4XDaisyAccordion`
 
 ## DaisyUI Web Class Translation
@@ -14,7 +14,7 @@ DaisyUI `Accordion` component for B4X (B4A Android).
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `component` | ``collapse`` | Member | `.SetComponent(...)` | Native configuration |
-| `part` | ``collapse-title`, `collapse-content`` | Sub-Panel | `GetTitlePanel`, `GetContentPanel`, `GetActionsPanel` | Mount child views inside target sub-panel |
+| `part` | ``collapse-title`, `collapse-content`` | Sub-Panel | `getContentView` (on child `B4XDaisyCollapse`) | Mount child views inside target collapse content view |
 | `modifier` | ``collapse-arrow`, `collapse-plus`, `collapse-open`, `collapse-close`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 
 ### Web DaisyUI HTML Syntax
@@ -91,7 +91,7 @@ y = y + acc.GetComputedHeight + 16dip
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `UpdateTheme`
 - `Refresh`
-- `AddItem(Item As B4XDaisyCollapse)`
+- `AddItem(itemCollapse As B4XDaisyCollapse)`
 - `HandleChildRequestOpen(RequestedChild As B4XDaisyCollapse)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `setOpenOnlyOne(Value As Boolean)`
@@ -118,6 +118,8 @@ y = y + acc.GetComputedHeight + 16dip
 - `SetItemVisible(ItemTag As Object, Value As Boolean)`
 - `GetComputedHeight As Int`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `RemoveViewFromParent`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -132,6 +134,7 @@ y = y + acc.GetComputedHeight + 16dip
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

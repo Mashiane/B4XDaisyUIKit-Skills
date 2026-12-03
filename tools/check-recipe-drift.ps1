@@ -21,7 +21,7 @@ foreach ($jf in @('component-api.json','component-events.json','component-proper
   foreach ($m in ([regex]'B4XDaisy[A-Za-z0-9]+').Matches($jt)) { $known[$m.Value] = $true }
 }
 # - B4XDaisyXxx: Wildcard placeholder in cautionary guidelines (e.g. never copy B4XDaisyXxx.bas).
-$allow = @('B4XDaisyUIKit','B4XDaisyUIKitDemo','B4XDaisyFlexItem','B4XDaisyFlexLayout','B4XDaisyFlexPanel','B4XDaisyGrid','B4XDaisyXxx')
+$allow = @('B4XDaisyUIKit','B4XDaisyUIKitDemo','B4XDaisyUIKitDist','B4XDaisyFlexItem','B4XDaisyFlexLayout','B4XDaisyFlexPanel','B4XDaisyGrid','B4XDaisyXxx')
 $files = @()
 $files += Get-ChildItem -LiteralPath (Join-Path $skill 'chapters') -Filter '*.md' -File
 $files += Get-ChildItem -LiteralPath (Join-Path $skill 'references') -Filter '*.md' -File | Where-Object { $_.Name -notin @('component-manifest.md','api-cheat-sheet.md') }
@@ -33,8 +33,8 @@ foreach ($f in $files) {
     foreach ($m in ([regex]'B4XDaisy[A-Za-z0-9]+').Matches($line)) {
       $tok = $m.Value; $seen[$tok] = $true
       # Negative mention asserts absence — not a usage claim:
-      # "no B4XDaisyX", "never invent a B4XDaisyX", "B4XDaisyX does not exist".
-      if ($line -match "(?i)\bno\s+$tok" -or ($line -match "(?i)never invent" -and $line -match [regex]::Escape($tok)) -or ($line -match [regex]::Escape($tok) + "(?i)\s+does not exist")) { continue }
+      # "no B4XDaisyX", "never invent a B4XDaisyX", "do not invent a B4XDaisyX", "B4XDaisyX does not exist".
+      if ($line -match "(?i)\bno\s+(?:separate\s+)?$tok" -or ($line -match "(?i)(never|do not)\s+invent" -and $line -match [regex]::Escape($tok)) -or ($line -match [regex]::Escape($tok) + "(?i)\s+does not exist")) { continue }
       if (-not $known.ContainsKey($tok) -and $allow -notcontains $tok) {
         $key = "$($f.FullName.Replace($root,'')) :: $tok"
         $unknown[$key] = $true

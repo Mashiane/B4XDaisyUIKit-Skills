@@ -115,6 +115,7 @@ DaisyUI `CanvasSpinner` component for B4X (B4A Android).
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

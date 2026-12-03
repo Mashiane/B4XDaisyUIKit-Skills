@@ -58,6 +58,7 @@ fp.Wrap = True
 - `GetComputedHeight As Int`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `GetContentPanel As B4XView`

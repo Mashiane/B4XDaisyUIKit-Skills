@@ -2,7 +2,7 @@
 
 This document lists all available custom views, their event hooks, designer properties, and public methods. Use this reference when building user interfaces dynamically.
 
-Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC. Do not edit by hand — regenerate with sd5-book-to-skill/scripts.
+Auto-generated from the packaged library source (v0.98) on 2026-12-02 13:37 UTC. Do not edit by hand — regenerate with sd5-book-to-skill/scripts.
 
 ## Table of Contents
 
@@ -37,6 +37,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - [B4XDaisyCollapseContent](#b4xdaisycollapsecontent)
 - [B4XDaisyCollapseTitle](#b4xdaisycollapsetitle)
 - [B4XDaisyColorWheel](#b4xdaisycolorwheel)
+- [B4XDaisyColumn](#b4xdaisycolumn)
 - [B4XDaisyCountdown](#b4xdaisycountdown)
 - [B4XDaisyCountdownItem](#b4xdaisycountdownitem)
 - [B4XDaisyDashboard](#b4xdaisydashboard)
@@ -84,6 +85,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - [B4XDaisyRadioGroup](#b4xdaisyradiogroup)
 - [B4XDaisyRange](#b4xdaisyrange)
 - [B4XDaisyRating](#b4xdaisyrating)
+- [B4XDaisyRow](#b4xdaisyrow)
+- [B4XDaisyScaffold](#b4xdaisyscaffold)
 - [B4XDaisySegment](#b4xdaisysegment)
 - [B4XDaisySelect](#b4xdaisyselect)
 - [B4XDaisySheetModal](#b4xdaisysheetmodal)
@@ -136,7 +139,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `UpdateTheme`
 - `Refresh`
-- `AddItem(Item As B4XDaisyCollapse)`
+- `AddItem(itemCollapse As B4XDaisyCollapse)`
 - `HandleChildRequestOpen(RequestedChild As B4XDaisyCollapse)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `setOpenOnlyOne(Value As Boolean)`
@@ -163,6 +166,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SetItemVisible(ItemTag As Object, Value As Boolean)`
 - `GetComputedHeight As Int`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `RemoveViewFromParent`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -177,6 +182,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -265,6 +271,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeaderBold As Boolean`
 - `setButtonGhosted(Value As Boolean)`
 - `getButtonGhosted As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -308,6 +315,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 | `Shadow` | String | `none` | Elevation shadow level |
 | `ActionSpacing` | Int | `6` | Spacing in dip between action views |
 | `AutoResize` | Boolean | `True` | Automatically resize height to fit content. |
+| `AutoHeight` | Boolean | `True` | Automatically resize height to fit multi-line content. |
 | `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
 | `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
 | `TextColor` | Color | `0x00FFFFFF` | Override label text color. |
@@ -321,6 +329,9 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `ClearActions`
@@ -336,6 +347,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Float`
 - `setAutoResize(Value As Boolean)`
 - `getAutoResize As Boolean`
+- `setAutoHeight(Value As Boolean)`
+- `getAutoHeight As Boolean`
 - `setVariant(Value As String)`
 - `getVariant As String`
 - `setStyle(Value As String)`
@@ -519,6 +532,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Wrap(Child As B4XView) As B4XView`
 - `getContentContainer As B4XView`
 - `getContainer As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
 - `Refresh`
@@ -608,6 +622,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `GetActualHeight As Int`
 - `GetActualWidth As Int`
@@ -677,6 +695,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setRoundedBox(Value As Boolean)`
 - `getRoundedBox As Boolean`
 - `setGlobalMask(MaskName As String)`
+- `setSize(Value As String)`
+- `getSize As String`
 - `setAvatarSize(Size As Object)`
 - `setWidth(Value As Object)`
 - `setHeight(Value As Object)`
@@ -738,6 +758,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -826,9 +850,11 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `setWidth(Value As Object)`
+- `getPreferredWidth As Int`
 - `getWidth As Float`
 - `setHeight(Value As Object)`
 - `getHeight As Float`
@@ -960,9 +986,11 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
+- `Reflow(Width As Int) As Int`
 - `Refresh`
 - `AddBadgeItem(Id As String, Text As String)`
 - `RemoveBadgeItem(Id As String)`
@@ -1233,6 +1261,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `boombutton_Click(Tag As Object)`
 - `boombtn_Click`
 - `boombackdrop_Click`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -1302,6 +1331,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `UpdateTheme`
@@ -1421,6 +1451,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getWide As Boolean`
 - `setBlock(Value As Boolean)`
 - `getBlock As Boolean`
+- `setFlexFill(Value As Boolean)`
+- `getFlexFill As Boolean`
 - `setSquare(Value As Boolean)`
 - `getSquare As Boolean`
 - `setCircle(Value As Boolean)`
@@ -1445,6 +1477,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTextAlignment As String`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
@@ -1524,6 +1557,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -1627,6 +1661,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `BringToFront`
 - `SendToBack`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -1673,6 +1708,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -1716,6 +1752,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getWidth As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -1772,6 +1809,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTag As Object`
 - `setAutoResize(Value As Boolean)`
 - `getAutoResize As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setLeft(Value As Int)`
 - `getLeft As Int`
@@ -1898,6 +1936,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -1967,6 +2006,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -2131,10 +2171,13 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView)`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `setId(Value As String)`
 - `getId As String`
 - `setFromId(Value As String)`
@@ -2155,6 +2198,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getMargin As String`
 - `SetAvatarVisible(Value As Boolean)`
 - `SetAvatarBitmap(bmpBmp As B4XBitmap, Tag As Object)`
+- `SetAvatarImage(Image As String)`
 - `SetAvatarStatus(Mode As String)`
 - `SetAvatarStatusColors(OnlineColor As Int, OfflineColor As Int)`
 - `GetAvatarOnlineColor As Int`
@@ -2317,6 +2361,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `RequestFocus`
@@ -2384,6 +2429,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
@@ -2513,6 +2559,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `UpdateTheme`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `setOpened(Value As Boolean)`
 - `setOpen(Value As Boolean)`
 - `getOpened As Boolean`
@@ -2574,6 +2622,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -2618,6 +2667,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -2672,6 +2722,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -2715,6 +2766,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getIndicatorHeight As Int`
 - `setInitialColor(Value As Int)`
 - `getInitialColor As Int`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `setWheelThickness(Thickness As Int)`
@@ -2745,6 +2797,59 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getVisible As Boolean`
 - `setVisible(Value As Boolean)`
 - `Release`
+
+---
+
+## B4XDaisyColumn
+
+### Events
+
+- `Click`
+- `LongClick`
+
+### Designer Properties
+
+| Property Key | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `Spacing` | Int | `12` | Vertical spacing between child elements in dip. |
+| `PaddingLeft` | Int | `0` | Left padding in dip. |
+| `PaddingTop` | Int | `0` | Top padding in dip. |
+| `PaddingRight` | Int | `0` | Right padding in dip. |
+| `PaddingBottom` | Int | `0` | Bottom padding in dip. |
+| `HorizontalAlignment` | String | `Start` | Horizontal gravity alignment. |
+| `VerticalAlignment` | String | `Top` | Vertical gravity alignment. |
+| `BackgroundColor` | Color | `0x00000000` | Background color. |
+
+### Public Methods
+
+- `Initialize(Callback As Object, EventName As String)`
+- `DesignerCreateView(Base As Object, lblText As Label, Props As Map)`
+- `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `setStaging(Host As B4XView)`
+- `getStaging As B4XView`
+- `Add(Child As Object)`
+- `AddWrap(Child As Object)`
+- `AddWithDimensions(Child As Object, WidthDip As Int, HeightDip As Int)`
+- `AddWithMargins(Child As Object, LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)`
+- `AddSpacer(Height As Int) As View`
+- `AddFlexSpacer(Weight As Float) As View`
+- `AddDivider(Text As String) As B4XDaisyDivider`
+- `Clear`
+- `RemoveChild(Child As Object)`
+- `Reflow(AvailWidth As Int) As Int`
+- `setSpacing(SpacingDip As Int)`
+- `getSpacing As Int`
+- `SetPadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)`
+- `setHorizontalAlignment(Align As String)`
+- `getHorizontalAlignment As String`
+- `setVerticalAlignment(Align As String)`
+- `getVerticalAlignment As String`
+- `setBackgroundColor(Color As Int)`
+- `getBackgroundColor As Int`
+- `getTag As Object`
+- `setTag(Tag As Object)`
+- `getNativeLayout As JavaObject`
+- `getChildCount As Int`
 
 ---
 
@@ -2780,6 +2885,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddItem(Item As B4XDaisyCountdownItem)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `RemoveItem(Item As B4XDaisyCountdownItem)`
@@ -2872,6 +2978,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setTargetWidth(Value As Int)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `getValue As Int`
@@ -3055,6 +3162,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Refresh`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getItem1View As B4XView`
 - `getItem2View As B4XView`
@@ -3179,6 +3287,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setTop(Value As Int)`
 - `getTop As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `GetComputedHeight As Int`
@@ -3226,6 +3335,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `StartAnimation`
@@ -3340,6 +3450,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `RemoveViewFromParent`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
@@ -3456,6 +3567,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getCollapseWidth As String`
 - `setRailWidth(Value As String)`
 - `getRailWidth As String`
+- `setRailMode(Value As Boolean)`
+- `getRailMode As Boolean`
 - `setNormalWidth(Value As String)`
 - `getNormalWidth As String`
 - `setIsCollapsed(Value As Boolean)`
@@ -3500,6 +3613,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTextColorVariant As String`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `UpdateTheme`
 - `Refresh`
@@ -3591,6 +3705,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -3756,6 +3871,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
@@ -3957,6 +4073,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setHeight(Value As Int)`
 - `getHeight As Int`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -4050,6 +4167,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 - `Release`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -4202,6 +4320,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getAlpha As Float`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `UpdateTheme`
 - `Refresh`
@@ -4256,6 +4375,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 | `MultiSelect` | Boolean | `False` | Allow multiple selection like checkboxes. |
 | `Orientation` | String | `horizontal` | Layout orientation. |
 | `Duration` | Int | `300` | Layout transition duration in milliseconds (0 to disable). |
+| `LabelAbove` | String | `` | Optional label text displayed above the filter. |
 | `Width` | String | `w-full` | Sizing width token. |
 | `Height` | String | `h-auto` | Sizing height token. |
 | `Padding` | String | `` | Spacing padding token. |
@@ -4296,6 +4416,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getCloseIcon As String`
 - `setMultiSelect(Value As Boolean)`
 - `getMultiSelect As Boolean`
+- `setLabelAbove(Value As String)`
+- `getLabelAbove As String`
 - `setOrientation(Value As String)`
 - `getOrientation As String`
 - `setDuration(Value As Int)`
@@ -4321,6 +4443,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getSelectedIds As List`
 - `Refresh`
 - `UpdateTheme`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `RemoveViewFromParent`
 - `GetComputedHeight As Int`
@@ -4332,7 +4456,6 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
-- `View As B4XView`
 
 ---
 
@@ -4429,6 +4552,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `GetComputedHeight As Int`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `GetContentPanel As B4XView`
@@ -4550,6 +4674,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 ### Public Methods
 
 - `Initialize(Callback As Object, EventName As String)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
@@ -4721,7 +4846,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 
 ---
 
@@ -4818,10 +4946,13 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setTop(Value As Int)`
 - `getTop As Int`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -4897,6 +5028,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getClickable As Boolean`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `GetComputedWidth As Int`
@@ -4935,6 +5070,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `getRounded As Boolean`
 - `setRounded(Value As Boolean)`
 - `getCornersRadius As Int`
@@ -4963,6 +5100,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -5000,6 +5138,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
@@ -5101,6 +5240,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `UpdateTheme`
@@ -5172,12 +5312,82 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 
 ## B4XDaisyInput
 
+### Events
+
+- `TextChanged (Old As String, New As String)`
+- `EnterPressed (Text As String)`
+- `FocusChanged (HasFocus As Boolean)`
+- `Click (Tag As Object)`
+- `PrependClick`
+- `AppendClick`
+- `Clear`
+- `DateSelected (DateTick As Long, FormattedDate As String)`
+- `TimeSelected (Hour As Int, Minute As Int)`
+
+### Designer Properties
+
+| Property Key | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `Variant` | String | `none` | DaisyUI color variant applied To border color. |
+| `Size` | String | `md` | DaisyUI size variant controlling height And font-size. |
+| `Text` | String | `` | Current input text value. |
+| `Placeholder` | String | `Type here` | Placeholder text shown inside the input when empty. |
+| `HintText` | String | `` | Helper text displayed below the input (maps To CSS .label standalone pattern). |
+| `ErrorText` | String | `` | Text displayed below the input when in the error validation state. |
+| `RequiredErrorText` | String | `` | Error text shown when the required field is empty. |
+| `MinLengthErrorText` | String | `` | Error text shown when the input is shorter than Min Length. |
+| `MaxLengthErrorText` | String | `` | Error text shown when the input exceeds Max Length. |
+| `PatternErrorText` | String | `` | Error text shown when the Validation Pattern does not match. |
+| `LabelAbove` | String | `` | Label text. When FloatingLabel=True this becomes the floating label; otherwise shown above the input. |
+| `InputType` | String | `text` | Keyboard input Type For the native EditText. |
+| `DateFormat` | String | `yyyy-MM-dd` | Date format string for date picker (e.g. yyyy-MM-dd, dd/MM/yyyy). |
+| `TimeFormat` | String | `HH:mm` | Time format string for time picker (e.g. HH:mm, hh:mm a). |
+| `Is24Hours` | Boolean | `True` | Use 24-hour format for time picker. |
+| `MinValue` | String | `0` | Minimum value for stepper input type. |
+| `MaxValue` | String | `100` | Maximum value for stepper input type. |
+| `StepValue` | String | `1` | Increment/decrement amount for stepper input type. |
+| `PasswordChar` | String | `*` | Character to use for password masking. Defaults to * (asterisk). |
+| `IconLeft` | String | `` | Left-side SVG icon asset filename. |
+| `IconRight` | String | `` | Right-side SVG icon asset filename. |
+| `LabelLeft` | String | `` | Left-side text label inside input. |
+| `LabelRight` | String | `` | Right-side text label inside input. |
+| `FloatingLabel` | Boolean | `False` | If True the label floats between placeholder and above-input positions. |
+| `Required` | Boolean | `False` | Whether this field is required. |
+| `ValidationPattern` | String | `` | Regular expression pattern For validation. |
+| `MinLength` | Int | `0` | Minimum character count. |
+| `MaxLength` | Int | `0` | Maximum character count. |
+| `Radius` | String | `theme` | Corner radius token. |
+| `Enabled` | Boolean | `True` | Whether the input is enabled. |
+| `SingleLine` | Boolean | `True` | Restrict input To a single line. |
+| `Visible` | Boolean | `True` | Controls view visibility. |
+| `BackgroundColor` | Color | `0x00000000` | Override background color. |
+| `TextColor` | Color | `0x00000000` | Override text color. |
+| `PlaceholderColor` | Color | `0x00000000` | Override placeholder color. |
+| `Padding` | String | `` | Tailwind spacing utility. |
+| `Shadow` | String | `none` | Elevation shadow level. |
+| `ImeOptions` | String | `normal` | Keyboard action button (IME options) For the native EditText. |
+| `SearchIcon` | String | `magnifying-glass-solid.svg` | Leading search icon asset (used when InputType = search and IconLeft is empty). |
+| `ClearIcon` | String | `xmark-solid.svg` | Trailing clear button icon asset (used when InputType = search). |
+| `ShowClearButton` | String | `always` | When to show the search clear button (InputType = search). |
+| `Gravity` | String | `LEFT` | Horizontal text alignment within the input. |
+| `Typeface` | String | `DEFAULT` | Font family For the input text. |
+| `MaxLines` | Int | `1` | Maximum visible lines (set > 1 For multiline input). |
+| `MinLines` | Int | `1` | Minimum visible lines For multiline input. |
+| `AllCaps` | Boolean | `False` | Force all input text To uppercase. |
+| `ReadOnly` | Boolean | `False` | Makes the input read-only (selectable but Not editable). |
+| `CursorVisible` | Boolean | `True` | Whether the text cursor is visible. |
+| `LetterSpacing` | Float | `0` | Extra spacing between characters (em units, 0 = normal). |
+| `Alpha` | Float | `1.0` | View opacity from 0 (invisible) To 1 (fully opaque). |
+| `AutoHeight` | Boolean | `False` | Auto-grow height based on text lines (multiline only). |
+| `NoAutoFill` | Boolean | `True` | Prevent Android autofill service and yellow background highlight overlay. |
+
 ### Public Methods
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`
@@ -5398,6 +5608,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -5435,6 +5646,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `ResizeToFitContent`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `RegisterTemplate(TemplateName As String, Callback As Object, EventName As String)`
 - `AddRowDataWithTemplate(Data As Map, TemplateName As String) As Int`
@@ -5497,6 +5710,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setAutoHeight(Value As Boolean)`
 - `getAutoHeight As Boolean`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Release`
 - `GetCurrentRowPanel As B4XView`
@@ -5556,6 +5770,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setColor(Value As Int)`
 - `getColor As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -5673,6 +5888,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SetPopupMode(Value As Boolean)`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -5800,6 +6016,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `GetComputedHeight As Int`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `CreateView(Parent As B4XView, Tag As Object)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`
@@ -6041,6 +6258,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Float`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
@@ -6097,6 +6315,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`
@@ -6228,11 +6447,18 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
 
 ## B4XDaisyPageScroll
+
+### Events
+
+- `ScrollStart`
+- `Scrolling (Position As Int)`
+- `ScrollEnd`
 
 ### Designer Properties
 
@@ -6302,6 +6528,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getHeight As Int`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -6379,6 +6606,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setGapX(Value As Int)`
 - `getTag As Object`
 - `setTag(Value As Object)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Refresh`
 - `GetActualPageCount As Int`
@@ -6429,6 +6657,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `Base_Resize(Width As Int, Height As Int)`
 - `LoadFile(Dir As String, FileName As String)`
 - `LoadAsset(FileName As String)`
@@ -6557,6 +6786,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `GetValueList As List`
 - `GetValue As String`
 - `GetDisplayValue As String`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -6698,6 +6928,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `setTooltipOpen(Value As Boolean)`
 - `getTooltipOpen As Boolean`
 - `GetComputedHeight As Int`
+- `getPreferredHeight As Int`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `RemoveViewFromParent`
 - `setWidth(Value As Int)`
@@ -6747,6 +6979,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `getPreferredHeight As Int`
+- `getPreferredWidth As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `DrawComponent`
 - `SetValueAnimated(NewValue As Float, Duration As Int)`
@@ -6766,8 +7000,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getText As String`
 - `setVariant(NewVariant As String)`
 - `getVariant As String`
-- `setSize(Value As Object)`
-- `getSize As Float`
+- `setSize(Size As String)`
+- `getSize As String`
 - `getWidth As Float`
 - `getHeight As Float`
 - `setThickness(NewThickness As String)`
@@ -6794,6 +7028,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getBorderColor As Int`
 - `setBorderWidth(NewBorderWidth As String)`
 - `getBorderWidth As String`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `GetComputedHeight As Int`
@@ -6893,6 +7128,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `RequestFocus`
@@ -6961,6 +7197,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
@@ -7160,6 +7397,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
@@ -7267,6 +7505,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
@@ -7291,6 +7530,130 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
+
+---
+
+## B4XDaisyRow
+
+### Events
+
+- `Click`
+- `LongClick`
+
+### Designer Properties
+
+| Property Key | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `Spacing` | Int | `12` | Horizontal spacing between child elements in dip. |
+| `PaddingLeft` | Int | `0` | Left padding in dip. |
+| `PaddingTop` | Int | `0` | Top padding in dip. |
+| `PaddingRight` | Int | `0` | Right padding in dip. |
+| `PaddingBottom` | Int | `0` | Bottom padding in dip. |
+| `HorizontalAlignment` | String | `Start` | Horizontal gravity alignment. |
+| `VerticalAlignment` | String | `Center` | Vertical gravity alignment. |
+| `BackgroundColor` | Color | `0x00000000` | Background color. |
+| `WeightSum` | Float | `-1` | Optional total weight sum (-1 = automatic). |
+
+### Public Methods
+
+- `getRowHeight As Int`
+- `setStaging(Host As B4XView)`
+- `getStaging As B4XView`
+- `Initialize(Callback As Object, EventName As String)`
+- `DesignerCreateView(Base As Object, lblText As Label, Props As Map)`
+- `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `Add(Child As Object)`
+- `AddWithWeight(Child As Object, Weight As Float)`
+- `AddWithDimensions(Child As Object, WidthDip As Int, HeightDip As Int)`
+- `AddWithMargins(Child As Object, LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)`
+- `AddSpacer(Width As Int) As View`
+- `AddFlexSpacer(Weight As Float) As View`
+- `AddDivider As B4XDaisyDivider`
+- `Clear`
+- `RemoveChild(Child As Object)`
+- `Reflow(AvailWidth As Int) As Int`
+- `setSpacing(SpacingDip As Int)`
+- `getSpacing As Int`
+- `SetPadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)`
+- `setHorizontalAlignment(Align As String)`
+- `getHorizontalAlignment As String`
+- `setVerticalAlignment(Align As String)`
+- `getVerticalAlignment As String`
+- `setWeightSum(Weight As Float)`
+- `getWeightSum As Float`
+- `setBackgroundColor(Color As Int)`
+- `getBackgroundColor As Int`
+- `getTag As Object`
+- `setTag(Tag As Object)`
+- `getNativeLayout As JavaObject`
+- `getChildCount As Int`
+
+---
+
+## B4XDaisyScaffold
+
+### Events
+
+- `Back (Tag As Object)`
+- `FabClick (Tag As Object)`
+- `DockClick (ItemId As String)`
+
+### Designer Properties
+
+| Property Key | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `NavbarHeight` | Int | `56` | Top navbar height in dip. |
+| `HasNavbar` | Boolean | `True` | Show top navbar. |
+| `Title` | String | `Title` | Top navbar title. |
+| `Variant` | String | `base-100` | Navbar color variant. |
+| `WithBackNavigation` | Boolean | `False` | Show back navigation button. |
+| `BottomBarHeight` | Int | `64` | Bottom dock / bar height in dip. |
+| `HasBottomBar` | Boolean | `False` | Show bottom dock / bar. |
+| `HasFab` | Boolean | `False` | Show floating action button. |
+| `FabSize` | Int | `56` | Floating action button size in dip. |
+| `FabMargin` | Int | `16` | Floating action button margin from corner in dip. |
+| `BodyPadding` | Int | `16` | Padding around scrollable body column in dip. |
+| `BodySpacing` | Int | `12` | Vertical spacing between body elements in dip. |
+
+### Public Methods
+
+- `Initialize(Callback As Object, EventName As String) As B4XDaisyScaffold`
+- `DesignerCreateView(Base As Object, lblText As Label, Props As Map)`
+- `Create(Parent As B4XView) As B4XDaisyScaffold`
+- `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XDaisyScaffold`
+- `getStage As B4XView`
+- `Title(Title As String) As B4XDaisyScaffold`
+- `Subtitle(Subtitle As String) As B4XDaisyScaffold`
+- `Variant(Variant As String) As B4XDaisyScaffold`
+- `WithBackNavigation(ShowBack As Boolean) As B4XDaisyScaffold`
+- `NavbarHeight(HeightDip As Int) As B4XDaisyScaffold`
+- `HasNavbar(Show As Boolean) As B4XDaisyScaffold`
+- `TopBar(Bar As Object) As B4XDaisyScaffold`
+- `getNavbar As B4XDaisyNavbar`
+- `BottomBar(Bar As Object, HeightDip As Int) As B4XDaisyScaffold`
+- `BottomDock(dock As B4XDaisyDock) As B4XDaisyScaffold`
+- `BottomDockView(Bar As B4XView, Dock As Object, HeightDip As Int) As B4XDaisyScaffold`
+- `BottomBarHeight(HeightDip As Int) As B4XDaisyScaffold`
+- `HasBottomBar(Show As Boolean) As B4XDaisyScaffold`
+- `getBodyColumn As B4XDaisyColumn`
+- `Body(Content As Object) As B4XDaisyScaffold`
+- `PagePadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int) As B4XDaisyScaffold`
+- `BodyPadding(PaddingDip As Int) As B4XDaisyScaffold`
+- `Spacing(SpacingDip As Int) As B4XDaisyScaffold`
+- `Clear`
+- `getBodyChildCount As Int`
+- `FAB(Fab As Object) As B4XDaisyScaffold`
+- `FABView(Fab As B4XView, Fab As Object) As B4XDaisyScaffold`
+- `FabSize(SizeDip As Int) As B4XDaisyScaffold`
+- `FabMargin(MarginDip As Int) As B4XDaisyScaffold`
+- `HasFab(Show As Boolean) As B4XDaisyScaffold`
+- `Build As B4XView`
+- `Resize(Width As Int, Height As Int)`
+- `IME_HeightChanged(NewHeight As Int, OldHeight As Int)`
+- `getRoot As B4XView`
+- `getView As B4XView`
+- `getTag As Object`
+- `setTag(Tag As Object)`
 
 ---
 
@@ -7332,6 +7695,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SetValue(NewValue As String)`
 - `GetValue As String`
 - `Base_Resize(Width As Double, Height As Double)`
+- `Reflow(AvailableWidth As Int) As Int`
 - `Clear`
 - `RemoveButton(Value As String)`
 - `SetButtonEnabled(Value As String, Enabled As Boolean)`
@@ -7354,6 +7718,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getShadow As String`
 - `setButtonLayout(Value As String)`
 - `getButtonLayout As String`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -7373,12 +7738,39 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 
 ## B4XDaisySelect
 
+### Events
+
+- `Changed (Index As Int, Key As String, Value As String)`
+- `Click (Tag As Object)`
+
+### Designer Properties
+
+| Property Key | Type | Default | Description |
+| :--- | :--- | :--- | :--- |
+| `Variant` | String | `none` | DaisyUI color variant applied to border and focus outline. |
+| `Size` | String | `md` | DaisyUI size variant controlling height and font-size. |
+| `Placeholder` | String | `Pick an option` | Placeholder text shown when no item is selected. |
+| `LabelAbove` | String | `` | Optional label text displayed above the select trigger. |
+| `HintText` | String | `` | Helper text displayed below the select trigger. |
+| `Required` | Boolean | `False` | Whether an option must be selected. |
+| `ErrorText` | String | `` | Error text displayed below the select when validation fails. |
+| `Radius` | String | `theme` | Corner radius token for the select trigger. |
+| `Enabled` | Boolean | `True` | Whether the select is enabled. |
+| `Visible` | Boolean | `True` | Controls view visibility. |
+| `BackgroundColor` | Color | `0x00000000` | Override background color for the trigger. |
+| `TextColor` | Color | `0x00000000` | Override text color for the selected value. |
+| `Shadow` | String | `none` | Elevation shadow level for the trigger. |
+| `Alpha` | Float | `1.0` | View opacity from 0 (invisible) to 1 (fully opaque). |
+| `MaxDropdownRows` | Int | `5` | Maximum number of visible rows in the dropdown before scrolling. |
+| `ActiveColor` | String | `none` | Variant applied to the background and content color of the selected item in the dropdown. none = follow Variant. |
+
 ### Public Methods
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`
@@ -7517,6 +7909,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getScrollPanel As B4XView`
 - `getScrollView As B4XView`
 - `getContentBox As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getScrollOffset As Int`
 - `setScrollOffset(Value As Int)`
@@ -7680,6 +8073,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getShineDistanceMultiple As Float`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -7753,6 +8150,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
@@ -7920,6 +8318,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getPenColor As Int`
 - `setBackgroundColor(Value As Int)`
 - `getBackgroundColor As Int`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `GetComputedWidth As Int`
@@ -7995,6 +8394,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `AddLayer(ChildView As B4XView) As Int`
@@ -8077,7 +8477,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getContentHeight As Int`
 - `UpdateTheme`
 - `Refresh`
-- `AddItem(Item As B4XDaisyStatItem)`
+- `AddItem(itemStat As B4XDaisyStatItem)`
 - `AddItem1(EventName As String, Title As String, Value As String) As B4XDaisyStatItem`
 - `AddItem2(EventName As String, Title As String, Value As String, Description As String) As B4XDaisyStatItem`
 - `StartAnimation`
@@ -8114,6 +8514,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -8237,6 +8638,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ---
@@ -8268,6 +8670,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `CenterInParent(Parent As B4XView)`
@@ -8339,6 +8742,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddStep(Text As String, Variant As String)`
@@ -8379,6 +8783,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `GetComputedHeight As Int`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -8423,6 +8829,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Base_Resize(Width As Double, Height As Double)`
 - `ResizeToParent(ParentView As B4XView)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `GetActualHeight As Int`
 - `GetActualWidth As Int`
@@ -8512,6 +8922,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Toggle`
@@ -8765,6 +9176,10 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 
 ---
@@ -8796,6 +9211,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddTab(Text As String)`
@@ -8812,6 +9228,8 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `ClearTabs`
 - `getTabCount As Int`
 - `GetComputedHeight As Int`
+- `getPreferredHeight As Int`
+- `getPreferredWidth As Int`
 - `setActiveIndex(Value As Int)`
 - `getActiveIndex As Int`
 - `setStyle(Value As String)`
@@ -8928,6 +9346,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `clearTags`
 - `Base_Resize(Width As Double, Height As Double)`
 - `Redraw`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`
@@ -9003,6 +9422,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `GetComputedHeight As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `setText(Value As String)`
@@ -9129,8 +9549,11 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getVariant As String`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
@@ -9210,6 +9633,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `getVisible As Boolean`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
 - `GetContentHeight As Int`
@@ -9379,6 +9803,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `RequestFocus`
@@ -9447,6 +9872,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
@@ -9595,6 +10021,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `SetCustomContent(CustomView As B4XView)`
 - `BringToFront`
 - `GetComputedHeight As Int`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetActualHeight As Int`
 - `GetActualWidth As Int`
@@ -9827,6 +10254,7 @@ Auto-generated from the packaged library source (v0.96) on 2026-10-07 01:12 UTC.
 - `ClearHeader`
 - `getTag As Object`
 - `setTag(Value As Object)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`

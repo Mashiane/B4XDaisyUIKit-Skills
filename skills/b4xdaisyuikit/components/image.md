@@ -6,7 +6,7 @@ DaisyUI `Image` component for B4X (B4A Android).
 - **Class**: `B4XDaisyImage`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyImage.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyImage.bas)
-- **Demo Reference**: B4XPageMediaPicker.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageMediaPicker.bas
 - **Web DaisyUI Mapping**: `.image` → `B4XDaisyImage`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -53,6 +53,8 @@ currentY = currentY + 200dip + gap
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `getRounded As Boolean`
 - `setRounded(Value As Boolean)`
 - `getCornersRadius As Int`
@@ -81,6 +83,7 @@ currentY = currentY + 200dip + gap
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

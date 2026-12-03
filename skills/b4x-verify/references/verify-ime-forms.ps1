@@ -33,9 +33,16 @@ $pageFiles = @(Get-ChildItem -LiteralPath $AppFolder -Filter '*.bas' -File -Erro
 $formPages = @()
 foreach ($file in $pageFiles) {
     $source = Get-Content -LiteralPath $file.FullName -Raw
-    $globalsMatch = [regex]::Match($source, '(?is)Sub\s+Class_Globals(?<body>.*?)End\s+Sub')
-    if ($globalsMatch.Success -and $globalsMatch.Groups['body'].Value -match '(?i)\bAs\s+B4XDaisyInput\b') {
-        $formPages += [pscustomobject]@{ Module = $file.BaseName; File = $file; Source = $source }
+    $codeLines = ($source -split "`r?`n") | Where-Object { $_ -notmatch '^\s*''' }
+    $codeText = $codeLines -join "`n"
+    $allDeclared = @([regex]::Matches($codeText, '(?im)^\s*(?:Private|Public|Dim)\s+(\w+)\s+As\s+B4XDaisyInput\b') | ForEach-Object { $_.Groups[1].Value } | Sort-Object -Unique)
+    # Exclude non-instantiated tracking/alias variables (e.g. Private focusedInput As B4XDaisyInput, Dim activeInput As B4XDaisyInput = Sender)
+    $instantiatedInputs = @($allDeclared | Where-Object {
+        $n = [regex]::Escape($_)
+        $codeText -match ("(?i)\b$n\.Initialize\s*\(")
+    })
+    if ($instantiatedInputs.Count -gt 0) {
+        $formPages += [pscustomobject]@{ Module = $file.BaseName; File = $file; Source = $source; CodeText = $codeText; InputNames = $instantiatedInputs }
     }
 }
 
@@ -95,11 +102,7 @@ foreach ($formPage in $formPages) {
         Add-Issue "$module does not use B4XDaisyInput.getEditText for native editor visibility handling."
     }
 
-    $globalsMatch = [regex]::Match($source, '(?is)Sub\s+Class_Globals(?<body>.*?)End\s+Sub')
-    $declaredInputNames = @()
-    if ($globalsMatch.Success) {
-        $declaredInputNames = @([regex]::Matches($globalsMatch.Groups['body'].Value, '(?im)^\s*(?:Private|Public)\s+(\w+)\s+As\s+B4XDaisyInput\b') | ForEach-Object { $_.Groups[1].Value })
-    }
+    $declaredInputNames = @($formPage.InputNames)
 
     if ($null -eq $entry) { continue }
     $contractRelative = [string]$entry.screenContract
@@ -176,9 +179,9 @@ foreach ($formPage in $formPages) {
         if ($supportedImeActions -notcontains $action) {
             Add-Issue "$module.$name has unsupported or missing IME action '$action'."
         }
-        $actionPattern = '(?i)\b' + [regex]::Escape($name) + '\.ImeOptions\s*=\s*["'']' + [regex]::Escape($action) + '["'']'
+        $actionPattern = '(?i)\b' + [regex]::Escape($name) + '\.(?:ImeOptions\s*=\s*|setImeOptions\s*\(\s*)["'']' + [regex]::Escape($action) + '["'']'
         if ($action -and $source -notmatch $actionPattern) {
-            Add-Issue "$module.$name does not assign ImeOptions = '$action' in source."
+            Add-Issue "$module.$name does not assign ImeOptions = '$action' (or setImeOptions) in source."
         }
         if ([string]::IsNullOrWhiteSpace($target) -or $target -match '^<.*>$') {
             Add-Issue "$module.$name has no explicit Enter target/action."

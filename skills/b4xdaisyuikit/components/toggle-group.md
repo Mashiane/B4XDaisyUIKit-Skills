@@ -6,7 +6,7 @@ DaisyUI `ToggleGroup` component for B4X (B4A Android).
 - **Class**: `B4XDaisyToggleGroup`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyToggleGroup.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyToggleGroup.bas)
-- **Demo Reference**: B4XPageToggleGroup.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageToggleGroup.bas
 - **Web DaisyUI Mapping**: `.toggle-group` → `B4XDaisyToggleGroup`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -96,6 +96,7 @@ DaisyUI `ToggleGroup` component for B4X (B4A Android).
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`

@@ -6,7 +6,7 @@ DaisyUI `Drawer` component for B4X (B4A Android).
 - **Class**: `B4XDaisyDrawer`
 - **Lifecycle Type**: `Non-standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyDrawer.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyDrawer.bas)
-- **Demo Reference**: B4XPageDrawer.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas
+- **Demo Reference**: B4XPageDrawer.bas, B4XPageDrawerDock.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas
 - **Web DaisyUI Mapping**: `.drawer` → `B4XDaisyDrawer`
 
 ## DaisyUI Web Class Translation
@@ -210,6 +210,8 @@ mainDrawer.Toggle
 - `getCollapseWidth As String`
 - `setRailWidth(Value As String)`
 - `getRailWidth As String`
+- `setRailMode(Value As Boolean)`
+- `getRailMode As Boolean`
 - `setNormalWidth(Value As String)`
 - `getNormalWidth As String`
 - `setIsCollapsed(Value As Boolean)`
@@ -254,6 +256,7 @@ mainDrawer.Toggle
 - `getTextColorVariant As String`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `UpdateTheme`
 - `Refresh`

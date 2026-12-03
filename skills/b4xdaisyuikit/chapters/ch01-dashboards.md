@@ -40,11 +40,11 @@ End Sub
 ' Triggered by B4XPages manager upon page instantiation
 Private Sub B4XPage_Created(Root1 As B4XView)
     Root = Root1
-    Root.Color = xui.Color_White
     Root.RemoveAllViews
     
     ' 1. Establish page scrolling host
     pageScroll.Initialize(Me, "pageScroll")
+    pageScroll.BackgroundVariant = "base-100"
     pageScroll.AddToParent(Root, 0, 0, Root.Width, Root.Height)
     pnlHost = pageScroll.Panel
     
@@ -104,7 +104,7 @@ Private Sub RenderPage(W As Int, H As Int)
     s1.Title = "Net Revenue"
     s1.Value = "12,450"
     s1.Description = "+14% from last month"
-    s1.FigureType = "icon"
+    s1.FigureType = "svg"
     s1.FigureSource = "bolt-solid.svg"
     s1.FigureColor = "success"
     mainStats.AddItem(s1)
@@ -163,7 +163,7 @@ End Sub
     *   `Title` As String
     *   `Value` As String
     *   `Description` As String
-    *   `FigureType` As String ("none" | "icon" | "avatar" | "radial") [610]
+    *   `FigureType` As String ("none" | "svg" | "image" | "radial") [610]
     *   `FigureSource` As String (SVG filename, image file, or percentage) [617]
     *   `FigureColor` As String (DaisyUI Variant e.g., "primary", "success") [617]
     *   `Animated` As Boolean (Enables value count-up transitions) [611, 617]
@@ -173,15 +173,22 @@ End Sub
 
 ## 📈 DATA VISUALIZATION RECIPES (No Native Chart Component)
 
-**Important:** B4XDaisyUIKit ships **no chart component** (no donut, pie, bar, line, or wave chart — confirmed against `component-manifest.md`). Never invent a `B4XDaisyChart` class. When a prompt or design calls for charts, express the data with these verified patterns, or state the gap to the user:
+**Important:** B4XDaisyUIKit ships **no chart component** (no donut, pie, bar, line, or wave chart — confirmed against `component-manifest.md`). Never invent a `B4XDaisyChart` class. When a prompt or design requires a real chart, use the companion [SithasoMPACharts](https://github.com/Mashiane/SithasoMPACharts) framework and consult [SithasoMPACharts-Skills](https://github.com/Mashiane/SithasoMPACharts-Skills) for setup, APIs, and examples. Its required files, `SithasoMPACharts.jar`, `SithasoMPACharts.xml`, `mpChartLib.jar`, and `kotlin-stdlib-2.0.21.jar`, must be present in the configured local B4A Additional Libraries folder. The `SithasoMPACharts.jar` and `SithasoMPACharts.xml` files are not hosted on GitHub. Include these app-source directives:
 
-| Chart need | Verified recipe | Evidence |
+```b4x
+#AdditionalJar: mpChartLib
+#AdditionalJar: kotlin-stdlib-2.0.21
+```
+
+Check for all four library files and both directives before chart implementation or compilation, and ask the user to install or provide any missing file. Use the recipes below only for compact summary metrics or as an explicitly chosen fallback:
+
+| Chart need | Summary recipe or companion route | Evidence / API authority |
 |---|---|---|
 | Single KPI vs goal (ring gauge) | `B4XDaisyRadialProgress` (`Value` 0–100, `Size`, `StrokeWidth`) — optionally inside a `B4XDaisyStatItem` with `FigureType = "radial"` and `FigureSource` = percentage | `B4XPageRadialProgress.bas`, `B4XPageStat.bas` |
-| Comparison across categories (bar chart) | One `B4XDaisyProgress` row per category (`Value`, `MaxValue`, `Color` variant) stacked in `pageScroll` with `YGap = 8dip`, label via `B4XDaisyText` | `B4XPageProgress.bas` |
-| Trend over time (line/wave chart) | No verified recipe. Options: state the gap and propose a custom Canvas panel (user approval required), or a `B4XDaisyTimeline` of dated entries as a qualitative fallback | `B4XPageTimeline.bas` |
-| Composition / share of total (donut/pie) | No verified recipe. Closest: `B4XDaisyRadialProgress` for the dominant share + `B4XDaisyList` breakdown rows with `Badge` percentages, or `Progress` rows per segment | `B4XPageRadialProgress.bas`, `B4XPageList.bas` |
+| Category comparison (summary, bar-like) | One `B4XDaisyProgress` row per category (`Value`, `MaxValue`, `Variant`) stacked in `pageScroll` with `YGap = 8dip`, label via `B4XDaisyText`. This is a compact summary, not an analytical chart. | `B4XPageProgress.bas` |
+| Trend over time (line/wave chart) | Use SithasoMPACharts for a real chart, following SithasoMPACharts-Skills. `B4XDaisyTimeline` is only a qualitative fallback when that is acceptable for the requirement. | [SithasoMPACharts-Skills](https://github.com/Mashiane/SithasoMPACharts-Skills) |
+| Composition / share of total (donut/pie) | Use SithasoMPACharts for a real chart, following SithasoMPACharts-Skills. `B4XDaisyRadialProgress` plus `B4XDaisyList` or `Progress` rows are only a compact summary fallback. | [SithasoMPACharts-Skills](https://github.com/Mashiane/SithasoMPACharts-Skills) |
 | Numeric comparison at a glance | `B4XDaisyStat` + `B4XDaisyStatItem` tiles (`Value`, `Description`, `Animated` count-up) | `B4XPageStat.bas` |
 | Multi-metric dashboard | `B4XDaisyDashboard` (`AddKpi`) or composed `Stat` + `Progress` blocks | `B4XPageDashboard.bas` |
 
-Recipe rule: these patterns visualize *summary* data. If the user needs axis-labeled, interactive, or precise analytical charts, say plainly that the kit does not include one and propose (a) the recipe above, (b) a custom-drawn Canvas view outside the kit, or (c) an external chart library — the user decides. Do not silently ship an approximation as if it were a chart.
+Recipe rule: the B4XDaisyUIKit patterns visualize *summary* data. If the user needs a real chart, use [SithasoMPACharts](https://github.com/Mashiane/SithasoMPACharts) with [SithasoMPACharts-Skills](https://github.com/Mashiane/SithasoMPACharts-Skills) as the API authority. Do not silently ship an approximation as if it were a chart. If the chart skills or local B4A library files are unavailable, ask for them before generating chart-specific code.

@@ -95,11 +95,13 @@ orderTimeline.Orientation = "vertical"
 orderTimeline.LineColor = "primary"
 orderTimeline.MarkerColor = "primary"
 orderTimeline.Compact = True
+orderTimeline.SnapIcon = True ' Left-side vertical spine, item text on the right
 
-orderTimeline.AddItem("placed", "10:30 AM", "Order Placed")
-orderTimeline.AddItem("packed", "11:15 AM", "Packed & Ready")
-orderTimeline.AddItem("shipped", "02:00 PM", "Out for Delivery")
-orderTimeline.AddItem("delivered", "04:30 PM", "Delivered to Doorstep")
+' Compact + SnapIcon hides StartText, so combine time and description in EndText.
+orderTimeline.AddItem("placed", "", "10:30 AM - Order Placed")
+orderTimeline.AddItem("packed", "", "11:15 AM - Packed & Ready")
+orderTimeline.AddItem("shipped", "", "02:00 PM - Out for Delivery")
+orderTimeline.AddItem("delivered", "", "04:30 PM - Delivered to Doorstep")
 
 ' Mark completed stages
 orderTimeline.SetItemDone("placed", True)
