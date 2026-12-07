@@ -24,7 +24,7 @@ Compared with the [previous GitHub version, v14.90](https://github.com/Mashiane/
 
 #### 🎨 Product-specific app design
 - Require three distinct, product-grounded visual routes for a new app in both `b4x-application-planner` (`screen-contract.template.md`) and `b4xdaisyuikit` Stage 3, recording the selected direction, composition, and hero moment in the canonical screen contract.
-- Review rendered screens for product character and a useful hero moment using `anti-slop.md` (`audit`/`polish`/`review`/`distill` modes, 3-finding cap) and the six-dimension G6 rubric in `design-quality-playbook.md` (linked directly from `b4xdaisyuikit` Stage 6 and `b4x-verify` Phase 2 / `ux-review.md`).
+- Review rendered screens for product character and a useful hero moment using `anti-slop.md` (`audit`/`polish`/`review`/`distill` modes, 3-finding cap) and the six-dimension G6 rubric in `design-quality-playbook.md` (linked directly from `b4xdaisyuikit` Stage 6 and `b4x-verify` Phase 2 / `ux-review.md`), with a stronger Distinctiveness target for the primary screen of a new app.
 - Replace fixed color and effect bans with role-based checks across `SKILL.md` and `design-quality-playbook.md`: semantic tokens stay the default while coordinated palettes and expressive treatments are allowed when directed and contrast-checked.
 - Add chart-to-legend proximity checks (`~8–16dip` spacing, flagging `>= 24dip` floating gaps) for `SithasoMPACharts` radial/pie cards in `design-quality-playbook.md` and `ux-review.md`.
 - Guide motion by purpose, including feedback, focus, orientation, and continuity.
