@@ -102,6 +102,15 @@ value and explicit Enter target/action. Keep these entries aligned with
 
 ## Data Dependencies
 
+## Companion Libraries & Chart Requirements
+
+Record any non-B4XDaisyUIKit companion libraries required by this screen (or mark `None`).
+
+- Companion library: `None` | `SithasoMPACharts` (requires `LibraryN=sithasompacharts` + `#AdditionalJar: mpChartLib` + `#AdditionalJar: kotlin-stdlib-2.0.21`)
+- Companion skill availability: <installed path or `OPEN — ask user for SithasoMPACharts-Skills`>
+- Local Additional Libraries verified (`SithasoMPACharts.jar`, `SithasoMPACharts.xml`, `mpChartLib.jar`, `kotlin-stdlib-2.0.21.jar`): <yes / no / N/A>
+- Summary fallback approved by user (only if substituting `B4XDaisyRadialProgress` / `B4XDaisyProgress` / `B4XDaisyStat` instead of a real chart): <N/A or decision ref>
+
 ## Accessibility
 
 - Touch targets are at least 48dip where interactive.

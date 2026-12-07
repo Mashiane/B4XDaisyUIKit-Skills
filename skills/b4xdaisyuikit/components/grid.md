@@ -57,6 +57,7 @@ grid.Gap = 8dip
 
 ## 6. Public Methods & APIs
 - `Initialize(Callback As Object, EventName As String)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getIsInitialized As Boolean`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`

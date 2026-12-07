@@ -9,7 +9,7 @@ In B4XDaisyUIKit, textareas are created by configuring `B4XDaisyInput` with `Sin
 - **Class**: `B4XDaisyInput`
 - **Status**: `Demo-referenced`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyInput.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyInput.bas)
-- **Demo Reference**: B4XPageColorWheel.bas, B4XPageEnjoyHint.bas, B4XPageFieldset.bas, B4XPageFocus.bas, B4XPageInput.bas, B4XPageNativeDialogs.bas, B4XPageNavScrollDock.bas, B4XPageScrollDemo.bas, B4XPageSheetModal.bas, B4XPageTextarea.bas
+- **Demo Reference**: B4XPageColorWheel.bas, B4XPageDeclarativeDemo.bas, B4XPageEnjoyHint.bas, B4XPageFieldset.bas, B4XPageFlexLayoutDemo.bas, B4XPageFocus.bas, B4XPageInput.bas, B4XPageNativeDialogs.bas, B4XPageNavScrollDock.bas, B4XPageScrollDemo.bas, B4XPageSheetModal.bas, B4XPageTextarea.bas
 - **Web DaisyUI Mapping**: `.textarea` → `B4XDaisyInput (SingleLine = False)`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -66,16 +66,78 @@ taAuto.Tag = "auto-height-textarea"
   ```
 
 ## 4. Designer Properties
-(none declared in packaged source)
+| Key | Display Name | Type | Default | Allowed Values |
+| :--- | :--- | :--- | :--- | :--- |
+| `Variant` | Variant | `String` | none | none|ghost|neutral|primary|secondary|accent|info|success|warning|error |
+| `Size` | Size | `String` | md | md|lg|xl |
+| `Text` | Text | `String` |  |  |
+| `Placeholder` | Placeholder | `String` | Type here |  |
+| `HintText` | Hint Text | `String` |  |  |
+| `ErrorText` | Error Text | `String` |  |  |
+| `RequiredErrorText` | Required Error Text | `String` |  |  |
+| `MinLengthErrorText` | Min Length Error Text | `String` |  |  |
+| `MaxLengthErrorText` | Max Length Error Text | `String` |  |  |
+| `PatternErrorText` | Pattern Error Text | `String` |  |  |
+| `LabelAbove` | Label | `String` |  |  |
+| `InputType` | Input Type | `String` | text | text|number|decimal|phone|email|url|password|date|time|datetime|stepper|search|color |
+| `DateFormat` | Date Format | `String` | yyyy-MM-dd |  |
+| `TimeFormat` | Time Format | `String` | HH:mm |  |
+| `Is24Hours` | Is 24 Hours | `Boolean` | True |  |
+| `MinValue` | Min Value | `String` | 0 |  |
+| `MaxValue` | Max Value | `String` | 100 |  |
+| `StepValue` | Step Value | `String` | 1 |  |
+| `PasswordChar` | Password Character | `String` | * |  |
+| `IconLeft` | Icon Left | `String` |  |  |
+| `IconRight` | Icon Right | `String` |  |  |
+| `LabelLeft` | Label Left | `String` |  |  |
+| `LabelRight` | Label Right | `String` |  |  |
+| `FloatingLabel` | Floating Label | `Boolean` | False |  |
+| `Required` | Required | `Boolean` | False |  |
+| `ValidationPattern` | Validation Pattern | `String` |  |  |
+| `MinLength` | Min Length | `Int` | 0 |  |
+| `MaxLength` | Max Length | `Int` | 0 |  |
+| `Radius` | Corner Radius | `String` | theme | theme|rounded-none|rounded-sm|rounded|rounded-md|rounded-lg|rounded-xl|rounded-2xl|rounded-3xl|rounded-full |
+| `Enabled` | Enabled | `Boolean` | True |  |
+| `SingleLine` | Single Line | `Boolean` | True |  |
+| `Visible` | Visible | `Boolean` | True |  |
+| `BackgroundColor` | Background Color | `Color` | 0x00000000 |  |
+| `TextColor` | Text Color | `Color` | 0x00000000 |  |
+| `PlaceholderColor` | Placeholder Color | `Color` | 0x00000000 |  |
+| `Padding` | Padding | `String` |  |  |
+| `Shadow` | Shadow | `String` | none | none|xs|sm|md|lg|xl|2xl |
+| `ImeOptions` | IME Options | `String` | normal | normal|actionNext|actionGo|actionSearch|actionSend|actionDone|actionNone |
+| `SearchIcon` | Search Icon | `String` | magnifying-glass-solid.svg |  |
+| `ClearIcon` | Clear Icon | `String` | xmark-solid.svg |  |
+| `ShowClearButton` | Show Clear Button | `String` | always | never|focus|always |
+| `Gravity` | Text Gravity | `String` | LEFT | LEFT|CENTER|RIGHT |
+| `Typeface` | Typeface | `String` | DEFAULT | DEFAULT|DEFAULT_BOLD|MONOSPACE|SANS_SERIF|SERIF |
+| `MaxLines` | Max Lines | `Int` | 1 |  |
+| `MinLines` | Min Lines | `Int` | 1 |  |
+| `AllCaps` | All Caps | `Boolean` | False |  |
+| `ReadOnly` | Read Only | `Boolean` | False |  |
+| `CursorVisible` | Cursor Visible | `Boolean` | True |  |
+| `LetterSpacing` | Letter Spacing | `Float` | 0 |  |
+| `Alpha` | Alpha | `Float` | 1.0 |  |
+| `AutoHeight` | Auto Height | `Boolean` | False |  |
+| `NoAutoFill` | No Autofill | `Boolean` | True |  |
 
 ## 5. Declared Events
-(none declared in packaged source)
+- `TextChanged (Old As String, New As String)`
+- `EnterPressed (Text As String)`
+- `FocusChanged (HasFocus As Boolean)`
+- `Click (Tag As Object)`
+- `PrependClick`
+- `AppendClick`
+- `Clear`
+- `DateSelected (DateTick As Long, FormattedDate As String)`
+- `TimeSelected (Hour As Int, Minute As Int)`
 
 ## 6. Public Methods & APIs
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`

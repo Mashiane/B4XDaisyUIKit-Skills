@@ -31,7 +31,7 @@
                                       ],
                        "risk":  "safe",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -39,7 +39,7 @@
                        "depends":  [
 
                                    ],
-                       "description":  "Detect and remediate code smells from codesmells.org catalog across B4XDaisyUIKit skills",
+                       "description":  "Detect and remediate code smells from codesmells.org catalog across B4XDaisyUIKit skills and generated B4A code",
                        "entry":  "skills/b4x-code-smells/SKILL.md",
                        "id":  "b4x-code-smells",
                        "keywords":  [
@@ -62,7 +62,7 @@
                                       ],
                        "risk":  "safe",
                        "status":  "experimental",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -93,7 +93,7 @@
                                       ],
                        "risk":  "code-generation",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -128,7 +128,7 @@
                                       ],
                        "risk":  "file-mutation",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -170,7 +170,7 @@
                                       ],
                        "risk":  "file-mutation",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -201,7 +201,7 @@
                                       ],
                        "risk":  "safe",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  3,
@@ -236,7 +236,7 @@
                                       ],
                        "risk":  "safe",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  4,
@@ -289,7 +289,7 @@
                                       ],
                        "risk":  "file-mutation",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    },
                    {
                        "authority":  2,
@@ -297,7 +297,7 @@
                        "depends":  [
 
                                    ],
-                       "description":  "Native Android UI/UX composition from B4XDaisyUIKit (108 component guidance files, 9 chapters, 25 references).",
+                       "description":  "Native Android UI/UX composition from B4XDaisyUIKit (111 component guidance files, 10 chapters, 25 references).",
                        "entry":  "skills/b4xdaisyuikit/SKILL.md",
                        "id":  "b4xdaisyuikit",
                        "keywords":  [
@@ -323,7 +323,17 @@
                                         "user interface",
                                         "development",
                                         "user experience",
-                                        "tailwindcss"
+                                        "tailwindcss",
+                                        "chart",
+                                        "charts",
+                                        "charting",
+                                        "line chart",
+                                        "bar chart",
+                                        "pie chart",
+                                        "donut chart",
+                                        "data visualization",
+                                        "SithasoMPACharts",
+                                        "SithasoMPACharts-Skills"
                                     ],
                        "name":  "b4xdaisyuikit",
                        "platforms":  [
@@ -334,7 +344,7 @@
                                       ],
                        "risk":  "code-generation",
                        "status":  "stable",
-                       "version":  "14.90"
+                       "version":  "15.00"
                    }
                ]
 }

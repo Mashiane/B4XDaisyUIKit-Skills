@@ -6,7 +6,7 @@ DaisyUI `BadgeGroupSelect` component for B4X (B4A Android).
 - **Class**: `B4XDaisyBadgeGroupSelect`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyBadgeGroupSelect.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyBadgeGroupSelect.bas)
-- **Demo Reference**: B4XPageBadge.bas
+- **Demo Reference**: B4XPageBadge.bas, B4XPageDeclarativeDemo.bas
 - **Web DaisyUI Mapping**: `.badge-group-select` → `B4XDaisyBadgeGroupSelect`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -98,9 +98,11 @@ y = y + 22dip
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`
+- `Reflow(Width As Int) As Int`
 - `Refresh`
 - `AddBadgeItem(Id As String, Text As String)`
 - `RemoveBadgeItem(Id As String)`

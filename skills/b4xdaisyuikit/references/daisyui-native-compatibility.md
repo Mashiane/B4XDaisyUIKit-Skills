@@ -117,7 +117,7 @@ Full token tables are in [design-tokens.md](design-tokens.md).
 | CSS Grid layout | `B4XDaisyGrid` is Documented-only | Use y-cursor accumulator in `B4XDaisyPageScroll` |
 | Flex wrapping layout | `B4XDaisyFlexLayout` is Documented-only | Use `B4XDaisyFlexPanel` only for inline joined controls |
 | `ChatBubble` sub-component | Documented-only | Use `B4XDaisyChat` via `B4XPageChat.bas` |
-| `CardActions`, `CardBody`, `CardTitle` | Documented-only | Use `B4XDaisyCard.Get*Panel()` accessors |
+| `CardActions`, `CardBody`, `CardTitle` | Documented-only | Use `B4XDaisyCard.getActionsContainer` / `getBodyContainer` / `getTitleContainer` accessors |
 | Browser hover states | No native equivalent | Use `B4XDaisyHover3d` for tilt effects on touch |
 | URL/DOM routing | No native equivalent | Use `B4XPages.ShowPage("pageName")` |
 | CSS media queries / responsive breakpoints | No native equivalent | Use `Root.Width` / `Root.Height` checks in `B4XPage_Resize` |
@@ -138,9 +138,9 @@ These 17 components exist in the B4A framework as internal engine utilities or s
 | `B4XDaisyBoomPathManager` | Path animation manager for BoomMenu | Helper |
 | `B4XDaisyPiecePlaceManager` | Layout position calculator for BoomMenu | Helper |
 | `B4XDaisyButtonPlaceManager` | Button position calculator for FAB | Helper |
-| `B4XDaisyCardActions` | Card actions sub-slot panel | Sub-component (use `Card.GetActionsPanel`) |
-| `B4XDaisyCardBody` | Card body sub-slot panel | Sub-component (use `Card.GetContentPanel`) |
-| `B4XDaisyCardTitle` | Card title sub-slot panel | Sub-component (use `Card.GetTitlePanel`) |
+| `B4XDaisyCardActions` | Card actions sub-slot panel | Sub-component (use `Card.getActionsContainer`) |
+| `B4XDaisyCardBody` | Card body sub-slot panel | Sub-component (use `Card.getBodyContainer`) |
+| `B4XDaisyCardTitle` | Card title sub-slot panel | Sub-component (use `Card.getTitleContainer`) |
 | `B4XDaisyChatBubble` | Sub-item bubble | Sub-component (use `B4XDaisyChat`) |
 | `B4XDaisyCollapseContent` | Collapse content sub-slot | Sub-component (use `Collapse.getContentView`) |
 | `B4XDaisyCollapseTitle` | Collapse title sub-slot | Sub-component (use `Collapse.setTitleText`) |

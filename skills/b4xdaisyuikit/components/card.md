@@ -6,7 +6,7 @@ DaisyUI `Card` component for B4X (B4A Android).
 - **Class**: `B4XDaisyCard`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyCard.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyCard.bas)
-- **Demo Reference**: B4XPageAura.bas, B4XPageCard.bas, B4XPageDrawer.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageMediaPicker.bas
+- **Demo Reference**: B4XPageAura.bas, B4XPageCard.bas, B4XPageDeclarativeDemo.bas, B4XPageDrawer.bas, B4XPageDrawerDockActivity.bas, B4XPageDrawerDockHome.bas, B4XPageDrawerDockSettings.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageMediaPicker.bas
 - **Web DaisyUI Mapping**: `.card` → `B4XDaisyCard`
 
 ## DaisyUI Web Class Translation
@@ -14,7 +14,7 @@ DaisyUI `Card` component for B4X (B4A Android).
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `component` | ``card`` | Member | `.SetComponent(...)` | Native configuration |
-| `part` | ``card-title`, `card-body`, `card-actions`` | Sub-Panel | `GetTitlePanel`, `GetContentPanel`, `GetActionsPanel` | Mount child views inside target sub-panel |
+| `part` | ``card-title`, `card-body`, `card-actions`` | Sub-Panel | `getTitleContainer`, `getBodyContainer`, `getActionsContainer` | Mount child views inside target sub-panel |
 | `style` | ``card-border`, `card-dash`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `modifier` | ``card-side`, `image-full`` | Property | `.LayoutMode = "side"` | Places media/figure alongside body |
 | `size` | ``card-xs`, `card-sm`, `card-md`, `card-lg`, `card-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
@@ -47,7 +47,7 @@ Dim bodyTxt As B4XDaisyText
 bodyTxt.Initialize(Me, "")
 bodyTxt.Text = "A card component has a figure, a body, a title, and an action row."
 bodyTxt.setTextSize(14)
-bodyTxt.setTextColor(xui.Color_RGB(51, 65, 85))
+bodyTxt.setVariant("neutral")
 bodyTxt.AddToParent(card.CardBody, 0, 0, card.CardBody.Width, 20dip)
 
 ' Add action button into CardActions:
@@ -168,6 +168,7 @@ y = y + card.GetActualHeight + 16dip
 - `BringToFront`
 - `SendToBack`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

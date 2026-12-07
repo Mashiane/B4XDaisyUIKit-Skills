@@ -40,7 +40,7 @@ The skill corpus and test suites must never ratchet backward. Metrics must meet 
 | **Reference Guides** | $\ge 20$ | 25 | `references/*.md` count |
 | **Domain Cookbooks** | $\ge 9$ | 10 | `chapters/*.md` count |
 | **Formalized Negative Rules** | $\ge 50$ | 50 | `references/negative-knowledge.md` (`NEG-*`) |
-| **daisyUI v5 Parity Coverage** | $\ge 95\%$ | 100.0% (68/68) | `daisyui-parity-benchmark.md` |
+| **daisyUI v5 Parity Coverage** | $\ge 95\%$ | 100.0% mapped (53/68 exact 1:1, 15/68 composition) | `daisyui-parity-benchmark.md` |
 | **Skill Validation Errors** | 0 | 0 | `tools/validate-skills.ps1` exit code |
 | **Interactive Touch Target Minimum** | $\ge 48\text{dip}$ | $48\text{dip}$ ($44\text{dip}$ floor) | Fitts's Law / WCAG 2.5.5 |
 | **Navigation Dock Items Maximum** | $\le 5$ | $\le 5$ | Hick's Law / Mobile UX |
@@ -52,7 +52,7 @@ The skill corpus and test suites must never ratchet backward. Metrics must meet 
 Metrics tracked for visibility and future automated gating:
 
 1. **Demonstrated vs. Documented-Only Ratio**: Target $\ge 90\%$ demonstrated components in verified sample apps.
-2. **G6 UX Visual Audit Scores**: Target average score $\ge 3.5/4.0$ across all five quality dimensions in `design-quality-playbook.md`.
+2. **G6 UX Visual Audit Scores**: Target average score $\ge 3.5/4.0$ across all six quality dimensions in `design-quality-playbook.md`.
 3. **Execution Time of Pre-Scan**: Target $< 2$ seconds for static pre-scan across standard multi-page apps.
 
 ---

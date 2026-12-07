@@ -81,6 +81,7 @@ y = y + card.GetActualHeight + 24dip
 - `Wrap(Child As B4XView) As B4XView`
 - `getContentContainer As B4XView`
 - `getContainer As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
 - `Refresh`

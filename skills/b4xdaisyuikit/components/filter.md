@@ -6,7 +6,7 @@ DaisyUI `Filter` component for B4X (B4A Android).
 - **Class**: `B4XDaisyFilter`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyFilter.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyFilter.bas)
-- **Demo Reference**: B4XPageFilter.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageFilter.bas
 - **Web DaisyUI Mapping**: `.filter` → `B4XDaisyFilter`
 
 ## DaisyUI Web Class Translation
@@ -99,6 +99,7 @@ Without HTML form
 | `MultiSelect` | MultiSelect (Checkboxes) | `Boolean` | False |  |
 | `Orientation` | Orientation | `String` | horizontal | horizontal|vertical |
 | `Duration` | Duration | `Int` | 300 |  |
+| `LabelAbove` | Label Above | `String` |  |  |
 | `Width` | Width | `String` | w-full |  |
 | `Height` | Height | `String` | h-auto |  |
 | `Padding` | Padding | `String` |  |  |
@@ -143,6 +144,8 @@ Without HTML form
 - `getCloseIcon As String`
 - `setMultiSelect(Value As Boolean)`
 - `getMultiSelect As Boolean`
+- `setLabelAbove(Value As String)`
+- `getLabelAbove As String`
 - `setOrientation(Value As String)`
 - `getOrientation As String`
 - `setDuration(Value As Int)`
@@ -168,6 +171,8 @@ Without HTML form
 - `getSelectedIds As List`
 - `Refresh`
 - `UpdateTheme`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `RemoveViewFromParent`
 - `GetComputedHeight As Int`
@@ -179,7 +184,6 @@ Without HTML form
 - `getTop As Int`
 - `BringToFront`
 - `SendToBack`
-- `View As B4XView`
 
 ## 7. Public Fields
 - `mBase As B4XView`

@@ -144,6 +144,7 @@ DaisyUI `Radio` component for B4X (B4A Android).
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `RequestFocus`

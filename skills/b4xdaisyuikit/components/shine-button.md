@@ -6,7 +6,7 @@ DaisyUI `ShineButton` component for B4X (B4A Android).
 - **Class**: `B4XDaisyShineButton`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyShineButton.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyShineButton.bas)
-- **Demo Reference**: B4XPageShineButton.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageShineButton.bas
 - **Web DaisyUI Mapping**: `.shine-button` → `B4XDaisyShineButton`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -131,6 +131,10 @@ DaisyUI `ShineButton` component for B4X (B4A Android).
 - `getShineDistanceMultiple As Float`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Reflow(Width As Int) As Int`
+- `getPreferredWidth As Int`
+- `getPreferredHeight As Int`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

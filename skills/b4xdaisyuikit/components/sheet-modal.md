@@ -100,6 +100,7 @@ sheet.Present
 - `getScrollPanel As B4XView`
 - `getScrollView As B4XView`
 - `getContentBox As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getScrollOffset As Int`
 - `setScrollOffset(Value As Int)`

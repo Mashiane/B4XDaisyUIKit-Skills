@@ -6,7 +6,7 @@ DaisyUI `Toggle` component for B4X (B4A Android).
 - **Class**: `B4XDaisyToggle`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyToggle.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyToggle.bas)
-- **Demo Reference**: B4XPageDrawerRail.bas, B4XPageEnjoyHint.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageSignaturePad.bas, B4XPageTagSphere.bas, B4XPageToggle.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageDrawerRail.bas, B4XPageEnjoyHint.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageSignaturePad.bas, B4XPageTagSphere.bas, B4XPageToggle.bas
 - **Web DaisyUI Mapping**: `.toggle` → `B4XDaisyToggle`
 
 ## DaisyUI Web Class Translation
@@ -144,6 +144,7 @@ DaisyUI `Toggle` component for B4X (B4A Android).
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `RequestFocus`

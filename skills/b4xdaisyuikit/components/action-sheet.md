@@ -127,6 +127,7 @@ End Sub
 - `getHeaderBold As Boolean`
 - `setButtonGhosted(Value As Boolean)`
 - `getButtonGhosted As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

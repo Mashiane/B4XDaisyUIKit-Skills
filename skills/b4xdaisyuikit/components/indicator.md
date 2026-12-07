@@ -6,7 +6,7 @@ DaisyUI `Indicator` component for B4X (B4A Android).
 - **Class**: `B4XDaisyIndicator`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyIndicator.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyIndicator.bas)
-- **Demo Reference**: B4XPageDropdown.bas, B4XPageIndicator.bas, B4XPageNavbar.bas, B4XPageSvgIcon.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageDropdown.bas, B4XPageIndicator.bas, B4XPageNavbar.bas, B4XPageSvgIcon.bas
 - **Web DaisyUI Mapping**: `.indicator` → `B4XDaisyIndicator`
 
 ## DaisyUI Web Class Translation
@@ -91,6 +91,7 @@ ind.AttachTo(btnView)
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`

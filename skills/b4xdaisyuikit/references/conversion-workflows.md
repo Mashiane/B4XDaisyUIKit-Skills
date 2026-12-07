@@ -15,62 +15,62 @@ When given web HTML markup, JSX, or Tailwind CSS templates, follow this determin
    * Never output `WebView`, CSS stylesheets, HTML string templates, or Tailwind class strings. Every element must become a native B4X custom view.
 
 2. **Complete Official DaisyUI 5 Component Coverage Alignment**:
-   Every component defined in the official daisyUI 5 specification (`.agents/skills/daisyui/SKILL.md`) maps directly into the native B4XDaisyUIKit component framework:
+   Map official DaisyUI 5 web components directly into the native B4XDaisyUIKit component framework:
 
    | Official DaisyUI Category | Official DaisyUI Web Element / Class | Native B4XDaisyUIKit Class | Key Native Method / Property |
    | :--- | :--- | :--- | :--- |
-   | **Actions** | `.btn` | `B4XDaisyButton` | `Variant`, `Color`, `Size`, `IconName` |
+   | **Actions** | `.btn` | `B4XDaisyButton` | `Variant`, `Style`, `Size`, `IconName` |
    | | `.btn-circle` / `.btn-square` | `B4XDaisyIconButton` | `Shape`, `IconAsset`, `Size` |
    | | `.dropdown` | `B4XDaisyDropdown` | `Items`, `SelectedValue`, `Open` |
    | | `.modal` | `B4XDaisyModal` / `B4XDaisySheetModal` | `Show`, `Dismiss`, `ConfirmText` |
    | | `.swap` | `B4XDaisySwap` | `SwapType`, `ActiveState`, `Rotate` |
    | | `.theme-controller` | `B4XDaisyVariants` / `B4XDaisyApp` | `SetTheme`, `SwitchTheme` |
    | **Data Display** | `.accordion` | `B4XDaisyAccordion` | `OpenOnlyOne`, `AddItemBasic`, `Refresh` |
-   | | `.alert` | `B4XDaisyAlert` | `Title`, `Text`, `Color`, `AlertStyle` |
-   | | `.avatar` / `.avatar-group` | `B4XDaisyAvatar` / `B4XDaisyAvatarGroup` | `Image`, `Mask`, `Online`, `AddAvatar` |
-   | | `.badge` / `.filter` | `B4XDaisyBadge` / `B4XDaisyBadgeGroupSelect`| `Text`, `Color`, `BadgeStyle`, `ItemsSpec` |
-   | | `.card` | `B4XDaisyCard` / `B4XDaisyInfoCard` | `Title`, `Border`, `Shadow`, `LayoutMode` |
+   | | `.alert` | `B4XDaisyAlert` | `Title`, `Text`, `Variant`, `Style` |
+   | | `.avatar` / `.avatar-group` | `B4XDaisyAvatar` / `B4XDaisyAvatarGroup` | `Image`, `Mask`, `ShowOnline`, `AddAvatar` |
+   | | `.badge` / `.filter` | `B4XDaisyBadge` / `B4XDaisyBadgeGroupSelect`| `Text`, `Variant`, `Style`, `ItemsSpec` |
+   | | `.card` | `B4XDaisyCard` / `B4XDaisyInfoCard` | `Title`, `Style`, `Shadow`, `LayoutMode` |
    | | `.carousel` / `.carousel-item`| `B4XDaisyCarousel` / `B4XDaisyCarouselItem`| `AutoPlay`, `Interval`, `AddImageSlide` |
-   | | `.chat` / `.chat-bubble` | `B4XDaisyChat` / `B4XDaisyChatBubble` | `AddMessage`, `Variant`, `Placement` |
-   | | `.collapse` | `B4XDaisyCollapse` | `Title`, `Icon`, `Open`, `Toggle` |
+   | | `.chat` | `B4XDaisyChat` | `AddMessage`, `Variant`, `Placement` |
+   | | `.collapse` | `B4XDaisyCollapse` | `TitleText`, `Icon`, `Opened`, `Toggle` |
    | | `.countdown` | `B4XDaisyCountdown` | `TargetDate`, `TimeLeft`, `Start` |
    | | `.diff` | `B4XDaisyDiff` | `Image1`, `Image2`, `SplitPosition` |
-   | | `.kbd` | `B4XDaisyKbd` | `KeyText`, `Size`, `Variant` |
-   | | `.stat` / `.stats` | `B4XDaisyStat` / `B4XDaisyDashboard` | `Direction`, `AddItem`, `Refresh`, `AddKpi` |
+   | | `.kbd` | `B4XDaisyKbd` | `Text`, `Size`, `Variant` |
+   | | `.stat` / `.stats` | `B4XDaisyStat` / `B4XDaisyDashboard` | `Orientation`, `AddItem`, `Refresh`, `AddKpi` |
    | | `.table` / `.list` | `B4XDaisyList` / `B4XDaisyDashboard` | `AddItem`, `AddItemWithIcon`, `ItemClick` |
-   | | `.timeline` | `B4XDaisyTimeline` | `AddItem`, `AddItemExplicit`, `Vertical` |
+   | | `.timeline` | `B4XDaisyTimeline` | `AddItem`, `AddItemExplicit`, `Orientation` |
    | | `.text-rotate` | `B4XDaisyTextRotate` | `Items`, `Interval`, `Start` |
-   | **Data Input** | `.input` / `input[type="text"]`| `B4XDaisyInput` | `Placeholder`, `Label`, `Text`, `Validate`|
+   | **Data Input** | `.input` / `input[type="text"]`| `B4XDaisyInput` | `Placeholder`, `LabelAbove`, `Text`, `Validate`|
    | | `.input[type="password"]` | `B4XDaisyInput` | `.Password = True`, `IconRight` |
    | | `.otp` / `pin` | `B4XDaisyOTP` | `Digits`, `Masked`, `AutoSubmit` |
-   | | `.textarea` | `B4XDaisyInput (SingleLine = False)` | `Rows`, `Placeholder`, `Text` |
+   | | `.textarea` | `B4XDaisyInput (SingleLine = False)` | `MinLines`, `MaxLines`, `Placeholder`, `Text` |
    | | `.checkbox` / `.checkbox-group`| `B4XDaisyCheckbox` / `B4XDaisyCheckboxGroup`| `Checked`, `ItemsSpec`, `SelectedValues` |
    | | `.radio` / `.radio-group` | `B4XDaisyRadio` / `B4XDaisyRadioGroup` | `Checked`, `GroupName`, `ItemsSpec` |
-   | | `.toggle` / `.toggle-group`| `B4XDaisyToggle` / `B4XDaisyToggleGroup` | `Checked`, `ItemsSpec`, `Direction` |
+   | | `.toggle` / `.toggle-group`| `B4XDaisyToggle` / `B4XDaisyToggleGroup` | `Checked`, `ItemsSpec`, `Orientation` |
    | | `.select` | `B4XDaisySelect` | `SetOptions`, `SelectedValue`, `Changed` |
    | | `.range` / `.dual-range` | `B4XDaisyRange` / `B4XDaisyDualRange` | `MinValue`, `MaxValue`, `Value` |
-   | | `.rating` | `B4XDaisyRating` | `MaxRating`, `Value`, `RatingStyle` |
+   | | `.rating` | `B4XDaisyRating` | `MaxValue`, `Value`, `Variant` |
    | | `.file-input` / `.file-handler`| `B4XDaisyFileInput` / `B4XDaisyFileHandler` | `ButtonText`, `FileName`, `PickImage` |
    | | `.color-picker` / `.color-wheel`| `B4XDaisyColorWheel` | `SelectedColor`, `Brightness` |
    | | `.signature` | `B4XDaisySignaturePad` | `SaveSignature`, `ClearSignature` |
    | | `.validator` | `B4XDaisyInput` / `B4XDaisyFieldset` | `Validate`, `ValidationRegex`, `ErrorText`|
-   | **Layout** | `.divider` | `B4XDaisyDivider` | `Text`, `Vertical`, `Variant` |
+   | **Layout** | `.divider` | `B4XDaisyDivider` | `Text`, `Direction`, `Variant` |
    | | `.drawer` (sidebar) | `B4XDaisyDrawer` | `Open`, `Close`, `Direction` |
    | | `.hero` | `B4XDaisyHero` | `BackgroundImage`, `OverlayVisible` |
    | | `.indicator` | `B4XDaisyIndicator` | `BadgeText`, `BadgeVariant`, `Placement` |
-   | | `.join` (group) | Contiguous layout positioning | Side-by-side positioning (`same Y, gap = 0`)|
+   | | `.join` (group) | `B4XDaisyRow` / contiguous layout | `Row.AddWithWeight(...)` or side-by-side `Y` math |
    | | `.mask` | `B4XDaisyAvatar` / `B4XDaisyImage` | `Mask` (`squircle`, `hexagon`, `heart`) |
    | | `.stack` | `B4XDaisyStack` | `AddView`, `StackDepth` |
    | | `.window` / `.mockup-browser` | `B4XDaisyWindow` | `Title`, `ShowControls`, `Url` |
-   | | `.fieldset` | `B4XDaisyFieldset` | `Legend`, `Description`, `AddToContent` |
-   | **Navigation** | `.navbar` | `B4XDaisyNavbar` | `Title`, `ShowBackButton`, `AddEndAction`|
-   | | `.dock` / `.bottom-nav` | `B4XDaisyDock` | `AddHomeTab`, `ActiveTab`, `BadgeText` |
-   | | `.breadcrumbs` | `B4XDaisyBreadcrumbs` | `AddCrumb`, `SeparatorIcon`, `CrumbClick` |
+   | | `.fieldset` | `B4XDaisyFieldset` | `Legend`, `GetContentPanel`, `AddContentView` |
+   | **Navigation** | `.navbar` | `B4XDaisyNavbar` | `Title`, `BackVisible`, `AddButtonIconToEnd`|
+   | | `.dock` / `.bottom-nav` | `B4XDaisyDock` | `AddItem`, `ActiveIndex`, `SetItemBadgeValue` |
+   | | `.breadcrumbs` | `B4XDaisyBreadcrumbs` | `AddItem`, `SeparatorIcon`, `CrumbClick` |
    | | `.menu` / `.megamenu` | `B4XDaisyMenu` | `AddMenuItem`, `AddSubMenu`, `ActiveId` |
    | | `.pagination` | `B4XDaisyPagination` | `TotalPages`, `CurrentPage`, `PageChange` |
    | | `.steps` (wizard) | `B4XDaisySteps` | `AddStep`, `CurrentStep`, `Orientation` |
    | | `.tab` / `.segment` | `B4XDaisyTab` / `B4XDaisySegment` | `AddTab`, `ActiveIndex`, `TabClick` |
-   | | `.link` | `B4XDaisyText` | `IsLink = True`, `Url`, `TextColor` |
+   | | `.link` | `B4XDaisyText` | `Link = True`, `Url`, `TextColorVariant` |
    | **Feedback** | `.alert` | `B4XDaisyAlert` / `B4XDaisySweetAlert` | `Title`, `Description`, `ConfirmDialog` |
    | | `.loading` / `.spinner` | `B4XDaisyLoading` / `B4XDaisyCanvasSpinner`| `LoadingType`, `Size`, `PrimaryColor` |
    | | `.progress` | `B4XDaisyProgress` | `Value`, `MaxValue`, `Color` |
@@ -87,32 +87,32 @@ When given web HTML markup, JSX, or Tailwind CSS templates, follow this determin
 3. **Map Form & Interactive Controls**:
    | Web HTML Control | Native B4X Component | Key Properties |
    | :--- | :--- | :--- |
-   | `<input type="text" class="input">` | `B4XDaisyInput` | `.Placeholder`, `.Label`, `.Text`, `.Border = True` |
-   | `<input type="password" class="input">` | `B4XDaisyInput` | `.Password = True`, `.Label = "Password"` |
-   | `<textarea class="textarea">` | `B4XDaisyInput` | `.Placeholder`, `.Label`, `.Rows = 4` |
-   | `<button class="btn btn-primary">` | `B4XDaisyButton` | `.Color = "primary"`, `.Text = "..."`, `.Height = 48dip` |
-   | `<button class="btn btn-outline">` | `B4XDaisyButton` | `.Variant = "outline"`, `.Color = "primary"` |
+   | `<input type="text" class="input">` | `B4XDaisyInput` | `.Placeholder`, `.LabelAbove`, `.Text` |
+   | `<input type="password" class="input">` | `B4XDaisyInput` | `.Password = True`, `.LabelAbove = "Password"` |
+   | `<textarea class="textarea">` | `B4XDaisyInput` | `.SingleLine = False`, `.MinLines = 3`, `.MaxLines = 5` |
+   | `<button class="btn btn-primary">` | `B4XDaisyButton` | `.Variant = "primary"`, `.Text = "..."`, size in `AddToParent(..., 48dip)` |
+   | `<button class="btn btn-outline">` | `B4XDaisyButton` | `.Style = "outline"`, `.Variant = "primary"` |
    | `<button class="btn btn-circle">` | `B4XDaisyIconButton` | `.Shape = "circle"`, `.IconName = "svg-name"` |
-   | `<input type="checkbox" class="toggle">` | `B4XDaisyToggle` | `.Checked = True`, `.Color = "primary"` |
-   | `<input type="checkbox" class="checkbox">` | `B4XDaisyCheckbox` | `.Checked = False`, `.Color = "secondary"` |
+   | `<input type="checkbox" class="toggle">` | `B4XDaisyToggle` | `.Checked = True`, `.Variant = "primary"` |
+   | `<input type="checkbox" class="checkbox">` | `B4XDaisyCheckbox` | `.Checked = False`, `.Variant = "secondary"` |
    | `<input type="radio" class="radio">` | `B4XDaisyRadio` | `.GroupName = "grp"`, `.Checked = True` |
    | `<select class="select">` | `B4XDaisySelect` | `.SetOptions(optionsList)`, `.SelectedValue = "..."` |
-   | `<div class="badge badge-primary">` | `B4XDaisyBadge` | `.Color = "primary"`, `.Text = "..."` |
-   | `<div class="alert alert-warning">` | `B4XDaisyAlert` | `.Color = "warning"`, `.Title = "..."`, `.Description = "..."` |
-   | `<progress class="progress" value="70">`| `B4XDaisyProgress` | `.Value = 70`, `.Color = "primary"` |
-   | `<div class="radial-progress" ...>` | `B4XDaisyRadialProgress` | `.Value = 70`, `.Color = "primary"` |
+   | `<div class="badge badge-primary">` | `B4XDaisyBadge` | `.Variant = "primary"`, `.Text = "..."` |
+   | `<div class="alert alert-warning">` | `B4XDaisyAlert` | `.Variant = "warning"`, `.Title = "..."`, `.Text = "..."` |
+   | `<progress class="progress" value="70">`| `B4XDaisyProgress` | `.Value = 70`, `.Variant = "primary"` |
+   | `<div class="radial-progress" ...>` | `B4XDaisyRadialProgress` | `.Value = 70`, `.Variant = "primary"` |
 
 4. **Translate Modifier & Utility Classes to Native Properties**:
-   * **Color Roles**: `btn-primary` $\rightarrow$ `.Color = "primary"`; `alert-error` $\rightarrow$ `.Color = "error"`; `badge-secondary` $\rightarrow$ `.Color = "secondary"`.
-   * **Variants**: `btn-outline` $\rightarrow$ `.Variant = "outline"`; `btn-ghost` $\rightarrow$ `.Variant = "ghost"`; `btn-soft` $\rightarrow$ `.Variant = "soft"`.
-   * **Sizing Tokens**: `btn-sm` / `input-sm` $\rightarrow$ `.Size = "sm"` or `Height = 36dip`; `btn-lg` $\rightarrow$ `.Size = "lg"` or `Height = 56dip` (standard default is `48dip`).
+   * **Color Roles**: `btn-primary` -> `.Variant = "primary"`; `alert-error` -> `.Variant = "error"`; `badge-secondary` -> `.Variant = "secondary"`.
+   * **Styles**: `btn-outline` -> `.Style = "outline"`; `btn-ghost` -> `.Style = "ghost"`; `btn-soft` -> `.Style = "soft"`.
+   * **Sizing Tokens**: `btn-sm` / `input-sm` -> `.Size = "sm"`; `btn-lg` -> `.Size = "lg"` (default touch target is `48dip` via `AddToParent`, never direct `.Height = N`).
    * **Border Radii**: `rounded-box` $\rightarrow$ `.Rounded = "rounded-box"`; `rounded-full` $\rightarrow$ `.Rounded = "rounded-full"`.
    * **Grouping**: `<div class="join">` $\rightarrow$ Side-by-side layout math placing contiguous buttons/inputs on same `Y` coordinate with `0` or minimal gap.
 
 5. **Mount Inside Native `RenderContent(W, H)` Flow**:
    * Mount all scrollable components into `pageScroll.Panel`.
    * Advance vertical cursor: `curY = curY + comp.GetComputedHeight + gap`.
-   * Finalize with `pageScroll.AutoFit(curY + pad)`.
+   * Finalize with `pageScroll.AutoFit` (0 arguments).
 
 ---
 
@@ -185,31 +185,33 @@ Private Sub RenderContent(W As Float, H As Float)
     ' Inner Fieldset
     Dim fsetCreds As B4XDaisyFieldset
     fsetCreds.Initialize(Me, "fsetCreds")
-    fsetCreds.AddToParent(cardSec.GetBodyPanel, 8dip, 44dip, maxW - 16dip, 100dip)
+    fsetCreds.AddToParent(cardSec.getBodyContainer, 8dip, 44dip, maxW - 16dip, 100dip)
     fsetCreds.Legend = "Credentials"
     
     ' Email Input inside Fieldset
     Dim txtEmail As B4XDaisyInput
     txtEmail.Initialize(Me, "txtEmail")
-    fsetCreds.AddContentView(txtEmail.mBase, 8dip, 28dip, maxW - 32dip, 48dip)
+    txtEmail.AddToParent(fsetCreds.GetContentPanel, 8dip, 28dip, maxW - 32dip, 48dip)
     txtEmail.LabelAbove = "Email Address"
     txtEmail.Placeholder = "user@domain.com"
     
     ' Primary CTA Button inside Card
     Dim btnUpdate As B4XDaisyButton
     btnUpdate.Initialize(Me, "btnUpdate")
-    btnUpdate.AddToParent(cardSec.GetBodyPanel, 8dip, 160dip, maxW - 16dip, 48dip)
+    btnUpdate.AddToParent(cardSec.getBodyContainer, 8dip, 160dip, maxW - 16dip, 48dip)
     btnUpdate.Text = "Update Settings"
     btnUpdate.Variant = "primary"
     
     curY = curY + cardSec.GetComputedHeight + gap
-    pageScroll.AutoFit(curY + pad)
+    pageScroll.AutoFit
 End Sub
 ```
 
 ---
 
 ## 👁️ 2. UI Screenshot & Image Vision Engine (6-Stage Protocol)
+
+**Source Precedence & Anti-Flourish Rule:** Resolve visual choices in strict order: (1) explicit user prompt or faithful reference image, (2) approved `Visual Direction` or local `DESIGN.md`, (3) `B4XDaisyVariants` defaults. Preserve every visible element without adding unshown tabs, cards, or quick actions on compact/single-screen designs, and suppress generic DaisyUI flourishes (such as default `"primary"` navbars or `Shadow="md"` cards) when the prompt or reference calls for flat lines, dark translucency, minimalist cream cards, or thick neo-brutalist borders.
 
 When converting mobile screenshots or visual designs, execute through 6 systematic vision stages:
 
@@ -258,7 +260,7 @@ Extract roles, not hex values. Fill this worksheet per screenshot and carry it i
 
 | Extracted visual element | Ask | Assign token |
 | :--- | :--- | :--- |
-| Dominant interactive button + active tab | "Which color is *reserved for the one primary action*?" | `Color = "primary"` |
+| Dominant interactive button + active tab | "Which color is *reserved for the one primary action*?" | `Variant = "primary"` |
 | Badges, tags, secondary highlights | "What accents *support* without competing?" | `"secondary"` / `"accent"` |
 | Card and page surfaces | "What is the background hierarchy (page vs card vs input)?" | `"base-100"` / `"base-200"` / `"base-300"` |
 | Green / red / yellow / blue indicators | "Which semantic feedback role does each serve?" | `"success"` / `"error"` / `"warning"` / `"info"` |
@@ -315,10 +317,10 @@ The reference is not "done" until the rendered result is compared against it:
 | :--- | :--- |
 | **Vertical Auto-Layout (`gap: 16px`)** | Sequential Y-cursor: `curY = curY + comp.GetComputedHeight + 16dip` |
 | **Horizontal Auto-Layout (2-Column Grid)** | Side-by-side math: `colW = (maxW - 12dip) / 2`; Column 2 `Left = pad + colW + 12dip` |
-| **Horizontal Metric Row** | `B4XDaisyStat (Direction = "horizontal")` |
+| **Horizontal Metric Row** | `B4XDaisyStat (Orientation = "horizontal")` |
 | **Filter / Tag Chips** | `B4XDaisyBadgeGroupSelect` or `B4XDaisyFilter` |
 | **Corner Radius ($12\text{px}$)** | `Rounded = "rounded-box"` (or `rounded-field`) |
-| **Drop Shadow / Elevation** | `Shadow = True` on `B4XDaisyCard` |
+| **Drop Shadow / Elevation** | `Shadow = "sm"` (or `"md"`) on `B4XDaisyCard` |
 | **Sticky Action Footer** | Pinned bottom panel or `B4XDaisyDock` |
 
 ---

@@ -6,7 +6,7 @@ DaisyUI `Badge` component for B4X (B4A Android).
 - **Class**: `B4XDaisyBadge`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyBadge.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyBadge.bas)
-- **Demo Reference**: B4XPageAlert.bas, B4XPageBadge.bas, B4XPageCard.bas, B4XPageTooltip.bas, B4XPageWindow.bas
+- **Demo Reference**: B4XPageAlert.bas, B4XPageBadge.bas, B4XPageCard.bas, B4XPageDeclarativeDemo.bas, B4XPageFlexLayoutDemo.bas, B4XPageTooltip.bas, B4XPageWindow.bas
 - **Web DaisyUI Mapping**: `.badge` → `B4XDaisyBadge`
 
 ## DaisyUI Web Class Translation
@@ -102,9 +102,11 @@ badgeGhost.Size = "sm"
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `setWidth(Value As Object)`
+- `getPreferredWidth As Int`
 - `getWidth As Float`
 - `setHeight(Value As Object)`
 - `getHeight As Float`

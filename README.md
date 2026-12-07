@@ -3,9 +3,9 @@
 > **Supercharge Claude Code, Antigravity, OpenCode, Codex & AI Coding Agents to build 100% native B4A (Android) apps with DaisyUI / Tailwind CSS design semantics.**
 
 [![B4X Forum Thread](https://img.shields.io/badge/B4X_Forum-Thread_#171762-007ACC?style=flat&logo=android)](https://www.b4x.com/android/forum/threads/ai-skills-b4xdaisyuikit-skills-supercharge-claude-to-code-b4xdaisyuikit-instantly-beta.171762/)
-[![GitHub Release](https://img.shields.io/badge/Release-v14.90-blue.svg)](https://github.com/Mashiane/B4XDaisyUIKit-Skills/releases)
+[![GitHub Release](https://img.shields.io/badge/Release-v15.00-blue.svg)](https://github.com/Mashiane/B4XDaisyUIKit-Skills/releases)
 [![Skills Suite](https://img.shields.io/badge/Skills-9_Modules-purple.svg)](#-skill-suite-architecture--capability-matrix)
-[![Library Parity](https://img.shields.io/badge/Library-104_Classes-brightgreen.svg)](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI)
+[![API Catalog](https://img.shields.io/badge/API_Catalog-107_Entries-brightgreen.svg)](skills/b4xdaisyuikit/references/component-api.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -18,13 +18,36 @@ The suite provides reusable workflows, component references, and verification ga
 
 ## 📝 Changelog
 
+### 15.00 (Native Design Quality, Contract Planning & Verification)
+
+Compared with the [previous GitHub version, v14.90](https://github.com/Mashiane/B4XDaisyUIKit-Skills/tree/v14.90), this release reflects the files in the packaged `dist/` tree.
+
+#### 🎨 Product-specific app design
+- Require three distinct, product-grounded visual routes for a new app in both `b4x-application-planner` (`screen-contract.template.md`) and `b4xdaisyuikit` Stage 3, recording the selected direction, composition, and hero moment in the canonical screen contract.
+- Review rendered screens for product character and a useful hero moment using `anti-slop.md` (`audit`/`polish`/`review`/`distill` modes, 3-finding cap) and the six-dimension G6 rubric in `design-quality-playbook.md` (linked directly from `b4xdaisyuikit` Stage 6 and `b4x-verify` Phase 2 / `ux-review.md`).
+- Replace fixed color and effect bans with role-based checks across `SKILL.md` and `design-quality-playbook.md`: semantic tokens stay the default while coordinated palettes and expressive treatments are allowed when directed and contrast-checked.
+- Add chart-to-legend proximity checks (`~8–16dip` spacing, flagging `>= 24dip` floating gaps) for `SithasoMPACharts` radial/pie cards in `design-quality-playbook.md` and `ux-review.md`.
+- Guide motion by purpose, including feedback, focus, orientation, and continuity.
+
+#### 🧭 Contract-owned delivery
+- Add canonical application, feature, and screen contract templates, plus feature implementation/state templates and regression impact/report templates.
+- Move shared contract artifacts out of the orchestrator's nested copies and into the planning, implementation, and regression skills that own them.
+
+#### 🧱 Native layout and verification
+- Add `B4XDaisyRow`, `B4XDaisyColumn`, and `B4XDaisyScaffold` guidance, with a tenth cookbook for declarative auto-layout.
+- Refresh B4X project bootstrap templates and component guidance for the current library surface.
+- Refine screenshot capture, keyboard/IME checks, and post-build visual review so implementation can be assessed against the approved screen direction.
+
+#### 📦 Distribution inventory
+- This package contains 9 production skills, 111 component guidance files, 10 cookbooks, and 25 doctrine references. Its API catalog contains 107 class entries.
+
 ### 14.90 (Comprehensive Major Release: Parity Benchmark, Anti-Slop, Default Traps & Negative Knowledge)
 
-This major release elevates **B4XDaisyUIKit-Skills** from an initial 8-skill baseline (`v1.4.x` / `v1.4.9` published on GitHub) into an enterprise-grade agent engineering and verification suite (`v14.90`). It bridges the gap between web DaisyUI v5 paradigms and native Android execution through rigorous mathematical floors, formal anti-patterns, automated benchmarking, and design quality playbooks.
+This release expanded the previously published 8-skill suite (`v1.4.x` / `v1.4.9`) with native component parity documentation, formal anti-patterns, verification tooling, and mobile design guidance.
 
 #### 🎯 Upstream daisyUI v5 Native Parity Benchmark (100.0% - 68/68 Components)
 - **Automated Parity Benchmark Harness**: Added `benchmarks/run_native_parity.py` and comprehensive report `references/daisyui-parity-benchmark.md`.
-- **100% Native Mapping**: Audited all 68 upstream daisyUI v5 web components against native B4X custom views. Confirmed **100.0% coverage** (68 direct 1:1 classes or verified native composition patterns).
+- **100% Native Mapping**: Audited all 68 upstream daisyUI v5 web components against native B4X custom views. Confirmed **100.0% mapped coverage** through direct native components or verified composition patterns.
 - **Native Implementation Matrix**: Documented native Android mappings for every upstream component category: Actions, Data Display, Navigation, Feedback, Layout, and Data Input.
 - **Machine-Readable Audit Trail**: Preserved raw benchmark JSON evidence at `benchmarks/daisyui-parity/native_parity_results.json`.
 
@@ -43,26 +66,26 @@ This major release elevates **B4XDaisyUIKit-Skills** from an initial 8-skill bas
   - *Mobile Touch & Hierarchy Traps (`NEG-024` - `NEG-032`)*: Parent scroll disallowance enforcement and gesture conflict prevention.
   - *Styling & Theming Hallucinations (`NEG-033` - `NEG-042`)*: Explicit theme token resolution and native palette binding.
   - *B4X Language & Lifecycle Pitfalls (`NEG-043` - `NEG-050`)*: Strict Hungarian parameter naming, gated debug logging in `Catch` blocks, and type placement inside `Class_Globals`.
-- **Static Gate Pre-Scan Integration**: Wired rule IDs directly into `tools/pre-scan.ps1` for immediate failure detection before compilation.
+- **Static Gate Pre-Scan Integration**: Wired rule IDs directly into `skills/b4x-verify/references/pre-scan.ps1` for immediate failure detection before compilation.
 
 #### 🎨 Anti-Slop & Mobile Design Quality Playbooks
 - **Anti-Slop Review (`references/anti-slop.md`)**:
-  - Defined 4 focused review modes: *Surface Elevation*, *Micro-Interactions*, *Visual Hierarchy*, and *Mobile Calibration*.
-  - Enforced 3-finding cap per review pass to prevent infinite review loops and focus on high-impact ergonomics.
-  - Mobile calibration rules: $\ge 48\text{dip}$ touch targets, thumb-zone placement, and strict visual density standards.
+  - Defined four focused modes: *Surface Elevation*, *Micro-Interactions*, *Visual Hierarchy*, and *Mobile Calibration*.
+  - Enforced a 3-finding cap per review pass to focus on high-impact ergonomics.
+  - Set mobile calibration guidance for touch targets, thumb-zone placement, and visual density.
 - **Design Quality Playbook (`references/design-quality-playbook.md`)**:
-  - Implemented standard *Mobile Creative Brief* template (Intent, Palette, Typography, Spatial Rhythm, Key States).
-  - Established 5-dimension scoring model (0–4 scale): Intent Alignment, Spatial Rhythm, Hierarchy & Typography, Feedback & Motion, and Native Integration.
-  - Gated G6 UX Release Gate: requires minimum score of $\ge 16/20$ with zero 0-rated dimensions.
+  - Introduced a Mobile Creative Brief for intent, palette, typography, spatial rhythm, and key states.
+  - Scored five rendered-screen dimensions (0–4): Intent Alignment, Spatial Rhythm, Hierarchy & Typography, Feedback & Motion, and Native Integration.
+  - Set the G6 threshold at 16/20 with no zero-rated dimensions.
 
 #### 🔒 Quality Ratchet Architecture & Tooling (`CONSTRAINTS.md`)
 - **Automated Enforcement**: Implemented `tools/check-constraints.ps1` with `-Strict` mode to prevent backward documentation drift.
 - **Enforced Metric Floors**: Mechanically locks repository metrics at:
-  - Documented Components: $\ge 108$ (currently 108)
+  - Documented Components: $\ge 108$ (at v14.90: 108)
   - Reference Guides: $\ge 20$ (currently 25)
-  - Domain Cookbooks: $\ge 9$ (currently 9)
+  - Domain Cookbooks: $\ge 9$ (at v14.90: 9)
   - Formalized Negative Rules: $\ge 50$ (currently 50)
-  - Upstream daisyUI v5 Parity: $\ge 95\%$ (currently 100.0%)
+  - Upstream daisyUI v5 Parity: $\ge 95\%$ (at v14.90: 100.0% mapped)
   - Validation Errors: 0
 
 #### 🧹 Code Smells & Engineering Standards (`b4x-code-smells`)
@@ -97,7 +120,7 @@ The table summarizes common risks in prompt-driven B4A UI work and the guardrail
 | Dimension | Generic LLM (Without Skills) ❌ | With B4XDaisyUIKit-Skills ✅ |
 | :--- | :--- | :--- |
 | **Technology Stack** | May apply web DOM or CSS assumptions to a native app. | Guides composition with native B4X views and B4XDaisyUIKit components; compilation is confirmed by running the build gate. |
-| **API Accuracy** | May invent methods or properties that the library does not expose. | Uses API declarations extracted from **104 B4XDaisy source modules**, with **108 component guidance files** including negative-knowledge guides. |
+| **API Accuracy** | May invent methods or properties that the library does not expose. | Uses the packaged component API catalog, with **107 class entries** and **111 component guidance files** including negative-knowledge guides. |
 | **Layout Math** | Relies on CSS box models or magic numbers; components overlap or clip off-screen. | Enforces **vertical accumulator math** (`y = y + h + gap`), virtualized recycling lists, and screen boundaries. |
 | **UX & Ergonomics** | Violates mobile laws: tiny 20dp buttons, unreadable low-contrast text. | Enforces **Fitts's Law** ($\ge 48\text{dp}$ touch targets), **Hick's Law** ($\le 5$ nav items), and **WCAG 2.2 AA** ($\ge 4.5:1$ contrast). |
 | **Lifecycle & Safety** | Crashes on view tree parent touch stealing or missing initialization. | Implements **parent scroll disallowance** and standard 14 base properties across all custom views. |
@@ -118,6 +141,7 @@ AI agents and developers can route directly to the appropriate starting skill ba
 | **plan app, feature planning, requirements, architecture** | b4x-application-planner (+ orchestrator for full build) | contract set before code; no contract = no gen | b4x-feature-engineer (no contract yet), bootstrap (plan before shell) |
 | **implement feature, vertical slice, connect screen** | b4x-feature-engineer, b4xdaisyuikit, b4x-verify | slice needs domain + gate | bootstrap (not greenfield), orchestrator (single feature, not release) |
 | **compose UI, screen, form, dashboard, navbar, modal, DaisyUI native** | b4xdaisyuikit, b4x-verify | domain generation + conformance gate | generic styling skill (platform mismatch; authority 6 loses to 2) |
+| **chart, charts, charting, line/bar/pie/donut chart, data visualization** | SithasoMPACharts + SithasoMPACharts-Skills + b4xdaisyuikit; b4x-verify when implementing | SithasoMPACharts provides chart implementation; its skills own setup and API usage; B4XDaisyUIKit composes the surrounding native screen | inventing a B4XDaisy chart API or approximating analytical charts with summary widgets |
 | **screenshot to app, recreate screenshot, wireframe to B4A, add screen from screenshot** | b4x-screenshot-engineer + b4x-application-planner + b4xdaisyuikit + b4x-verify; add b4x-project-bootstrap for a new app and b4x-regression for an existing app | visual evidence → canonical screen contract → verified native mapping → appropriate app gates | image-to-code workflow (skips contracts, API truth, or existing-app impact) |
 | **adapt another app's screenshot, use screenshot as inspiration** | b4x-screenshot-engineer + b4x-application-planner + b4xdaisyuikit + b4x-verify when implementing | extract structure and hierarchy while preserving the destination app's approved design system | faithful brand copy when the user asked for adaptation |
 | **compare current app screenshot with target** | b4x-screenshot-engineer + b4x-regression + b4xdaisyuikit + b4x-verify when changing the app; b4x-verify for review only | classify current-state evidence, protect existing behavior, and review the rendered result against the target | treating the current screenshot as the target without user intent |
@@ -130,20 +154,20 @@ AI agents and developers can route directly to the appropriate starting skill ba
 
 ## 🗺️ Skill Suite Architecture & Capability Matrix
 
-The suite includes 8 production skills with strict authority tiers (mirroring `ENGINEERING-CONSTITUTION.md` Art I):
+The suite includes 9 production skills (plus 1 authoring skill, `sd5-book-to-skill`, in the source repo) with strict authority tiers (mirroring `ENGINEERING-CONSTITUTION.md` Art I):
 
 <!-- AUTOGEN_SKILLS_START -->
 | Skill | Authority | Category | When to Use (Triggers) | Core Objective & Output |
 | :--- | :---: | :---: | :--- | :--- |
 | **b4x-application-planner** | L4 | planning | build app, create application, mobile app, b4a app, feature planning... | Plan a complete B4A application or substantial feature before implementation. Produces traceable application, feature, domain, data, navigation, screen, and acceptance contracts without inventing B4XDaisyUIKit or backend APIs. Enforces engineering constitution gates G0-G8 per GATE-STATE-MACHINE.md. |
-| **b4x-code-smells** | L4 | quality | code-smell, quality, refactoring, validation, clean-code... | Detect and remediate code smells from codesmells.org catalog across B4XDaisyUIKit skills |
+| **b4x-code-smells** | L4 | quality | code-smell, quality, refactoring, validation, clean-code... | Detect and remediate code smells from codesmells.org catalog across B4XDaisyUIKit skills and generated B4A code |
 | **b4x-feature-engineer** | L4 | implementation | implement feature, add feature, build feature, b4x feature, CRUD feature... | Implement a B4A application feature as a traceable vertical slice from contract through domain, data, state, native UI, navigation, errors, acceptance tests, and verification. |
 | **b4x-orchestrator** | L4 | orchestration | orchestrate, release gate, first-time-right, ship app, build full app... | Thin orchestration layer for First-Time-Right delivery. Enforces contract → generate → pre-scan → verify-conformance → build → build-watch → capture → ux-review → remediation loop with hard exit codes. Use when building a complete app, releasing a screen, or needing a release-blocking gate instead of advisory checks. |
 | **b4x-project-bootstrap** | L4 | scaffolding | new app, new project, scaffold app, bootstrap b4x, b4xmainpage... | Use when scaffolding a brand-new native Android app built on the B4XDaisyUIKit component library, when creating a new B4A project folder from scratch, or when wiring B4XMainPage shell + .b4a project file + install script for an app. Produces the standard bootstrap shell (loader, SweetAlert, animation, pin-to-home) ready for page composition. |
 | **b4x-regression** | L4 | quality | regression, modify existing app, refactor, bug fix, verify change... | Safely change an existing B4A application by establishing a baseline, analyzing impact, running targeted and critical-journey regression checks, and producing release evidence. |
 | **b4x-screenshot-engineer** | L3 | visual-analysis | screenshot to UI, screenshot to app, recreate mobile screen, build from screenshot, add screen from screenshot... | Reconstruct mobile app screenshots or wireframes as contract-ready visual evidence for native B4A screens built with B4XDaisyUIKit. Use when screenshots are supplied as design references; use b4x-verify for post-build review of rendered screens. |
 | **b4x-verify** | L4 | verification | verify app, conformance check, invented api, module wiring, NumberOfModules... | Use when validating a generated B4XDaisyUIKit user interface app before build (conformance / compile-readiness / static layout gate), inspecting or navigating a built app on an Android device, OR when running a post-build visual UX review of rendered screens against supplied screenshot references, approved visual direction, Nielsen heuristics, Material Design, and WCAG 2.2 AA. |
-| **b4xdaisyuikit** | L2 | domain | b4xdaisy, b4x page, b4a screen, compose ui, daisyui native... | Native Android UI/UX composition from B4XDaisyUIKit (108 component guidance files, 9 chapters, 25 references). |
+| **b4xdaisyuikit** | L2 | domain | b4xdaisy, b4x page, b4a screen, compose ui, daisyui native... | Native Android UI/UX composition from B4XDaisyUIKit (111 component guidance files, 10 chapters, 25 references). |
 <!-- AUTOGEN_SKILLS_END -->
 
 ---
@@ -219,40 +243,40 @@ End Sub
 
 Private Sub B4XPage_Created (Root1 As B4XView)
     Root = Root1
-    Root.Color = xui.Color_RGB(29, 35, 42) ' Dark DaisyUI base-100
     
     Dim y As Int = 16dip
-    Dim usableWidth As Int = Root.Width - 32dip
     
     ' 1. Scrollable Page Container
     pageScroll.Initialize(Me, "pageScroll")
+    pageScroll.BackgroundVariant = "base-100"
     pageScroll.AddToParent(Root, 0, 0, Root.Width, Root.Height)
+    Dim usableWidth As Int = pageScroll.UsableWidth
     
     ' 2. Avatar Header
     avUser.Initialize(Me, "avUser")
-    avUser.Shape = "circle"
+    avUser.AddToParent(pageScroll.Panel, 16dip, y, 64dip, 64dip)
+    avUser.Rounded = "rounded-full"
     avUser.Size = "lg"
-    avUser.AddToParent(pageScroll.Content, 16dip, y, 64dip, 64dip)
     y = y + 64dip + 20dip
     
     ' 3. Notification Toggle (Fitts's Law >= 48dp touch target)
     swNotifications.Initialize(Me, "swNotifications")
+    swNotifications.AddToParent(pageScroll.Panel, 16dip, y, usableWidth, 48dip)
     swNotifications.Text = "Push Notifications"
-    swNotifications.Color = "primary"
+    swNotifications.Variant = "primary"
     swNotifications.Checked = True
-    swNotifications.AddToParent(pageScroll.Content, 16dip, y, usableWidth, 48dip)
     y = y + 48dip + 24dip
     
     ' 4. Logout Button (Semantic Error Outline)
     btnLogout.Initialize(Me, "btnLogout")
+    btnLogout.AddToParent(pageScroll.Panel, 16dip, y, usableWidth, 48dip)
     btnLogout.Text = "Log Out"
-    btnLogout.Color = "error"
-    btnLogout.Variant = "outline"
-    btnLogout.AddToParent(pageScroll.Content, 16dip, y, usableWidth, 48dip)
+    btnLogout.Variant = "error"
+    btnLogout.Style = "outline"
     y = y + 48dip + 32dip
     
     ' Resize content scroll height
-    pageScroll.ContentHeight = y
+    pageScroll.AutoFit
 End Sub
 
 Private Sub btnLogout_Click
@@ -420,7 +444,7 @@ b4xdaisyuikit-skills/
     ├── b4x-verify/                          # Quality inspection & conformance gate
     └── b4xdaisyuikit/                       # Core UI/UX design & component synthesis skill
         ├── SKILL.md                         # Master component orchestrator
-        ├── chapters/                        # 9 End-to-End Domain Recipe Cookbooks
+        ├── chapters/                        # 10 End-to-End Domain Recipe Cookbooks
         │   ├── ch01-dashboards.md           # KPI cards, stat tiles, progress bars
         │   ├── ch02-interactive-forms.md    # Form layouts, validation, fieldsets
         │   ├── ch03-navigation.md           # Navbars, bottom docks, drawers, tabs
@@ -429,8 +453,9 @@ b4xdaisyuikit-skills/
         │   ├── ch06-data-display.md         # Virtualized recycling lists, accordions
         │   ├── ch07-onboarding-security.md  # EnjoyHint tours, OTP pins, pickers
         │   ├── ch08-dashboards-media-sliders.md # Carousels, diffs, aura glows
-        │   └── ch09-backend-realtime.md     # PocketBase CRUD, signatures, PDF viewing
-        ├── components/                      # 108 guidance files for 104 library classes (includes negative knowledge)
+        │   ├── ch09-backend-realtime.md     # PocketBase CRUD, signatures, PDF viewing
+        │   └── ch10-declarative-autolayout.md # Rows, columns, and scaffold composition
+        ├── components/                      # 111 component guidance files
         │   ├── button.md                    # Button syntax, variants, and event handlers
         │   ├── card.md                      # Sub-panel layout (Title, Content, Actions)
         │   ├── list.md                      # 3-pillar virtualized recycling pattern
@@ -448,7 +473,7 @@ b4xdaisyuikit-skills/
 
 ## 🧪 Self-Audit & Conformance Harness
 
-The source repository includes scripts to check registry consistency, skill references, and intent routing:
+This distribution includes scripts to check registry consistency, skill references, and intent routing:
 
 ```powershell
 # 1. Validate skills registry, dependencies, broken links, and frontmatter
@@ -464,6 +489,16 @@ pwsh -File tools/sync-skills-readme.ps1
 ---
 
 ## Related Content
+
+Design guidance reviewed while improving the native app-design workflow:
+
+- [Sleek Design Agent Skills](https://github.com/sleekdotdesign/agent-skills) — design-direction prompts and reference-led screen workflow.
+- [Wshobson UI Design Skills](https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills) — product-specific mobile concepts, purposeful motion, visual foundations, and accessibility guidance.
+- [Parham Design Skills](https://github.com/parhamb/design-skills) — modular visual UX review checklists.
+- [UI Craft](https://github.com/Achref23illi/ui-craft) — screenshot-led visual study and iterative review practices.
+- [Ivan Magda Mobile Design Skills](https://github.com/ivan-magda/mobile-design-skills) — mobile-focused design and interaction guidance.
+
+Other related tools and references:
 
 - [10 AI Mobile App Design Examples with Prompts You Can Copy](https://sleek.design/blog/ai-mobile-app-design-examples)
 - [Mobile Design Templates](https://uxpilot.ai/mobile-design-templates)

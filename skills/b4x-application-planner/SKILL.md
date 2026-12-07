@@ -48,16 +48,18 @@ contract/screens/<screen>.md
 ```
 
 All contract files use the front matter and IDs defined by `docs/contracts/CONTRACT-SCHEMA.md`. Templates:
-- application: [application-contract.template.md](../b4x-orchestrator/skills/b4x-application-planner/references/application-contract.template.md)
-- feature: [feature-contract.template.md](../b4x-orchestrator/skills/b4x-application-planner/references/feature-contract.template.md)
-- screen: [screen-contract.template.md](../b4x-orchestrator/references/screen-contract.template.md).
+- application: [application-contract.template.md](references/application-contract.template.md)
+- feature: [feature-contract.template.md](references/feature-contract.template.md)
+- screen: [screen-contract.template.md](references/screen-contract.template.md).
 
 ## Planning order
 
 ```text
 requirements → actors → features → journeys → domain → data → navigation
-→ screen contracts → acceptance tests → dependency-ordered implementation plan
+→ visual direction (3 routes + hero moment) → screen contracts → acceptance tests → dependency-ordered implementation plan
 ```
+
+For every new app or materially redesigned screen, populate `## Visual Direction` in [screen-contract.template.md](references/screen-contract.template.md) using the 3-route Mobile Creative Brief in [creative-director.md](../b4xdaisyuikit/references/creative-director.md) and [design-quality-playbook.md](../b4xdaisyuikit/references/design-quality-playbook.md) before drafting component mount lists.
 
 For an existing project, inspect modules, current contracts, `.agent/STATE.md`, data/API boundaries, and known verification failures before changing the plan. Finish only when critical requirements are classified, dependencies are explicit, screens have parents, and acceptance tests cover the critical path.
 

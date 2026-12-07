@@ -6,7 +6,7 @@ DaisyUI `Select` component for B4X (B4A Android).
 - **Class**: `B4XDaisySelect`
 - **Lifecycle Type**: `Non-standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisySelect.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisySelect.bas)
-- **Demo Reference**: B4XPageEnjoyHint.bas, B4XPageFieldset.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageSelect.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageEnjoyHint.bas, B4XPageFieldset.bas, B4XPageFlexLayoutDemo.bas, B4XPageFocus.bas, B4XPageNavScrollDock.bas, B4XPageSelect.bas
 - **Web DaisyUI Mapping**: `.select` → `B4XDaisySelect`
 
 ## DaisyUI Web Class Translation
@@ -77,16 +77,35 @@ DaisyUI `Select` component for B4X (B4A Android).
 - Public methods not demonstrated in demo pages: `getTag, UpdateTheme, getVariant` (+ 33 more).
 
 ## 4. Designer Properties
-(none declared in packaged source)
+| Key | Display Name | Type | Default | Allowed Values |
+| :--- | :--- | :--- | :--- | :--- |
+| `Variant` | Variant | `String` | none | none|ghost|neutral|primary|secondary|accent|info|success|warning|error |
+| `Size` | Size | `String` | md | md|lg|xl |
+| `Placeholder` | Placeholder | `String` | Pick an option |  |
+| `LabelAbove` | Label Above | `String` |  |  |
+| `HintText` | Hint Text | `String` |  |  |
+| `Required` | Required | `Boolean` | False |  |
+| `ErrorText` | Error Text | `String` |  |  |
+| `Radius` | Corner Radius | `String` | theme | theme|rounded-none|rounded-sm|rounded|rounded-md|rounded-lg|rounded-xl|rounded-2xl|rounded-3xl|rounded-full |
+| `Enabled` | Enabled | `Boolean` | True |  |
+| `Visible` | Visible | `Boolean` | True |  |
+| `BackgroundColor` | Background Color | `Color` | 0x00000000 |  |
+| `TextColor` | Text Color | `Color` | 0x00000000 |  |
+| `Shadow` | Shadow | `String` | none | none|xs|sm|md|lg|xl|2xl |
+| `Alpha` | Alpha | `Float` | 1.0 |  |
+| `MaxDropdownRows` | Max Dropdown Rows | `Int` | 5 |  |
+| `ActiveColor` | Active Color | `String` | none | none|neutral|primary|secondary|accent|info|success|warning|error |
 
 ## 5. Declared Events
-(none declared in packaged source)
+- `Changed (Index As Int, Key As String, Value As String)`
+- `Click (Tag As Object)`
 
 ## 6. Public Methods & APIs
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`

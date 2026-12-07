@@ -6,7 +6,7 @@ DaisyUI `OTP` component for B4X (B4A Android).
 - **Class**: `B4XDaisyOTP`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyOTP.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyOTP.bas)
-- **Demo Reference**: B4XPageOTP.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageOTP.bas
 - **Web DaisyUI Mapping**: `.otp` → `B4XDaisyOTP`
 
 ## DaisyUI Web Class Translation
@@ -106,6 +106,7 @@ otp.Mask = False Root As B4XView
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setTag(Value As Object)`
 - `getTag As Object`

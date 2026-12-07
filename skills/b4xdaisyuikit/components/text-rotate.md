@@ -6,7 +6,7 @@ DaisyUI `TextRotate` component for B4X (B4A Android).
 - **Class**: `B4XDaisyTextRotate`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyTextRotate.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyTextRotate.bas)
-- **Demo Reference**: B4XPageTextRotate.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageTextRotate.bas
 - **Web DaisyUI Mapping**: `.text-rotate` → `B4XDaisyTextRotate`
 
 ## DaisyUI Web Class Translation
@@ -144,8 +144,11 @@ y = AddSectionTitle("Basic Rotation (3 items, text-sm, 3s)", y, maxW)
 - `getVariant As String`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`

@@ -6,7 +6,7 @@ DaisyUI `DualRange` component for B4X (B4A Android).
 - **Class**: `B4XDaisyDualRange`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyDualRange.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyDualRange.bas)
-- **Demo Reference**: B4XPageDualRange.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageDualRange.bas
 - **Web DaisyUI Mapping**: `.dual-range` → `B4XDaisyDualRange`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -167,6 +167,7 @@ DaisyUI `DualRange` component for B4X (B4A Android).
 - `UpdateTheme`
 - `Refresh`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `getComputedHeight As Int`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`

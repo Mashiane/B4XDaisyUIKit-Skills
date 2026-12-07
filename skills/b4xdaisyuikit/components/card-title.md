@@ -81,6 +81,7 @@ cardTitle.Size = "md"
 - `getTag As Object`
 - `setAutoResize(Value As Boolean)`
 - `getAutoResize As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `setLeft(Value As Int)`
 - `getLeft As Int`

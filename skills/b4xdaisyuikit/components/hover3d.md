@@ -6,7 +6,7 @@ DaisyUI `Hover3d` component for B4X (B4A Android).
 - **Class**: `B4XDaisyHover3d`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyHover3d.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyHover3d.bas)
-- **Demo Reference**: B4XPageHover3d.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageHover3d.bas
 - **Web DaisyUI Mapping**: `.hover3d` → `B4XDaisyHover3d`
 
 ## DaisyUI Web Class Translation
@@ -150,10 +150,13 @@ y = y + hover.GetComputedHeight + 16dip
 - `setTop(Value As Int)`
 - `getTop As Int`
 - `Base_Resize(Width As Double, Height As Double)`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

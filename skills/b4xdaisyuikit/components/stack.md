@@ -6,7 +6,7 @@ DaisyUI `Stack` component for B4X (B4A Android).
 - **Class**: `B4XDaisyStack`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyStack.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyStack.bas)
-- **Demo Reference**: B4XPageStack.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageStack.bas
 - **Web DaisyUI Mapping**: `.stack` → `B4XDaisyStack`
 
 ## DaisyUI Web Class Translation
@@ -90,6 +90,7 @@ End Sub
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `AddLayer(ChildView As B4XView) As Int`

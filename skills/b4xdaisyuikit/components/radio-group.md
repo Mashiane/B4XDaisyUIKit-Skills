@@ -6,7 +6,7 @@ DaisyUI `RadioGroup` component for B4X (B4A Android).
 - **Class**: `B4XDaisyRadioGroup`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyRadioGroup.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyRadioGroup.bas)
-- **Demo Reference**: B4XPageRadioGroup.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageRadioGroup.bas
 - **Web DaisyUI Mapping**: `.radio-group` → `B4XDaisyRadioGroup`
 
 ## 2. Verified B4X Syntax & Recipe
@@ -96,6 +96,7 @@ DaisyUI `RadioGroup` component for B4X (B4A Android).
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `Base_Resize(Width As Double, Height As Double)`

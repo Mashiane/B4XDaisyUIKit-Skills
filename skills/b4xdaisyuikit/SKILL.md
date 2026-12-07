@@ -3,7 +3,7 @@ name: b4xdaisyuikit
 description: Use when composing native Android user interface (UI) and user experience (UX) for B4A from the B4XDaisyUIKit component library, when building forms, dashboards, navigation, modals, feedback, media, or data-display screens, when translating a DaisyUI / TailwindCSS web mock into native B4X views, or when wiring component properties, events, and validation. Produces only native B4X code; never HTML, CSS, Tailwind, or WebView.
 metadata:
   category: technique
-  triggers: b4xdaisy, b4x page, b4a screen, compose ui, daisyui native, form, dashboard, navbar, modal, sweetalert, component recipe, navscrolldock, validate controls, user interface, development, user experience, tailwindcss, native, android
+  triggers: b4xdaisy, b4x page, b4a screen, compose ui, daisyui native, form, dashboard, navbar, modal, sweetalert, component recipe, navscrolldock, validate controls, chart, charts, charting, line chart, bar chart, pie chart, donut chart, data visualization, SithasoMPACharts, SithasoMPACharts-Skills, user interface, development, user experience, tailwindcss, native, android
 ---
 
 
@@ -97,9 +97,19 @@ For semantic color naming, role definitions, theme tokens, and dynamic palette s
 To achieve production-grade design and complete full-stack functionality, pair this native UI component skill with the following official companion skills:
 
 ### 1. Design Intelligence & Aesthetics (UI/UX)
-For visual styles, curated 160+ color palettes, accessible contrast ratios, font pairings, mobile thumb-zone ergonomics, and chart choices, consult the `ui-ux-pro-max` skill or [ux-master-doctrine.md](references/ux-master-doctrine.md).
+For visual styles, curated 160+ color palettes, accessible contrast ratios, font pairings, and mobile thumb-zone ergonomics, consult the `ui-ux-pro-max` skill or [ux-master-doctrine.md](references/ux-master-doctrine.md).
 
-### 2. Core Language & Backend Logic (B4X)
+### 2. Charts (SithasoMPACharts)
+When a requirement calls for a real chart, use the companion **[SithasoMPACharts](https://github.com/Mashiane/SithasoMPACharts)** framework and consult its **[SithasoMPACharts-Skills](https://github.com/Mashiane/SithasoMPACharts-Skills)** repository for setup, API usage, and examples. The chart skills are the source of truth for chart framework APIs. Verify that `SithasoMPACharts.jar`, `SithasoMPACharts.xml`, `mpChartLib.jar`, and `kotlin-stdlib-2.0.21.jar` exist in the configured local B4A Additional Libraries folder (commonly `C:\b4a\libraries\`). `SithasoMPACharts.jar` and `SithasoMPACharts.xml` are not hosted on GitHub. In `<AppName>.b4a`, wire `LibraryN=sithasompacharts` (bumping `NumberOfLibraries`) and add both required `#AdditionalJar` directives:
+
+```b4x
+#AdditionalJar: mpChartLib
+#AdditionalJar: kotlin-stdlib-2.0.21
+```
+
+If `SithasoMPACharts-Skills` is not installed locally, ask the user to clone or provide it (e.g. into `.claude/skills/sithasompacharts-skills` or `.agents/skills/`) before generating `SithasoMPACharts` code. Do not invent a `B4XDaisyChart` class or treat B4XDaisyUIKit summary widgets as analytical charts. Use this skill for the surrounding native screen and layout, and use the chart skill for chart implementation.
+
+### 3. Core Language & Backend Logic (B4X)
 For core B4X language semantics, Resumable Subs / `Wait For`, SQLite database persistence, network calls (`HttpJob`), and native Android permissions/manifests, consult the prerequisite [Jerryk133/b4x-skill](https://github.com/Jerryk133/b4x-skill) and [b4x-primer.md](references/b4x-primer.md).
 
 For code generation hygiene, Hungarian parameter naming, structured error handling, and target boundaries, adhere to **[b4x-code-generation-conventions.md](references/b4x-code-generation-conventions.md)**. B4XDaisyUIKit components and screen templates currently target **B4A/Android only**; any B4J references in components represent projections for future roadmap expansion.
@@ -109,7 +119,7 @@ For code generation hygiene, Hungarian parameter naming, structured error handli
 ## Scenario Chapters & Practical Guides
 
 Deep, multi-component B4XPage recipes organized by real-world UI domain:
-- **[ch01-dashboards.md](chapters/ch01-dashboards.md)**: Analytics dashboards, Stat metric tiles, progress and radial gauges, and data-visualization recipes (the kit has **no native chart component** — see ch01 recipe section).
+- **[ch01-dashboards.md](chapters/ch01-dashboards.md)**: Analytics dashboards, Stat metric tiles, progress and radial gauges, and summary data-visualization recipes. For real charts, use SithasoMPACharts and its companion skills.
 - **[ch02-interactive-forms.md](chapters/ch02-interactive-forms.md)**: User profiles, multi-input forms, validation, and fieldsets.
 - **[ch03-navigation.md](chapters/ch03-navigation.md)**: Top Navbars, Bottom Docks, Sliding Navigation Drawers (`B4XDaisyDrawer`), Collapsible Rails, Tree Menus, Breadcrumbs, and Tabs.
 - **[ch04-feedback.md](chapters/ch04-feedback.md)**: Toast alerts, SweetAlert async confirmation & input dialogs (`B4XDaisySweetAlert`), Modals, Action Sheets, and Tooltips.
@@ -117,7 +127,8 @@ Deep, multi-component B4XPage recipes organized by real-world UI domain:
 - **[ch06-data-display.md](chapters/ch06-data-display.md)**: Accordions, Collapses, Timelines, Step wizards, and Lists.
 - **[ch07-onboarding-security.md](chapters/ch07-onboarding-security.md)**: Feature tours (`EnjoyHint`), 6-digit OTP verification, Drum wheel pickers, and radial boom buttons.
 - **[ch08-dashboards-media-sliders.md](chapters/ch08-dashboards-media-sliders.md)**: Swipeable Carousels, KPI Dashboards, Before/After image diffs, and Aura glow highlights.
-- **[ch09-backend-realtime.md](chapters/ch09-backend-realtime.md)**: `PocketBase` REST/RealTime CRUD, digital signature pads, photo attachments, and PDF document viewing.
+- **[ch09-backend-realtime.md](chapters/ch09-backend-realtime.md)**: `PocketBase` REST CRUD, digital signature pads, photo attachments, and PDF document viewing.
+- **[ch10-declarative-autolayout.md](chapters/ch10-declarative-autolayout.md)**: Declarative zero-coordinate screen builder via `B4XDaisyScaffold`, `B4XDaisyColumn`, and `B4XDaisyRow`.
 
 ---
 
@@ -175,6 +186,7 @@ STAGE 6: Verify the changed UI (b4x-verify; orchestrator owns full downstream ga
 * Cite relevant rule IDs (e.g. `RULE-LAYOUT-003` for `AutoFit`, `RULE-INTERACT-001` for `navbar.BringToFront`, `RULE-SETUP-004` for module wiring) in your reasoning trace — orchestrator audits this trace.
 
 ### Stage 3: Creative Director & Design Direction
+* Read **[creative-director.md](references/creative-director.md)** and **[design-quality-playbook.md](references/design-quality-playbook.md)** before selecting components. Develop product-specific visual concepts first; do not let the component catalog or default app shell dictate the design. The chosen direction must change the first viewport's composition or hierarchy and include a visible, product-specific signature detail. Define one or two hero moments per screen by combining expressive choices around important content, then keep surrounding UI quieter.
 * Before selecting components, decide whether this screen should **inherit**, **extend**, or **replace** the app's established visual direction. Preserve existing product and brand decisions by default; replace them only when the request calls for a redesign.
 * For a new or materially changed screen, record the direction in the existing canonical screen contract's `Visual Direction` section, following **[creative-director.md](references/creative-director.md)**. If no contract change is needed, use the established direction without creating a separate artifact. Cover the user's task and operating context, visual character, hierarchy and density, semantic theme roles, typography and spacing, component surface treatment, and interaction/motion where relevant.
 * Translate the direction into semantic B4XDaisyUIKit tokens and manifest-verified native components. A visual idea is a design constraint, not permission to invent component APIs, bypass platform conventions, or use HTML/CSS/WebView.
@@ -188,11 +200,11 @@ STAGE 6: Verify the changed UI (b4x-verify; orchestrator owns full downstream ga
 * Map the user's intent to components via **[intent-to-component.md](references/intent-to-component.md)** (intent → interaction pattern → component) before retrieving syntax.
 * Retrieve exact constructor signatures, properties, events, and mount sequences:
   * Consult **[component-manifest.md](references/component-manifest.md)** for component status (Demo-referenced vs Documented-only); retrieve exact member signatures from **[api-cheat-sheet.md](references/api-cheat-sheet.md)** `## <Class>` sections and `component-api.json` (only use members recorded there).
-  * Consult individual component specs in **`components/<name>.md`** (108 spec files covering 104 library modules; inspect the linked source before treating a Demo-referenced component as demonstrated).
+  * Consult individual component specs in **`components/<name>.md`** (111 spec files covering 107 library modules; inspect the linked source before treating a Demo-referenced component as demonstrated).
   * Verify initialization order in **[component-creation-patterns.md](references/component-creation-patterns.md)** (watch for container deviations like `Stat`, `Dock`, `Timeline`, `Accordion`, `SweetAlert`).
 
 ### Stage 6: Quality Inspector & Repair Loop
-* For code-producing UI work, use `b4x-verify` to validate the affected app code. Full build, runtime, capture, UX, regression, and release gates apply when required by the task scope or orchestrator; do not imply those gates passed if they were not run. The orchestrator owns the cap-3 repair loop for orchestrated work.
+* For code-producing UI work, use `b4x-verify` to validate the affected app code alongside [anti-slop.md](references/anti-slop.md) (`audit`/`polish`/`review`/`distill` modes, 3-finding cap) and the 6-dimension G6 visual quality gate in [design-quality-playbook.md](references/design-quality-playbook.md). Full build, runtime, capture, UX, regression, and release gates apply when required by the task scope or orchestrator; do not imply those gates passed if they were not run. The orchestrator owns the cap-3 repair loop for orchestrated work.
 * The relevant static checks validate:
   1. Conformance (no invented APIs).
   2. Documented-only component approval.
@@ -211,7 +223,7 @@ The feature → component → demo lookup table now lives in **[pattern-index.md
 
 ## Semantic Color & Theme Governance Rules
 
-1. **100% Theme Agnostic (No Hardcoded Hex Integers)**: Always use semantic color tokens (`"primary"`, `"secondary"`, `"accent"`, `"neutral"`, `"info"`, `"success"`, `"warning"`, `"error"`, `"base-100"`, `"base-200"`, `"base-300"`, `"base-content"`). This allows the entire application to re-theme dynamically when calling `B4XDaisyVariants.SetActiveTheme("dark")`.
+1. **Semantic Tokens by Default (Tailored Palettes When Directed)**: Use semantic color tokens (`"primary"`, `"secondary"`, `"accent"`, `"neutral"`, `"info"`, `"success"`, `"warning"`, `"error"`, `"base-100"`, `"base-200"`, `"base-300"`, `"base-content"`) as the default system so apps re-theme cleanly via `B4XDaisyVariants.SetActiveTheme(...)`. When the approved `Visual Direction` or `Design Reference` calls for a curated brand/editorial palette or chart palette (via `B4XDaisyVariants`, explicit `BackgroundColor`/`TextColor`, or `SithasoMPACharts`), apply those coordinated hues consistently while keeping semantic action hierarchy and WCAG 2.2 AA contrast.
 2. **Primary Color Sparingly**: Use the `"primary"` variant **once per screen** for the primary call-to-action (e.g. Submit / Confirm button). Use `"neutral"`, `"ghost"`, or `"default"` for secondary buttons and peripheral elements to maintain visual hierarchy.
 3. **Foreground-Background Contrast Guarantee**: Never place dark text directly on a dark background. Match content semantics to container semantics (`base-content` on `base-100`, `primary-content` on `primary`).
 4. **Default Variant Preference**: Always instantiate components with their default styling and size (`Size = "md"`) unless the user explicitly requested a compact (`"sm"`, `"xs"`) or prominent (`"lg"`, `"xl"`) layout.
@@ -224,10 +236,10 @@ The feature → component → demo lookup table now lives in **[pattern-index.md
 2. **Never set size via `.Width = N` or `.Height = N`**. Use the component's string-based sizing methods (`.setWidth("100%")`, `.setHeight("h-12")`). B4XDaisy sizes are computed at runtime via a token engine.
 3. **Always host page content inside `B4XDaisyPageScroll`**. Mount `pageScroll` over the full page root and add all views to `pageScroll.Panel`.
 4. **Stack components vertically** using the y-cursor accumulator (`y = y + component.GetComputedHeight + gap`). Do not use absolute coordinate guesses.
-5. **Use semantic color tokens** (`"primary"`, `"secondary"`, `"accent"`, `"neutral"`, `"info"`, `"success"`, `"warning"`, `"error"`) as property values. Never hardcode hex colors in component variant setters.
+5. **Prefer semantic color tokens** (`"primary"`, `"secondary"`, `"accent"`, `"neutral"`, `"info"`, `"success"`, `"warning"`, `"error"`) for standard themed controls; use explicit ARGB hex colors only where required by an approved `Visual Direction` palette, chart series, or canvas surface that meets contrast rules.
 6. **Call `pageScroll.AutoFit`** at the end of every `RenderPage` call to stretch the scroll container height to fit all content.
 7. **Call `pageScroll.Clear`** at the start of every `RenderPage` call to wipe old views before re-rendering on resize.
-8. **`B4XDaisyGrid`, `B4XDaisyFlexPanel`, and `B4XDaisyFlexLayout` are strictly prohibited for UI generation.** They have not been factored into verified project examples and must never be used.
+8. **`B4XDaisyGrid`, `B4XDaisyFlexPanel`, and `B4XDaisyFlexLayout` are strictly prohibited for UI generation.** They have not been factored into verified project examples and must never be used. Use `B4XDaisyScaffold` + `B4XDaisyColumn` + `B4XDaisyRow` (declarative) or `B4XDaisyPageScroll` with coordinate arithmetic instead.
 9. **For side-by-side controls (e.g. Cancel + Submit buttons)**, calculate explicit X coordinates directly on `pnlHost` (`btnW = (maxW - gap) / 2`). Do not use any flex or grid containers.
 10. **For collapsible panels**, use `B4XDaisyVariants.ShiftSiblingsBelow(view, delta, animMs)` to reflow siblings after height changes — never recompute coordinates manually.
 11. **NEVER use `:` (colon) as a statement / code line separator in generated B4X code.** Always write each variable declaration, initialization, property assignment, or method call on its own individual line to maximize code readability and prevent syntax errors.

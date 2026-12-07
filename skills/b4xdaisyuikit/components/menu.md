@@ -6,7 +6,7 @@ DaisyUI `Menu` component for B4X (B4A Android).
 - **Class**: `B4XDaisyMenu`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyMenu.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyMenu.bas)
-- **Demo Reference**: B4XPageDrawer.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageDropdown.bas, B4XPageMenu.bas, B4XPageMenuRuntime.bas, B4XPageMenuRuntime2.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageDrawer.bas, B4XPageDrawerDock.bas, B4XPageDrawerRail.bas, B4XPageDrawerTree.bas, B4XPageDropdown.bas, B4XPageMenu.bas, B4XPageMenuRuntime.bas, B4XPageMenuRuntime2.bas
 - **Web DaisyUI Mapping**: `.menu` → `B4XDaisyMenu`
 
 ## DaisyUI Web Class Translation
@@ -14,7 +14,7 @@ DaisyUI `Menu` component for B4X (B4A Android).
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
 | `component` | ``menu`` | Member | `.SetComponent(...)` | Native configuration |
-| `part` | ``menu-title`, `menu-dropdown`, `menu-dropdown-toggle`` | Sub-Panel | `GetTitlePanel`, `GetContentPanel`, `GetActionsPanel` | Mount child views inside target sub-panel |
+| `part` | ``menu-title`, `menu-dropdown`, `menu-dropdown-toggle`` | Method / Part | `AddSectionTitle(...)`, `AddItem(...)` | Populate menu sections and items via API |
 | `modifier` | ``menu-disabled`, `menu-active`, `menu-focus`, `menu-dropdown-show`, `menu-paged`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `size` | ``menu-xs`, `menu-sm`, `menu-md`, `menu-lg`, `menu-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 | `direction` | ``menu-vertical`, `menu-horizontal`` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |
@@ -170,6 +170,7 @@ End Sub
 - `SetPopupMode(Value As Boolean)`
 - `GetComputedHeight As Int`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `setLeft(Value As Int)`

@@ -6,7 +6,7 @@ DaisyUI `RadialProgress` component for B4X (B4A Android).
 - **Class**: `B4XDaisyRadialProgress`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyRadialProgress.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyRadialProgress.bas)
-- **Demo Reference**: B4XPageRadialProgress.bas, B4XPageStat.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageRadialProgress.bas, B4XPageStat.bas
 - **Web DaisyUI Mapping**: `.radial-progress` → `B4XDaisyRadialProgress`
 
 ## DaisyUI Web Class Translation
@@ -98,6 +98,8 @@ currentY = currentY + 40dip
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
+- `getPreferredHeight As Int`
+- `getPreferredWidth As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `DrawComponent`
 - `SetValueAnimated(NewValue As Float, Duration As Int)`
@@ -117,8 +119,8 @@ currentY = currentY + 40dip
 - `getText As String`
 - `setVariant(NewVariant As String)`
 - `getVariant As String`
-- `setSize(Value As Object)`
-- `getSize As Float`
+- `setSize(Size As String)`
+- `getSize As String`
 - `getWidth As Float`
 - `getHeight As Float`
 - `setThickness(NewThickness As String)`
@@ -145,6 +147,7 @@ currentY = currentY + 40dip
 - `getBorderColor As Int`
 - `setBorderWidth(NewBorderWidth As String)`
 - `getBorderWidth As String`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `IsReady As Boolean`
 - `GetComputedHeight As Int`

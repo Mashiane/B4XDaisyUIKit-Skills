@@ -1,5 +1,5 @@
 {
-  "generated": "2026-10-07 01:17 UTC",
+  "generated": "2026-12-02 13:37 UTC",
   "components": {
     "B4XDaisyAccordion": [
       {
@@ -15,7 +15,7 @@
         "signature": "Refresh"
       },
       {
-        "signature": "AddItem(Item As B4XDaisyCollapse)"
+        "signature": "AddItem(itemCollapse As B4XDaisyCollapse)"
       },
       {
         "signature": "HandleChildRequestOpen(RequestedChild As B4XDaisyCollapse)"
@@ -96,6 +96,12 @@
         "signature": "Base_Resize(Width As Double, Height As Double)"
       },
       {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
+      },
+      {
         "signature": "RemoveViewFromParent"
       },
       {
@@ -136,6 +142,9 @@
       },
       {
         "signature": "getVisible As Boolean"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -287,6 +296,9 @@
         "signature": "getButtonGhosted As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -344,6 +356,15 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "View As B4XView"
@@ -841,6 +862,9 @@
         "signature": "getContainer As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -976,6 +1000,18 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
       },
       {
         "signature": "View As B4XView"
@@ -1185,6 +1221,12 @@
         "signature": "setGlobalMask(MaskName As String)"
       },
       {
+        "signature": "setSize(Value As String)"
+      },
+      {
+        "signature": "getSize As String"
+      },
+      {
         "signature": "setAvatarSize(Size As Object)"
       },
       {
@@ -1313,6 +1355,18 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -1438,6 +1492,9 @@
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -1445,6 +1502,9 @@
       },
       {
         "signature": "setWidth(Value As Object)"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
       },
       {
         "signature": "getWidth As Float"
@@ -1710,6 +1770,9 @@
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -1717,6 +1780,9 @@
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
       },
       {
         "signature": "Refresh"
@@ -2351,6 +2417,9 @@
         "signature": "boombackdrop_Click"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -2457,6 +2526,9 @@
       },
       {
         "signature": "DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -2692,6 +2764,12 @@
         "signature": "getBlock As Boolean"
       },
       {
+        "signature": "setFlexFill(Value As Boolean)"
+      },
+      {
+        "signature": "getFlexFill As Boolean"
+      },
+      {
         "signature": "setSquare(Value As Boolean)"
       },
       {
@@ -2762,6 +2840,9 @@
       },
       {
         "signature": "getTag As Object"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -2922,6 +3003,9 @@
       },
       {
         "signature": "SendToBack"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -3136,6 +3220,9 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -3228,6 +3315,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -3312,6 +3402,9 @@
       },
       {
         "signature": "SendToBack"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -3419,6 +3512,9 @@
       },
       {
         "signature": "getAutoResize As Boolean"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -3681,6 +3777,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -3807,6 +3906,9 @@
       },
       {
         "signature": "SendToBack"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -4110,6 +4212,9 @@
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -4120,6 +4225,12 @@
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "setId(Value As String)"
@@ -4180,6 +4291,9 @@
       },
       {
         "signature": "SetAvatarBitmap(bmpBmp As B4XBitmap, Tag As Object)"
+      },
+      {
+        "signature": "SetAvatarImage(Image As String)"
       },
       {
         "signature": "SetAvatarStatus(Mode As String)"
@@ -4550,6 +4664,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -4625,6 +4742,9 @@
       },
       {
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -4911,6 +5031,12 @@
         "signature": "Base_Resize(Width As Double, Height As Double)"
       },
       {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
+      },
+      {
         "signature": "setOpened(Value As Boolean)"
       },
       {
@@ -5094,6 +5220,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -5178,6 +5307,9 @@
       },
       {
         "signature": "SendToBack"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -5284,6 +5416,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -5341,6 +5476,9 @@
       },
       {
         "signature": "getInitialColor As Int"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -5433,6 +5571,92 @@
         "signature": "Release"
       }
     ],
+    "B4XDaisyColumn": [
+      {
+        "signature": "Initialize(Callback As Object, EventName As String)"
+      },
+      {
+        "signature": "DesignerCreateView(Base As Object, lblText As Label, Props As Map)"
+      },
+      {
+        "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "setStaging(Host As B4XView)"
+      },
+      {
+        "signature": "getStaging As B4XView"
+      },
+      {
+        "signature": "Add(Child As Object)"
+      },
+      {
+        "signature": "AddWrap(Child As Object)"
+      },
+      {
+        "signature": "AddWithDimensions(Child As Object, WidthDip As Int, HeightDip As Int)"
+      },
+      {
+        "signature": "AddWithMargins(Child As Object, LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)"
+      },
+      {
+        "signature": "AddSpacer(Height As Int) As View"
+      },
+      {
+        "signature": "AddFlexSpacer(Weight As Float) As View"
+      },
+      {
+        "signature": "AddDivider(Text As String) As B4XDaisyDivider"
+      },
+      {
+        "signature": "Clear"
+      },
+      {
+        "signature": "RemoveChild(Child As Object)"
+      },
+      {
+        "signature": "Reflow(AvailWidth As Int) As Int"
+      },
+      {
+        "signature": "setSpacing(SpacingDip As Int)"
+      },
+      {
+        "signature": "getSpacing As Int"
+      },
+      {
+        "signature": "SetPadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)"
+      },
+      {
+        "signature": "setHorizontalAlignment(Align As String)"
+      },
+      {
+        "signature": "getHorizontalAlignment As String"
+      },
+      {
+        "signature": "setVerticalAlignment(Align As String)"
+      },
+      {
+        "signature": "getVerticalAlignment As String"
+      },
+      {
+        "signature": "setBackgroundColor(Color As Int)"
+      },
+      {
+        "signature": "getBackgroundColor As Int"
+      },
+      {
+        "signature": "getTag As Object"
+      },
+      {
+        "signature": "setTag(Tag As Object)"
+      },
+      {
+        "signature": "getNativeLayout As JavaObject"
+      },
+      {
+        "signature": "getChildCount As Int"
+      }
+    ],
     "B4XDaisyCountdown": [
       {
         "signature": "Initialize(Callback As Object, EventName As String)"
@@ -5448,6 +5672,9 @@
       },
       {
         "signature": "AddItem(Item As B4XDaisyCountdownItem)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -5666,6 +5893,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -6041,6 +6271,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -6322,6 +6555,9 @@
         "signature": "SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -6358,6 +6594,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -6605,6 +6844,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -6829,6 +7071,12 @@
         "signature": "getRailWidth As String"
       },
       {
+        "signature": "setRailMode(Value As Boolean)"
+      },
+      {
+        "signature": "getRailMode As Boolean"
+      },
+      {
         "signature": "setNormalWidth(Value As String)"
       },
       {
@@ -6959,6 +7207,9 @@
       },
       {
         "signature": "getTag As Object"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -7129,6 +7380,9 @@
       },
       {
         "signature": "RemoveViewFromParent"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -7482,6 +7736,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -7899,6 +8156,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -8094,6 +8354,9 @@
       },
       {
         "signature": "Release"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -8382,6 +8645,9 @@
         "signature": "getTag As Object"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -8555,6 +8821,12 @@
         "signature": "getMultiSelect As Boolean"
       },
       {
+        "signature": "setLabelAbove(Value As String)"
+      },
+      {
+        "signature": "getLabelAbove As String"
+      },
+      {
         "signature": "setOrientation(Value As String)"
       },
       {
@@ -8630,6 +8902,12 @@
         "signature": "UpdateTheme"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "View As B4XView"
+      },
+      {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
@@ -8661,9 +8939,6 @@
       },
       {
         "signature": "SendToBack"
-      },
-      {
-        "signature": "View As B4XView"
       }
     ],
     "B4XDaisyFlexItem": [
@@ -8826,6 +9101,9 @@
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -9062,6 +9340,9 @@
     "B4XDaisyGrid": [
       {
         "signature": "Initialize(Callback As Object, EventName As String)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -9483,7 +9764,16 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       }
     ],
     "B4XDaisyHover3d": [
@@ -9665,6 +9955,12 @@
         "signature": "Base_Resize(Width As Double, Height As Double)"
       },
       {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
+      },
+      {
         "signature": "GetComputedHeight As Int"
       },
       {
@@ -9675,6 +9971,9 @@
       },
       {
         "signature": "SendToBack"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -9805,6 +10104,18 @@
         "signature": "getTag As Object"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -9871,6 +10182,12 @@
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "getRounded As Boolean"
@@ -9957,6 +10274,9 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -9975,6 +10295,9 @@
       },
       {
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -10166,6 +10489,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -10378,6 +10704,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -10967,6 +11296,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -10979,6 +11311,12 @@
       },
       {
         "signature": "ResizeToFitContent"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
@@ -11167,6 +11505,9 @@
         "signature": "RemoveViewFromParent"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -11287,6 +11628,9 @@
       },
       {
         "signature": "RemoveViewFromParent"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -11513,6 +11857,9 @@
         "signature": "RemoveViewFromParent"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -11720,6 +12067,9 @@
       },
       {
         "signature": "CreateView(Parent As B4XView, Tag As Object)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -12315,6 +12665,9 @@
         "signature": "RemoveViewFromParent"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -12360,6 +12713,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -12685,6 +13041,9 @@
         "signature": "SendToBack"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -12849,6 +13208,9 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -12980,6 +13342,9 @@
         "signature": "setTag(Value As Object)"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -13049,6 +13414,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "Base_Resize(Width As Int, Height As Int)"
@@ -13326,6 +13694,9 @@
         "signature": "GetDisplayValue As String"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -13551,6 +13922,12 @@
         "signature": "GetComputedHeight As Int"
       },
       {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -13593,6 +13970,12 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
@@ -13652,10 +14035,10 @@
         "signature": "getVariant As String"
       },
       {
-        "signature": "setSize(Value As Object)"
+        "signature": "setSize(Size As String)"
       },
       {
-        "signature": "getSize As Float"
+        "signature": "getSize As String"
       },
       {
         "signature": "getWidth As Float"
@@ -13734,6 +14117,9 @@
       },
       {
         "signature": "getBorderWidth As String"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -13927,6 +14313,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -14002,6 +14391,9 @@
       },
       {
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -14468,6 +14860,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -14686,6 +15081,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -14758,6 +15156,214 @@
         "signature": "SendToBack"
       }
     ],
+    "B4XDaisyRow": [
+      {
+        "signature": "getRowHeight As Int"
+      },
+      {
+        "signature": "setStaging(Host As B4XView)"
+      },
+      {
+        "signature": "getStaging As B4XView"
+      },
+      {
+        "signature": "Initialize(Callback As Object, EventName As String)"
+      },
+      {
+        "signature": "DesignerCreateView(Base As Object, lblText As Label, Props As Map)"
+      },
+      {
+        "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "Add(Child As Object)"
+      },
+      {
+        "signature": "AddWithWeight(Child As Object, Weight As Float)"
+      },
+      {
+        "signature": "AddWithDimensions(Child As Object, WidthDip As Int, HeightDip As Int)"
+      },
+      {
+        "signature": "AddWithMargins(Child As Object, LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)"
+      },
+      {
+        "signature": "AddSpacer(Width As Int) As View"
+      },
+      {
+        "signature": "AddFlexSpacer(Weight As Float) As View"
+      },
+      {
+        "signature": "AddDivider As B4XDaisyDivider"
+      },
+      {
+        "signature": "Clear"
+      },
+      {
+        "signature": "RemoveChild(Child As Object)"
+      },
+      {
+        "signature": "Reflow(AvailWidth As Int) As Int"
+      },
+      {
+        "signature": "setSpacing(SpacingDip As Int)"
+      },
+      {
+        "signature": "getSpacing As Int"
+      },
+      {
+        "signature": "SetPadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int)"
+      },
+      {
+        "signature": "setHorizontalAlignment(Align As String)"
+      },
+      {
+        "signature": "getHorizontalAlignment As String"
+      },
+      {
+        "signature": "setVerticalAlignment(Align As String)"
+      },
+      {
+        "signature": "getVerticalAlignment As String"
+      },
+      {
+        "signature": "setWeightSum(Weight As Float)"
+      },
+      {
+        "signature": "getWeightSum As Float"
+      },
+      {
+        "signature": "setBackgroundColor(Color As Int)"
+      },
+      {
+        "signature": "getBackgroundColor As Int"
+      },
+      {
+        "signature": "getTag As Object"
+      },
+      {
+        "signature": "setTag(Tag As Object)"
+      },
+      {
+        "signature": "getNativeLayout As JavaObject"
+      },
+      {
+        "signature": "getChildCount As Int"
+      }
+    ],
+    "B4XDaisyScaffold": [
+      {
+        "signature": "Initialize(Callback As Object, EventName As String) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "DesignerCreateView(Base As Object, lblText As Label, Props As Map)"
+      },
+      {
+        "signature": "Create(Parent As B4XView) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "getStage As B4XView"
+      },
+      {
+        "signature": "Title(Title As String) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "Subtitle(Subtitle As String) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "Variant(Variant As String) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "WithBackNavigation(ShowBack As Boolean) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "NavbarHeight(HeightDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "HasNavbar(Show As Boolean) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "TopBar(Bar As Object) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "getNavbar As B4XDaisyNavbar"
+      },
+      {
+        "signature": "BottomBar(Bar As Object, HeightDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "BottomDock(dock As B4XDaisyDock) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "BottomDockView(Bar As B4XView, Dock As Object, HeightDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "BottomBarHeight(HeightDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "HasBottomBar(Show As Boolean) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "getBodyColumn As B4XDaisyColumn"
+      },
+      {
+        "signature": "Body(Content As Object) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "PagePadding(LeftDip As Int, TopDip As Int, RightDip As Int, BottomDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "BodyPadding(PaddingDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "Spacing(SpacingDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "Clear"
+      },
+      {
+        "signature": "getBodyChildCount As Int"
+      },
+      {
+        "signature": "FAB(Fab As Object) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "FABView(Fab As B4XView, Fab As Object) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "FabSize(SizeDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "FabMargin(MarginDip As Int) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "HasFab(Show As Boolean) As B4XDaisyScaffold"
+      },
+      {
+        "signature": "Build As B4XView"
+      },
+      {
+        "signature": "Resize(Width As Int, Height As Int)"
+      },
+      {
+        "signature": "IME_HeightChanged(NewHeight As Int, OldHeight As Int)"
+      },
+      {
+        "signature": "getRoot As B4XView"
+      },
+      {
+        "signature": "getView As B4XView"
+      },
+      {
+        "signature": "getTag As Object"
+      },
+      {
+        "signature": "setTag(Tag As Object)"
+      }
+    ],
     "B4XDaisySegment": [
       {
         "signature": "Initialize(Callback As Object, EventName As String)"
@@ -14797,6 +15403,9 @@
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "Clear"
@@ -14865,6 +15474,9 @@
         "signature": "getButtonLayout As String"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -14919,6 +15531,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -15185,6 +15800,9 @@
       },
       {
         "signature": "getContentBox As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -15570,6 +16188,18 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -15618,6 +16248,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -16012,6 +16645,9 @@
         "signature": "getBackgroundColor As Int"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -16168,6 +16804,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -16340,7 +16979,7 @@
         "signature": "Refresh"
       },
       {
-        "signature": "AddItem(Item As B4XDaisyStatItem)"
+        "signature": "AddItem(itemStat As B4XDaisyStatItem)"
       },
       {
         "signature": "AddItem1(EventName As String, Title As String, Value As String) As B4XDaisyStatItem"
@@ -16449,6 +17088,9 @@
       },
       {
         "signature": "getVisible As Boolean"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -16705,6 +17347,9 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -16726,6 +17371,9 @@
       },
       {
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -16856,6 +17504,9 @@
         "signature": "DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -16976,6 +17627,12 @@
         "signature": "GetComputedHeight As Int"
       },
       {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
+      },
+      {
         "signature": "Base_Resize(Width As Double, Height As Double)"
       },
       {
@@ -17018,6 +17675,18 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
       },
       {
         "signature": "View As B4XView"
@@ -17197,6 +17866,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -17773,6 +18445,18 @@
         "signature": "getVisible As Boolean"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
+        "signature": "Reflow(Width As Int) As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
         "signature": "View As B4XView"
       }
     ],
@@ -17785,6 +18469,9 @@
       },
       {
         "signature": "CreateView(Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -17833,6 +18520,12 @@
       },
       {
         "signature": "GetComputedHeight As Int"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "getPreferredWidth As Int"
       },
       {
         "signature": "setActiveIndex(Value As Int)"
@@ -18080,6 +18773,9 @@
         "signature": "Redraw"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -18149,6 +18845,9 @@
       },
       {
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -18483,10 +19182,19 @@
         "signature": "getTag As Object"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"
+      },
+      {
+        "signature": "getPreferredHeight As Int"
+      },
+      {
+        "signature": "Reflow(AvailableWidth As Int) As Int"
       },
       {
         "signature": "GetComputedHeight As Int"
@@ -18651,6 +19359,9 @@
       },
       {
         "signature": "getTag As Object"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -18984,6 +19695,9 @@
         "signature": "AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
       },
       {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
+      },
+      {
         "signature": "View As B4XView"
       },
       {
@@ -19059,6 +19773,9 @@
       },
       {
         "signature": "AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -19421,6 +20138,9 @@
       },
       {
         "signature": "GetComputedHeight As Int"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"
@@ -20007,6 +20727,9 @@
       },
       {
         "signature": "setTag(Value As Object)"
+      },
+      {
+        "signature": "MountDeclarative(Host As B4XView, Width As Int) As B4XView"
       },
       {
         "signature": "View As B4XView"

@@ -6,7 +6,7 @@ DaisyUI `Timeline` component for B4X (B4A Android).
 - **Class**: `B4XDaisyTimeline`
 - **Lifecycle Type**: `Non-standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyTimeline.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyTimeline.bas)
-- **Demo Reference**: B4XPageTimeline.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageTimeline.bas
 - **Web DaisyUI Mapping**: `.timeline` → `B4XDaisyTimeline`
 
 ## DaisyUI Web Class Translation
@@ -73,6 +73,19 @@ y = y + 260dip + 16dip
 | `BoxShadow` | Box Shadow | `String` | sm | none|xs|sm|md|lg|xl|2xl |
 | `Visible` | Visible | `Boolean` | True |  |
 
+### Vertical Alignment and Compact Layout
+
+This follows DaisyUI's terminology: `timeline-compact` forces items onto one side, and `timeline-snap-icon` moves the marker to the start instead of the middle. In DaisyUI's vertical examples, “left side only” and “right side only” refer to **content placement** around the spine, not moving the spine itself. See the [DaisyUI timeline documentation](https://daisyui.com/components/timeline/).
+
+Describe alignment by the **spine/marker position**, separately from the text side:
+
+- **Skill generation rule:** When a request asks for a **vertical left-aligned timeline**, interpret “left-aligned” as the spine on the left with all item content on the right. Set `Orientation = "vertical"`, `Compact = True`, and `SnapIcon = True`; pass each item's complete display text through `EndText` and leave `StartText` empty.
+- With `Compact = False` (default), the vertical spine is centered in the timeline view. `StartText` is displayed to its left and right-aligned; `EndText` is displayed to its right and left-aligned.
+- For a **left-aligned spine**, set `Compact = True` and `SnapIcon = True`. The spine sits near the left edge, `StartText` is hidden, and `EndText` is shown to the right. Put all item text, including a timestamp if needed, in `EndText`.
+- `Compact = True` with `SnapIcon = False` puts content in `StartText` to the left of the spine. In the current vertical layout, the available text width resolves to zero for the default marker size and padding, so this setting can hide the content. Prefer `SnapIcon = True` for a single-column compact timeline.
+- A **right-aligned spine** is not a supported vertical layout setting. `EndText` means text to the right of the spine; it does not move the spine to the right. `AddToParent` positions the entire timeline view, not the spine within it.
+- With `Orientation = "horizontal"`, the timeline spine runs horizontally. Compact mode moves it near the top and places `EndText` below it; `SnapIcon` does not select a right-side spine.
+
 ## 5. Declared Events
 - `ItemClick (Id As String)`
 
@@ -116,6 +129,7 @@ y = y + 260dip + 16dip
 - `getVisible As Boolean`
 - `setTag(Value As Object)`
 - `getTag As Object`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Base_Resize(Width As Double, Height As Double)`
 - `GetContentHeight As Int`

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-10-07 01:17 UTC",
-  "library_version": "0.96",
+  "generated": "2026-12-02 13:37 UTC",
+  "library_version": "0.98",
   "source_commit": "unknown",
   "components": {
     "B4XDaisyAccordion": {
       "source-class": "B4XDaisyAccordion",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "637e3529df6bc0858b75f47302c5c4d6871c0275f0b0ac608339ed5990a4a911",
+      "library-version": "0.98",
+      "checksum": "8d5b37d8aa0768076c3c9be70370d9ab452ff2ab3c3793af309215f826b999b4",
       "member_checksums": {
         "#Event": "bce65f8216cc16c9285a8104be436b09825b8016c53203616f184bb883687613",
         "#DesignerProperty": "a0e8fa69806c6444be70beb69906e44107c8ab8af4dc3305c70937c16f3e97d0",
@@ -15,7 +15,7 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
-        "Public Sub AddItem": "c7d701e5199e9e013c8f1b72116df46574390ce68b542930f7e2f155b486ddbe",
+        "Public Sub AddItem": "39b97af298ccb0096eb74f9a9c9084756bf25da058ecafc543632367e462c06c",
         "Public Sub HandleChildRequestOpen": "0e2a5e36fa867dacc0e07e65c0b6c0e73b84962807228ecb734ca5cfc09cb739",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub setOpenOnlyOne": "d6fcb100ad3ec45c42ef1c4e29e9d8947e170e7624fe013c074dac457314c360",
@@ -42,6 +42,8 @@
         "Public Sub SetItemVisible": "2c50cb09a5f8ca08db411234c7dd7cf759ca3ea071ef9153585da8ac5daf743d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -56,6 +58,7 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -64,15 +67,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageAccordion.bas"
+        "B4XPageAccordion.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyActionSheet": {
       "source-class": "B4XDaisyActionSheet",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "c7aae65145b7b1a8044a13f146952fdefc6d33fbfb8a30e588461ccce93e130a",
+      "library-version": "0.98",
+      "checksum": "c62d6d34be08f1c9ebbe8c18033516d6f86e8547ae6911fd878adc7b3b13f1fa",
       "member_checksums": {
         "#Event": "41b83e26e5e540361e611d9dfc419e3890c9d4692f585eb4c108a15caa3b8de3",
         "#DesignerProperty": "2c19174b3326ee69a7cc7ecdff379b5860793fc9fa7c4bd38c455af74e4c02de",
@@ -124,6 +128,7 @@
         "Public Sub getHeaderBold As Boolean": "a9940cf43d7cbc5e3d5f9ee93e0a4938f10f02bfe13c778121ae961d96cc44d7",
         "Public Sub setButtonGhosted": "26933b39ce7706bca8bc0896409bb32425e875a45bd2ec83b74e4eef9dfdabea",
         "Public Sub getButtonGhosted As Boolean": "ab83ccc938adcceb5ee04faca5e47e7f40f0f844cc10d313b4dda85c6c752f8e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -147,13 +152,13 @@
       "demos": [
         "B4XPageActionSheet.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyAlert": {
       "source-class": "B4XDaisyAlert",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "d581a0f2622a8afcab031c65276b9963579b7906b14a63e14d3b793fb621408d",
+      "library-version": "0.98",
+      "checksum": "85910231b1209b0e8c3af01cf865f79f4d2307a4e37b284f13a47ebfd5fbc4fa",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "2dca55fea35e3ab0a76c8d19d6772f88f0b1b1cd8cf6953aa69702c8040825a2",
@@ -162,6 +167,9 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
         "Public Sub ClearActions": "08595e576da6fba356cee23a28a62a47329ee4a805a1aecf07498021dd2caa61",
@@ -244,14 +252,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageAlert.bas"
+        "B4XPageAlert.bas",
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyAnimation": {
       "source-class": "B4XDaisyAnimation",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "9eb511da2d16094f56bb5075657d984e54d6ba137118c9e1622ad05f443de4b8",
       "member_checksums": {
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301",
@@ -341,13 +351,13 @@
       "demos": [
         "B4XPageEasing.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyApp": {
       "source-class": "B4XDaisyApp",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "48eccd96c1171f752fc4b1d37ba20ad3829afe750ffb3f1d06b26e13c3d5090e",
+      "library-version": "0.98",
+      "checksum": "5d95977cbcf8207e2e27fedce11510d0867fa55938f83492aeead63f3de7bc88",
       "member_checksums": {
         "Public Sub ClearSvgTextCache": "738434242b097214100f8010c5834bab4a36d09bea915a348655126d520495bd",
         "Public Sub GetCachedSvgBitmap": "3f08c194ab4ee30158ec37b72307f32ea0effdcdcb7621d904f2e8ea2aef5e1d",
@@ -360,30 +370,35 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageAura.bas",
         "B4XPageBoomMenu.bas",
         "B4XPageButton.bas",
         "B4XPageCard.bas",
         "B4XPageColorWheel.bas",
         "B4XPageDashboard.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDivider.bas",
         "B4XPageDock.bas",
         "B4XPageEasing.bas",
         "B4XPageEnjoyHint.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageHover3d.bas",
         "B4XPageMediaPicker.bas",
         "B4XPagePDFView.bas",
         "B4XPagePagination.bas",
         "B4XPageProgress.bas",
         "B4XPageRange.bas",
-        "B4XPageSelect.bas"
+        "B4XPageSelect.bas",
+        "B4XPageSweetAlertInputs.bas",
+        "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyAura": {
       "source-class": "B4XDaisyAura",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "5a18f2b417244b7ce22e9ccc468cb1c24587910c432e8df5200523ce5da50d6b",
+      "library-version": "0.98",
+      "checksum": "aabd62fbfc3432ad626edc2b6143726d2923b169609b065bd6bdc17a482dd7a5",
       "member_checksums": {
         "#DesignerProperty": "b243a149665bd645457d7bb116ff2ddc7dd6fdf02ddb49a2b644531ba64e1c73",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -392,6 +407,7 @@
         "Public Sub Wrap": "eef440b4fe61f68f2100d91f283d6807459f39754f7d69600f1e75085182d52f",
         "Public Sub getContentContainer As B4XView": "910e84bb7ae7c8126f83cd5d80af746056f8d40cb2f9872b65d4920138e60645",
         "Public Sub getContainer As B4XView": "31b7d4820d5f4203102863f02f661839433f64bf4d2ec5d025158d54fdbc9266",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -443,19 +459,23 @@
       "demos": [
         "B4XPageAura.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyAvatar": {
       "source-class": "B4XDaisyAvatar",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "de36b8b8530a1a9590dcf856b276f77bfe289bb96897158ca1048930703ce66d",
+      "library-version": "0.98",
+      "checksum": "933010afa01fb0330f946a86233585112d8ed844c95fd0f52af870834ae8c771",
       "member_checksums": {
         "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
         "#DesignerProperty": "7c29f7b8978a3c4d4c39b0fcfd496c085b3ce77ffac1f76ca0ee2a2fac263c26",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetActualHeight As Int": "834ed5e38b25784977e6ae17d193e239a1d3e93b46c9d1c5f15cb8be45c1a6ee",
         "Public Sub GetActualWidth As Int": "4330bfa68e1f37176c40686788b41fd2dfe480a38e507448d04ac3d8ca0539c8",
@@ -525,6 +545,8 @@
         "Public Sub setRoundedBox": "f42680911daf839a116caa44f35195e98ef3bf39d24e76433d97b5a032cc486d",
         "Public Sub getRoundedBox As Boolean": "f6ab08941251dd6d6492943b2bc9b83c8c2d143d797bdb547ceb49866f33ba87",
         "Public Sub setGlobalMask": "a3daf76c6052d63d9eaa3a0cd207ad72b6bc8324ec599b46af9395fa9feb3244",
+        "Public Sub setSize": "a34b3bd179385e6ecd0fe8ae72f7a1c7445761975f98e44467d6f8b4a9f07bde",
+        "Public Sub getSize As String": "636e8ddf220a83a7b06febee75c27338f9d01500e9bdec22282e89bf4c8824c9",
         "Public Sub setAvatarSize": "d3c86a102c7514496823c05bf9b600008f767d0896c64f345cfad2d0342e1698",
         "Public Sub setWidth": "db3a1acf3ae433af1d5d1e98efb668fafbe0039dd98b35dc38fa9783db2b4905",
         "Public Sub setHeight": "c9caf5efe3953a54ddd306588ba866aa3c9545c320b6276fc30426aa346fa902",
@@ -572,8 +594,10 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageAvatar.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDropdown.bas",
         "B4XPageEnjoyHint.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageIndicator.bas",
         "B4XPageList.bas",
         "B4XPageMask.bas",
@@ -582,18 +606,22 @@
         "B4XPageStack.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyAvatarGroup": {
       "source-class": "B4XDaisyAvatarGroup",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "74e2d556b454b7c6cd67fc9dbe8debd0b170b41f04936d8b0e6e13e9a9c84411",
+      "library-version": "0.98",
+      "checksum": "a22caded9144862a7461c0bd66e6e578ee9403b2c79b7d76e7796372ecab40e5",
       "member_checksums": {
         "#DesignerProperty": "2dca55fea35e3ab0a76c8d19d6772f88f0b1b1cd8cf6953aa69702c8040825a2",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -636,15 +664,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageAvatar.bas"
+        "B4XPageAvatar.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBadge": {
       "source-class": "B4XDaisyBadge",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "d7106cd3c1b65b22fcd16b5f6641fd18beeb95e6858764bc06440499b27fbdff",
+      "library-version": "0.98",
+      "checksum": "6aa65b383a23133e0b0037708c9e53705fcb8890b3cf96b2423d3c9b23a9a8ff",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "65f6c2f80c8b2aff96adf9a48856fab34d3bc3b3bab16757d664f8b5cd537678",
@@ -654,9 +683,11 @@
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub setWidth": "db3a1acf3ae433af1d5d1e98efb668fafbe0039dd98b35dc38fa9783db2b4905",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
         "Public Sub getWidth As Float": "aeffad7fc1d43e3dc9b7de32bd90da646d8783f6b517ff454ec30cbe59d2d6be",
         "Public Sub setHeight": "c9caf5efe3953a54ddd306588ba866aa3c9545c320b6276fc30426aa346fa902",
         "Public Sub getHeight As Float": "7069949b2bbd0397e4b6c65d21910fad90a680534415078c7539933e3604707b",
@@ -749,16 +780,18 @@
         "B4XPageAlert.bas",
         "B4XPageBadge.bas",
         "B4XPageCard.bas",
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageTooltip.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBadgeGroupSelect": {
       "source-class": "B4XDaisyBadgeGroupSelect",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "b5f68c986cc3bd4a8c08e09bb388062e7b43221a733a203892f730bdb06dc8ce",
+      "library-version": "0.98",
+      "checksum": "a2b9b2e91afde478129f3fc602652667fe10f92a43c6e145d9230aae2d87f4a1",
       "member_checksums": {
         "#Event": "8bf0320e813c9fe0e848c211c037546059b22112940782708d07ac2f7860d6b7",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
@@ -767,9 +800,11 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddBadgeItem": "f2d808288947e521ff31e975f8160a5d280ad13e55e5cb6ac62b9af6131a4923",
         "Public Sub RemoveBadgeItem": "ac20bf0da56b198209b0b4476a1c777c270c4b9fef621294ecd60e98a5da8fc8",
@@ -874,15 +909,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageBadge.bas"
+        "B4XPageBadge.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBoomMenu": {
       "source-class": "B4XDaisyBoomMenu",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "bb8354446b394083886909f03922138706a2f0bb94b2751c8e68eaee844bfabe",
+      "library-version": "0.98",
+      "checksum": "eab8575aa6305cc4b74a834eefec5426ac3e92bef6eb9597477c650bb45962d0",
       "member_checksums": {
         "#Event": "48722c0f2d9eac8174e4dded47628de29e8de40e516c862b060f922feef7841a",
         "#DesignerProperty": "490e95a54d483319e24dda19628a63fd53393258372316a1c9b0062f8088e46b",
@@ -999,6 +1035,7 @@
         "Public Sub boombutton_Click": "099648eff3655d977827144c6f4e1c234623d12cb8c6e952a96da24c63e2f184",
         "Public Sub boombtn_Click": "4b1eb1ff7f15e0d5ed5e8d05776605229169e0b9fb044f8d412325485eb11aa9",
         "Public Sub boombackdrop_Click": "50ef009b00b82e4fa924a4ef135675a22ec85ddf5dfe11fc3fb22062dc8cb29b",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -1020,12 +1057,12 @@
       "demos": [
         "B4XPageBoomMenu.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBoomPathManager": {
       "source-class": "B4XDaisyBoomPathManager",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "ef1ae52f554d289a1abd0a78ba4664a25d4a968dc8355b76beebe41ba945b7e6",
       "member_checksums": {
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
@@ -1036,12 +1073,12 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBoxModel": {
       "source-class": "B4XDaisyBoxModel",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "8dfa810a440891b003194f1b9b6d838e863e523410966411ec172699a6e3d879",
       "member_checksums": {
         "Public Sub GetDefaultSpacingScale As Map": "55b35883a4c33f1c6b309686033b864e6db4322b2ef0a188d04267cbb6ca138f",
@@ -1069,19 +1106,20 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyBreadcrumbs": {
       "source-class": "B4XDaisyBreadcrumbs",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "64e5351f337453c13e0eb4a96b8559b77cec5895a7ec9a78bbed396485deba18",
+      "library-version": "0.98",
+      "checksum": "a9f2a0f5e9f91ebcd71e96d19ecc6242fa496d7aa64933920080fe9800193a60",
       "member_checksums": {
         "#Event": "7219631981600c2b8c3a6830375be65e775b0ec0b98379e903ea7828ecf327c4",
         "#DesignerProperty": "54feafd4583114927bc68ff155ca682d6b172d08ed185b8698bfdbd29f7610d9",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -1125,13 +1163,13 @@
       "demos": [
         "B4XPageBreadcrumbs.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyButton": {
       "source-class": "B4XDaisyButton",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a179e0db0a9664f4a86938296bab0986d04b6998fbf7487b39698c5f645e5f63",
+      "library-version": "0.98",
+      "checksum": "8e3d6e1477347e9dc64df9db0ae5effd1a00fc83482a929e97bfd265898bfb8b",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "317cbacb1bddb170f54c9bb1fcd70b4449a74ca89a9d748f3d011103b8a250ec",
@@ -1178,6 +1216,8 @@
         "Public Sub getWide As Boolean": "f121a9399b156dee6cec7296cce58916b2468acda586948485dec2d79aa60cc3",
         "Public Sub setBlock": "a04cc9997bc7024e3f9a19d4092f258c45b7db46ce6dc9265d90ff914b889837",
         "Public Sub getBlock As Boolean": "0e876b7ac5320dd29964e2c7804b14af7bf7eee6aac43dd6ddc66c491cb508cf",
+        "Public Sub setFlexFill": "5b2d2f4cf756c74a433d80543f51cce489e8d5a9fe625ccea7190237e0a21ade",
+        "Public Sub getFlexFill As Boolean": "ff9dcc6b292889383603b81f5a2daa88c36e408b10a26fe65619c57ec53dd383",
         "Public Sub setSquare": "56792c56f550cfd823299ef243d0aa6d9874c61ab3edcfae84d761f27728bd5f",
         "Public Sub getSquare As Boolean": "66392e44d734a9f16331c19ae33f1384f87b99ec64febe94b64d2b412a557dae",
         "Public Sub setCircle": "dc718074c5c561c09f60e1dd07b36c002852f262652521ca33e4aded16b1e481",
@@ -1202,6 +1242,7 @@
         "Public Sub getTextAlignment As String": "92da85ad9d3ef4025275924c3cb2b444071457861948a70c92233b08ccd05c4d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
@@ -1229,13 +1270,18 @@
         "B4XPageCanvasSpinner.bas",
         "B4XPageCard.bas",
         "B4XPageColorWheel.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDock.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDockActivity.bas",
+        "B4XPageDrawerDockHome.bas",
+        "B4XPageDrawerDockSettings.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDropdown.bas",
         "B4XPageEasing.bas",
         "B4XPageEnjoyHint.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageFocus.bas",
         "B4XPageHero.bas",
         "B4XPageMenuRuntime.bas",
@@ -1260,12 +1306,12 @@
         "B4XPageToast.bas",
         "B4XPageTooltip.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyButtonPlaceManager": {
       "source-class": "B4XDaisyButtonPlaceManager",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "0c8475aaa47bbcb6d88e66365958a8b8efe0bb92513c90090c54f4f79e3006ed",
       "member_checksums": {
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
@@ -1276,13 +1322,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCanvasSpinner": {
       "source-class": "B4XDaisyCanvasSpinner",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "e369a09b4491270a4a83e202a736d361485ebad2c3509e9100d59cb5127e9d4c",
+      "library-version": "0.98",
+      "checksum": "772d942eab37ba76147ab960456e3b6d43d126ada485bb527cd5134ac4375a2b",
       "member_checksums": {
         "#DesignerProperty": "5a0453dd02f4b42dfe5df7155f21a7b27eded2cc6ce8291c74b2161d8dfe8d66",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -1322,6 +1368,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1332,13 +1379,13 @@
       "demos": [
         "B4XPageCanvasSpinner.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCard": {
       "source-class": "B4XDaisyCard",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "389b6504fac5d3e78bd43a7dab085875a64155bfee07dd742db2b3c7a67df564",
+      "library-version": "0.98",
+      "checksum": "faad4381f5a2e5581a96ed7a73eff4df8be9098f39f93c2022992b206799ab7d",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "f66f7d0aeb558206445c11583727337f462441cb142db8f3ac6e0ce193d1c419",
@@ -1411,6 +1458,7 @@
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1421,18 +1469,22 @@
       "demos": [
         "B4XPageAura.bas",
         "B4XPageCard.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDockActivity.bas",
+        "B4XPageDrawerDockHome.bas",
+        "B4XPageDrawerDockSettings.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCardActions": {
       "source-class": "B4XDaisyCardActions",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "674e6026f442f91257ee7a1d300e471d6661907172a04ef96fc66b9f124afa1b",
+      "library-version": "0.98",
+      "checksum": "f30897028459eddb1f324262345687841bae8b83990aae8310a5d28c67e30c1c",
       "member_checksums": {
         "#DesignerProperty": "0039f395759ae7299b524d4949b3af87f1819244554aa7de1a2ddf742eac02bb",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -1464,6 +1516,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1472,13 +1525,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCardBody": {
       "source-class": "B4XDaisyCardBody",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "dcd10bb999f4e6df439a930d9a93bc6f3faf8748e5e6060344b3b57ff39f7af2",
+      "library-version": "0.98",
+      "checksum": "5c9baadb39221c18b89320aac6b550593afeaf995891ebcaeb84908b33766cfb",
       "member_checksums": {
         "#DesignerProperty": "404426b3ab842354d10ffad693f44b334b9efd00f6f7c6f509eaf7cce5967ce8",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -1508,6 +1561,7 @@
         "Public Sub getWidth As Int": "3d698adcda355f3f8009fb7cfa9edbeab7e1dbf5d10e118eb8a4c26e6c7f437b",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1516,13 +1570,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCardTitle": {
       "source-class": "B4XDaisyCardTitle",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "8d1e8b56d2c2d4deacf122b5f731a019832cdad75b1c2f7384cacec164f8bfe7",
+      "library-version": "0.98",
+      "checksum": "8f737c9415f88b748c554dca9a5ea6b83e82dae26b984d590a05c040e49f582c",
       "member_checksums": {
         "#DesignerProperty": "69907bd24945ed77f2f6cc75be6fe41de57298ff8c4d4e60845fbc27a255b5d8",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -1559,6 +1613,7 @@
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
         "Public Sub setAutoResize": "598baf5b8c2ddbc815363aeebbc63a46e0757759b811b0fe290df7b40ce9a553",
         "Public Sub getAutoResize As Boolean": "54c0609a94ee2a4f22e8a2ac750a34f2fb74776a74f127a8e0c6ab7eae3fce86",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
         "Public Sub getLeft As Int": "2f8da37d8ddf37c1c2b475e9f3cc59f3c0a9ac4837e0576b7b4adc6344f080c4",
@@ -1577,13 +1632,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCarousel": {
       "source-class": "B4XDaisyCarousel",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "675a62070aef9f94b327c61ec91f83c054527f6aaf8779e416ea922deffd2fa9",
+      "library-version": "0.98",
+      "checksum": "71777a210f0dd016164ef3ee99a869240a7854c88853fe59ad9242aa6c0e9078",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "c1db181a86030e618b23311ba07bc4d348d7e8ed218a89a2328115f9ebdf8e45",
@@ -1662,6 +1717,7 @@
         "Public Sub getTop As Int": "48bb611314b75e2f530495430fa004ba7a5b285f87c0aa6e24282d090773cba5",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1672,13 +1728,13 @@
       "demos": [
         "B4XPageCarousel.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCarouselItem": {
       "source-class": "B4XDaisyCarouselItem",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "8066b194d2af41465e00730e0bfada3ec4a952e02c36bce4c452e81762e82550",
+      "library-version": "0.98",
+      "checksum": "04e7b28a8d63fa546b9c2484bc32427a37d4c0fc70bfd90c214a5f47a7e8db53",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "bd75fd21ac499687af7788a9321f5168c7678a14b6034da71d3e55e594464709",
@@ -1723,6 +1779,7 @@
         "Public Sub getTop As Int": "48bb611314b75e2f530495430fa004ba7a5b285f87c0aa6e24282d090773cba5",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1733,12 +1790,12 @@
       "demos": [
         "B4XPageCarousel.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyChat": {
       "source-class": "B4XDaisyChat",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "7d1529988bfa8d2c2ed285f36b28c6c8780867f2300b3abdfd21ca88941f9477",
       "member_checksums": {
         "#Event": "5b785e698a6967c650d6f336fc2960f9031767cba5c2e1cf08d1d5efdf67ad81",
@@ -1846,13 +1903,13 @@
       "demos": [
         "B4XPageChat.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyChatBubble": {
       "source-class": "B4XDaisyChatBubble",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "8561c93fd4b35ea647c826684df19d3f3b1da0493b718bec8fa33d5a147b41d9",
+      "library-version": "0.98",
+      "checksum": "fbdf3cf3449ed34f4bc4d4b7c574e36c0c7e019b732376287eec1f5e0b37f00f",
       "member_checksums": {
         "#Event": "e9177736e9e390f0dacf21c2929b4092935439bef35d409398c9156e6744e3c2",
         "#DesignerProperty": "34fafcea0a0ae8c3cd61954a72aad18982ad2f9736e670f67a14d1b20fce5fef",
@@ -1860,10 +1917,13 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "ef87bfae76a7cc7c70ea34d96cae3d10b14bfab706d16dc22e9fea119482d57c",
         "Public Sub AddToParentAt": "9a421bfd6be211be3963efffb639576919a4f67d5c8b787fe07efe30fbaa6f3c",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub setId": "70bfe2d98e856570b7b8cf6dc04b578106d246e63ed832f9bba1428610ac9c27",
         "Public Sub getId As String": "dd7545478c3259c4b3aa5e19096df1ad6e3b696a02e54a2b3068c4b67cd1b386",
         "Public Sub setFromId": "ca861f6aa09826e90d7fd43582072c92a0bf9e86546ef543b084521816615d15",
@@ -1884,6 +1944,7 @@
         "Public Sub getMargin As String": "66536ec74cdbc1faac3e03f9b6791198f7fe70436d56a2ee0191aa9287e6f900",
         "Public Sub SetAvatarVisible": "5921cc07069f3ff06987d933247b01bd869f06ae32220eb67a223971c850b060",
         "Public Sub SetAvatarBitmap": "2f4f3f7c92f09837286432c18701ee37c3bd2e93ce1e8903c82fe1d0cd49e937",
+        "Public Sub SetAvatarImage": "3c986aae5f641f03eed2ed9f25dd25c14c0c10c75637a311222ee431acae6b03",
         "Public Sub SetAvatarStatus": "e8949cc054f757eeab2f131c81c0cc63b7183e4782e2496ccebb8ba751ad63da",
         "Public Sub SetAvatarStatusColors": "6575274173160c50a77249d7335335f58c66e71ade7285f8c7e45964b8a1f59e",
         "Public Sub GetAvatarOnlineColor As Int": "aaf569a121406bcb2e6cd35106e3bfc4034ceba8ddb41bb8fe835c78fc6e93ce",
@@ -1953,15 +2014,17 @@
       "property-verification-status": "extracted_from_library_source",
       "event-verification-status": "extracted_from_library_source",
       "styling-verification-status": "not_checked",
-      "demo-evidence-status": "none_found",
-      "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "demo-evidence-status": "class_name_text_reference",
+      "demos": [
+        "B4XPageDeclarativeDemo.bas"
+      ],
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCheckbox": {
       "source-class": "B4XDaisyCheckbox",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "0ac588465b7e884b153001d086bfe6454123a2d9c8802c3233f8260dae3f338c",
+      "library-version": "0.98",
+      "checksum": "d981dd291a5d6f915fbe836c71faee219088f97110c33d6784bd0f2eeeb7e240",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "6a0ae720674e15c4bdabc8b912aab6c0d835cda4dde34cf73447f9229dc10a55",
@@ -2023,6 +2086,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub RequestFocus": "c3f720e320e92f682ebfd79bbcc7f6ab05e46092300f86c1e2ef075a4474d2f3",
@@ -2051,17 +2115,18 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageCheckbox.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFocus.bas",
         "B4XPageNavScrollDock.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCheckboxGroup": {
       "source-class": "B4XDaisyCheckboxGroup",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "68af6092d565f12ecf385aff5321af002df61b35777d650908fbb59871a0efcb",
+      "library-version": "0.98",
+      "checksum": "ee7b5ca1eb78a00268178de0ae9eb732087491753599a9819635556aaf3d988c",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
@@ -2070,6 +2135,7 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -2167,15 +2233,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageCheckboxGroup.bas"
+        "B4XPageCheckboxGroup.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCollapse": {
       "source-class": "B4XDaisyCollapse",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "0a4345ec9b23eb39ca366545af48296d71071706be1d97754e77ee1dfa3b9f68",
+      "library-version": "0.98",
+      "checksum": "2dcc4bda176f0b9679dc3936be14aa25a5191336e20d69c8dc86c06c124a9a59",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "a841203e0e90a337e96770275ce168fc38c64ebac5fa0cdc9e2f4141b2354be2",
@@ -2183,6 +2250,8 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub setOpened": "3314c26a2b2280d123e6f0cbc2186dfd271897cd6d61bfc4252382fe845e2d4e",
         "Public Sub setOpen": "75948de680fa730dce1be9464c5155ee80eb4d064b6623f4e3175161ac58a321",
         "Public Sub getOpened As Boolean": "6a50956b0ff9c55634ab6cf0d983775e50286d70c4a1ae0227465f6d7b500b00",
@@ -2244,6 +2313,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -2253,15 +2323,16 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageAccordion.bas",
-        "B4XPageCollapse.bas"
+        "B4XPageCollapse.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCollapseContent": {
       "source-class": "B4XDaisyCollapseContent",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "35636e0b0b92b8b9955c7266d421994b5f789334d9272cd5138dbfb284ca7605",
+      "library-version": "0.98",
+      "checksum": "4baeef91910db9c8694b814840105b4346c7d19352213a092fe86e9e3bec5c8f",
       "member_checksums": {
         "#DesignerProperty": "fd714e9ccc19cea0ccb616b8bd5a85b8b65ba4922b008c0be841b8ae0a45498f",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -2291,6 +2362,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -2299,13 +2371,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCollapseTitle": {
       "source-class": "B4XDaisyCollapseTitle",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "9b8c3a33313294f7f79c0a9a8ef02ef7a4ea0cf6e74ce0e603507b478797da82",
+      "library-version": "0.98",
+      "checksum": "4a36101b7e3c91cd2d04131b6da84258684d0d5d8f513574265d9f2e5c060301",
       "member_checksums": {
         "#DesignerProperty": "af9fdccfe0da79902157fe7839a2e115b91751aa51db803c7f09c8426f1213d9",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -2341,6 +2413,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -2349,13 +2422,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyColorWheel": {
       "source-class": "B4XDaisyColorWheel",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "ba6c6a39043e80dabf8ce6a0fbeaaea8fb907c5792ffe909afb25e71f7ceb466",
+      "library-version": "0.98",
+      "checksum": "8e749ffa0137e82be17102d0b396e7e21cb6b0fd38ef560c4789fadac7222e3c",
       "member_checksums": {
         "#Event": "97033051b40f584c3483f36642f5971a14a04c53ebf3b8f731014492a2053359",
         "#DesignerProperty": "f6aa772b58302f60294372d0fd15973564285416d0ea6a8dbff08c6f063a8543",
@@ -2377,6 +2450,7 @@
         "Public Sub getIndicatorHeight As Int": "8e816003712b28db8dce03292d7d2e7193dd94b8deba352f04e3798ffbe895e1",
         "Public Sub setInitialColor": "a065e09fdeb6cd0fe099b7b54f8c8b3c2737b31e82cc600ef720c55bf575776c",
         "Public Sub getInitialColor As Int": "cc6f8e9a88529a8ed1c7743e598ae347e571f84b55c39a3307808c940ace6dd2",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub setWheelThickness": "9899b60dc4074144109f631725f5533121f1fdf3f5c68cd55787df93e687f45b",
@@ -2414,15 +2488,64 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageColorWheel.bas"
+        "B4XPageColorWheel.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
+    },
+    "B4XDaisyColumn": {
+      "source-class": "B4XDaisyColumn",
+      "source-commit": "unknown",
+      "library-version": "0.98",
+      "checksum": "a25c6c972598bfebc252da8af50501d5397fd29b8c2d73ec14e57c14d8958f0e",
+      "member_checksums": {
+        "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
+        "#DesignerProperty": "c409d1ace5b5718184fcde4e7e53bf08cd6e801d411710bdde1ed20587650567",
+        "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
+        "Public Sub DesignerCreateView": "b940abc1fc399f3a537028470d3b4d320720ae303e1c1e5ad3690fe0c9da5c15",
+        "Public Sub AddToParent": "678e74228cfef716c651051f9e863f072917ca882ce70258f9ef90877403e25d",
+        "Public Sub setStaging": "65691ec335931d39e34757c04dbb84d0de852fe69b1c20a36f3352cddc299622",
+        "Public Sub getStaging As B4XView": "f6ddf17645bc41c9aef04056193f22a5bd1bd143948d38c19f4408341ba808d4",
+        "Public Sub Add": "77f28cadec7a28f81befc71bfb51b621f5a9fe97752ced9313465521ab5502d5",
+        "Public Sub AddWrap": "44936b422282f100a3414d445577b59756ad59afb30af53783e4d450f4041ca1",
+        "Public Sub AddWithDimensions": "568b24d8d1aeef20de8ac2d9412465c95df3acccbe17ff95b4d7a17fc26cb3e0",
+        "Public Sub AddWithMargins": "3bd4ffafe8500ec6be3b44f9715bfff4444dabf7b039cd6eb50088e21d8b5679",
+        "Public Sub AddSpacer": "f0c8bc73b2ffb68f4e10cfd4330351105415dcf88a4933d2c54bf2b3f0288626",
+        "Public Sub AddFlexSpacer": "cc208f802203c647f33e71dbc002ab3001589f88add53487dbe509edfc2356f2",
+        "Public Sub AddDivider": "f1ad48de0dd2e361151d1d4aaf02c73c53dc11069dd37cca291f25bc3e35144e",
+        "Public Sub Clear": "ffa778d0664aa711599f29ab1a757642463d2e3075c2c64763ce3af8e5f2bad1",
+        "Public Sub RemoveChild": "3df0e0ca291435517b8b248a906806d8717cd01547510ef781c40b76246ce21e",
+        "Public Sub Reflow": "202a7dbe9622b3b7987c6034e64a281f016d99ff2820173f7fc3714e5fa87ea9",
+        "Public Sub setSpacing": "0286badfd6b336405b41701de55730c0fed10f3a53491dbf383a8cc399c6d325",
+        "Public Sub getSpacing As Int": "372c51943165e692926c12dc111cf71238d3b61ef2b4aabad4e3fcd0d2952e3e",
+        "Public Sub SetPadding": "8eb245bf42ed889958b25c3a7b98562bba808e692d09ea4e2139ec46ca456cda",
+        "Public Sub setHorizontalAlignment": "11e5624e357b5f856fc0eab156bbc9b9ef079342a716912f6e93eb7487034135",
+        "Public Sub getHorizontalAlignment As String": "4193a1570e1775c7d9a17c7d32beca84c0149371ed3f8b0c60dc1d458ff1bc34",
+        "Public Sub setVerticalAlignment": "156e42264920bf7a93366ee75eb3ec91f934c1837d6364b7b3ece4e56d0cabc5",
+        "Public Sub getVerticalAlignment As String": "1e286390d58ed8b3fe5992db71ce023234c8725860e2004bed97a4bfa19b8d20",
+        "Public Sub setBackgroundColor": "075bec41c0e4a0c95eeff97f31d0d39afaf2921138edb7efe2eb9dd8be945f02",
+        "Public Sub getBackgroundColor As Int": "b2beaeb46b70566604ae0dd943ad853996786e80ed7cc9e7c330b1fd7634a7a4",
+        "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub setTag": "71bab16965b9afb2895c35e3462ad1645bfa7c1dfa12f6fbd7e552058af17c52",
+        "Public Sub getNativeLayout As JavaObject": "1c6ffa5850f531b3922d24518c9dad498ba3dff38e52e2ab1494d30d47dff326",
+        "Public Sub getChildCount As Int": "f6458060176a30f8958a2ced9e64e3f625a287a37dc4240c044880dbc91539d6"
+      },
+      "api-verification-status": "extracted_from_library_source",
+      "property-verification-status": "extracted_from_library_source",
+      "event-verification-status": "extracted_from_library_source",
+      "styling-verification-status": "not_checked",
+      "demo-evidence-status": "class_name_text_reference",
+      "demos": [
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas"
+      ],
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCountdown": {
       "source-class": "B4XDaisyCountdown",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a1d77ac0de98b73561b38fcd0d08e39947ec5dff41ed256b3e380d4120aa0c18",
+      "library-version": "0.98",
+      "checksum": "69ce2b0b2c1b101b92d4d7204ac6752ef1f775ca050e4e034421e44520029032",
       "member_checksums": {
         "#DesignerProperty": "9598b58cf73ee6ed1c654804a7304a0f15553ed3c17d6b1692d7bfffdd4e6e9d",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -2430,6 +2553,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddItem": "73604a07de4df505596ec91658858bbc6e9b46ea4c3aa12971e1d1cbabd4c5ee",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getIsInitialized As Boolean": "26042e05d3c18237d818a229eba80fe3c0793ed09d8e3bc42082bc55f7d6eeeb",
         "Public Sub RemoveItem": "14e857143c48daf1285e4a57540c2e329bae85ea1e0fc5195901bad06c479278",
@@ -2500,15 +2624,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
-        "B4XPageCountdown.bas"
+        "B4XPageCountdown.bas",
+        "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyCountdownItem": {
       "source-class": "B4XDaisyCountdownItem",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "3d3401bc01ca2e18e07eafd3c5e69298b5aa10414d468f4b621d8ba9790797e5",
+      "library-version": "0.98",
+      "checksum": "1cc2d85293ac098441d24317eafc066bf5223ef75df52b776396743cf498ee10",
       "member_checksums": {
         "#DesignerProperty": "defa053446439fcaf36b7c4c30b06d10c76262ee2efa2466835269250598e189",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -2520,6 +2645,7 @@
         "Public Sub setTargetWidth": "37a5e015acf19a1d12d3a4e9de99f95c23b224bd8d6f9f03b41e055713ae6a96",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getIsInitialized As Boolean": "26042e05d3c18237d818a229eba80fe3c0793ed09d8e3bc42082bc55f7d6eeeb",
         "Public Sub getValue As Int": "cdfd155d4f89d4a19b58c13d5672ea25094478bcdfe7ee97e55721c68751905e",
@@ -2571,12 +2697,12 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDashboard": {
       "source-class": "B4XDaisyDashboard",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "8032700db22cc2b466c8d32ece19c53f13f36a5b6bc1cde8f2f4c5c2e740af28",
       "member_checksums": {
         "#Event": "f75ef0ad705aa3f4b6a69e2e0ec31e32fabb68ef486c1b3b11849e09e2c9412c",
@@ -2663,13 +2789,13 @@
       "demos": [
         "B4XPageDashboard.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDiff": {
       "source-class": "B4XDaisyDiff",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "cee976588a3cb7d9861c4ccf9c3cff709b991cd03b5484871178727f2888a8ca",
+      "library-version": "0.98",
+      "checksum": "0551727e883d8db029808415c27ee66099c5572a1d352bc6fedccaab4c7a1e8b",
       "member_checksums": {
         "#DesignerProperty": "8a36670ec9f506d95b7e98230876938b227148bd3ef2d6bb4233c69456315025",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -2678,6 +2804,7 @@
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getItem1View As B4XView": "9b11cb8f8bb9237e945f757a0f78cdd7ea447c36de1a7a94073cc36501b932ee",
         "Public Sub getItem2View As B4XView": "69b7d88f7ae3ef319e25794d4c47b3193c1bc242387118e901b603764277b648",
@@ -2736,13 +2863,13 @@
       "demos": [
         "B4XPageDiff.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDivider": {
       "source-class": "B4XDaisyDivider",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "9bdcfb6f5007e06ea4b2669983896144152cfcd03e1f410b3870aeab159fb556",
+      "library-version": "0.98",
+      "checksum": "ec9b5544ff91b88d430f67a9f090a1fa70b024c3b489241defe4eb9647521199",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "e35d1ea052c1c64ca10b7bd887555272d3087783ea3957d50c1be073b7e2151a",
@@ -2790,6 +2917,7 @@
         "Public Sub setTop": "edd8756b712c16f5938eed065745a66fecb77d7ec93e1901f40afba289680585",
         "Public Sub getTop As Int": "48bb611314b75e2f530495430fa004ba7a5b285f87c0aa6e24282d090773cba5",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
@@ -2804,15 +2932,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDivider.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDivision": {
       "source-class": "B4XDaisyDivision",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "ed203efc46f7e2c514df2ffe6eafa914e405176f62b7b48751b460e9daf3714d",
+      "library-version": "0.98",
+      "checksum": "dace51806639b2bd6704641a0429d935cd76b8b612f6a172d64b5ad157aa1a97",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "8702ead28599ea98c006c14a382b13367e589fc48930866d3d1f33bb380323c6",
@@ -2821,6 +2950,7 @@
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub Base_Resize": "c9c447e1965bc9717f1ca402333121db6fd3181ff4d7cda831cc19b3f7e40bbf",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
         "Public Sub StartAnimation": "73774e1e1c6fb58560bd3df24f7c2fbc6fd3e57e3b05f2ade6049d14abd04154",
@@ -2893,13 +3023,13 @@
         "B4XPageSkeleton.bas",
         "B4XPageStack.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDock": {
       "source-class": "B4XDaisyDock",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "c0d086578537b9965143d18e41cd550e37c623ace54ea15de2dcd98b5d792a72",
+      "library-version": "0.98",
+      "checksum": "e88706e778eff89d277f464b545cfcfc5ee6a0d30b4a955029665b1f063a195c",
       "member_checksums": {
         "#Event": "7219631981600c2b8c3a6830375be65e775b0ec0b98379e903ea7828ecf327c4",
         "#DesignerProperty": "16fef23f4ada2a55aec2fad8f94d663468f1483f52dd9ccba52f5d95a49c77c2",
@@ -2924,6 +3054,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
@@ -2969,16 +3100,18 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDock.bas",
+        "B4XPageDrawerDock.bas",
         "B4XPageNavScrollDock.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDrawer": {
       "source-class": "B4XDaisyDrawer",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "71d97284871f9cb52379cdff050b1ca9eb0b61209ecf93b3d0307cc85502b878",
+      "library-version": "0.98",
+      "checksum": "7c5c1138c0ec8cd19a69ce89ec34a6e31e05e349539cd9b92ebf86bd07daf035",
       "member_checksums": {
         "#Event": "52b8d2ad34abc9ca5220835edd16648eca0f3d1620e59089c55c8b21b3dd2eae",
         "#DesignerProperty": "97b8be84f17e5310b35fc26829c29cf63861c2ebd5c3cefd240ba3bf98605d8a",
@@ -3018,6 +3151,8 @@
         "Public Sub getCollapseWidth As String": "c1177e044e8e0951f70a664df6b7724fbd6e4d6e38693ad8b1e04683b543235d",
         "Public Sub setRailWidth": "4cfc1f512d723142d54163c88ed3a5b4182977e06be5c87009fc4ec7d572195d",
         "Public Sub getRailWidth As String": "0e0817986918217b53bb5c7c6351f939f34cc6739f807860cf19ca17f19d994f",
+        "Public Sub setRailMode": "2eee615b2ccfce696fc5af2a838c500fa965c8ccfd014e8e15122808e31c9dd0",
+        "Public Sub getRailMode As Boolean": "656d8062fc295f643c8926dee4b3694f5208ec7f0831ee9c35fbeaa37aa99343",
         "Public Sub setNormalWidth": "ed47b246c3ae18103f219251449de0d614b0a642152fffc8a7dcdaadf7f8f426",
         "Public Sub getNormalWidth As String": "2eef13eb67535c5f2ac16e6f5caa4e6944a55fc79d68cf8b50a2e4786758a8a5",
         "Public Sub setIsCollapsed": "54ce8a387072a3f61156e041fdc8a2859e6a5a8895920eb0e4c50ef42057574d",
@@ -3062,6 +3197,7 @@
         "Public Sub getTextColorVariant As String": "a825afee369429c72ca7d14c71b1d890ec3bb0b535312a7fdcfc82c03356585b",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -3091,16 +3227,17 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDock.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDropdown": {
       "source-class": "B4XDaisyDropdown",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "fd6060688df8af664096a1af88f3cf55200fcb687daee875ead43ec07f0360fd",
+      "library-version": "0.98",
+      "checksum": "3d6ce0167dee155b8e7065ef601522c2d3a671e80d5af7175552e0d45721d21b",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "716372fb29985fd83c8c41d4b4d63c35e6afef2e740dc2bc58e22ab433d5af06",
@@ -3139,6 +3276,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -3192,15 +3330,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDropdown.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyDualRange": {
       "source-class": "B4XDaisyDualRange",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "f3f47d5f5745948f6e530dcda85d18e767fc03c8778ae7e3be6a1a1fdd548c05",
+      "library-version": "0.98",
+      "checksum": "605843eb968497ab6320651126f077b8c31e923ea32ca1fee1a7c8078afb663d",
       "member_checksums": {
         "#Event": "a6abb17a887ee0ed1592dc03db47fee692a0d72ba44e4f6d093848eccd7c6c36",
         "#DesignerProperty": "5665384d50fec989626ae6eaf6553bfc4fd55e14aeb0c2c610e5a0af80a755a2",
@@ -3275,6 +3414,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
@@ -3309,14 +3449,15 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDualRange.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyEnjoyHint": {
       "source-class": "B4XDaisyEnjoyHint",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "55dd5638ff093cfc2fa216186ee8388160cade07784ff3b2b78b6122640b7701",
       "member_checksums": {
         "Public Sub Initialize": "4b15e114f037312d2820d3b505a9b871768b2413cf3a6f0feacf9d8acfcb37d2",
@@ -3334,13 +3475,13 @@
       "demos": [
         "B4XPageEnjoyHint.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFab": {
       "source-class": "B4XDaisyFab",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "70e77a408af991e38de23e9eb6f51fbe2632b501543023439cb954f1066ea3d2",
+      "library-version": "0.98",
+      "checksum": "9850ad9590df35883ac563026b41eafc314047523134060eb57aeebd267d75cd",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "9c427a09f8df6520a29ccd8d653333589adfdac4261c26941743264d0ef51ed6",
@@ -3448,6 +3589,7 @@
         "Public Sub setHeight": "73c5ae4d528aa09fa4eddccd1e600ca78574d124e08459d4c0f1dc7ebdb4d8b7",
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -3457,19 +3599,20 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageBoomMenu.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageFab.bas",
         "B4XPageFabBasic.bas",
         "B4XPageFabFlower.bas",
         "B4XPageFabNavbar.bas",
         "B4XPageNavbar.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFieldset": {
       "source-class": "B4XDaisyFieldset",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "b5f18e2b3301bdd04243a04cb48b7609a4409aa2902ad53840ed25bb3518b99b",
+      "library-version": "0.98",
+      "checksum": "f598f7d56970610b36675554472e9a0689cea48a00e108b7e65cf5dffea24c81",
       "member_checksums": {
         "#DesignerProperty": "47ef1f8468132c96e5495d555669a563682a9f30bcfdaadc54e9f6fb3334d422",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -3536,6 +3679,7 @@
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
         "Public Sub Release": "d7a1a34f43b82c6213f01a4fbc164c3f103a82f2efaaeebfea0243c552249270",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -3546,18 +3690,19 @@
       "demos": [
         "B4XPageCheckbox.bas",
         "B4XPageCheckboxGroup.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageFieldset.bas",
         "B4XPageRadio.bas",
         "B4XPageRadioGroup.bas",
         "B4XPageToggle.bas",
         "B4XPageToggleGroup.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFileHandler": {
       "source-class": "B4XDaisyFileHandler",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "adc8a9736d1c424bfa849ec08904d3e4bbe0a177968d30234f81f83f14df9777",
       "member_checksums": {
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301",
@@ -3578,13 +3723,13 @@
       "demos": [
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFileInput": {
       "source-class": "B4XDaisyFileInput",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "80bea728bf93c724c55f182b30056a368a0c376c31351b588e84acf4210d27a1",
+      "library-version": "0.98",
+      "checksum": "92167875a9754f586acc3bca4029839a23b644e6d229f3f673da67fbe21087b4",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "39dfad5dac4afce9c0d7d943b699c3ddc7aa7b8aad13a7c9786ded1d3e2bb259",
@@ -3671,6 +3816,7 @@
         "Public Sub getAlpha As Float": "e92c577d8f0bb1d4767ecd1a88822077c5e582331f5a4fd3416ed930cee67d10",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -3703,16 +3849,17 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageAvatar.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageFileInput.bas",
         "B4XPageFocus.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFilter": {
       "source-class": "B4XDaisyFilter",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "6a6f33a9800c35a3bd6ef06852ab81d91ad82b6a6e11562a4fb7fdc2e3136a5e",
+      "library-version": "0.98",
+      "checksum": "8eccabf96e85d9f0f9b5f8c911b00f3f07e49572156dbce767fd0df6f2633fdd",
       "member_checksums": {
         "#Event": "513a096429ae052831481a0f0516d443a51101b04e49e2e9169cf50b4fbaa6b8",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
@@ -3749,6 +3896,8 @@
         "Public Sub getCloseIcon As String": "4c176be20b8e5e72d4195b1d5df583d6715576cc20a970cab727bdeb77d5c5e0",
         "Public Sub setMultiSelect": "0403ee9b1450027edbe0c29974304b50ec2ae45b163d6f40786cd5b2668386b2",
         "Public Sub getMultiSelect As Boolean": "b8975b2d8549acb268239e38f27cc825d260f5e8e3ac34b9d5452898528b2ed7",
+        "Public Sub setLabelAbove": "6c22e20d55794a3b5905f37c33d93eddfc17bf8cb7b1f8dfe6b84bfc08ce4b84",
+        "Public Sub getLabelAbove As String": "cf3e8b02133963107744e843c9f24e1592f821f79cb63835740fddedafe5e78c",
         "Public Sub setOrientation": "c74f47ad406f0d5e65bb87574ad037c36198b6bf5e0900c873561a6fd7bd33eb",
         "Public Sub getOrientation As String": "ae3c8b9aab0e33b144be613e143d93242cccfda7ef69e7ccfb87979304f53a32",
         "Public Sub setDuration": "ee7471c06604bb7dcced386fc1f5e91010531de3009b0c1361d17f0e19d536ff",
@@ -3774,6 +3923,8 @@
         "Public Sub getSelectedIds As List": "80648550b41a1efcb19e605cc6dea5cded76b3c06375956bfff2bf4869d574f1",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
@@ -3784,8 +3935,7 @@
         "Public Sub setTop": "edd8756b712c16f5938eed065745a66fecb77d7ec93e1901f40afba289680585",
         "Public Sub getTop As Int": "48bb611314b75e2f530495430fa004ba7a5b285f87c0aa6e24282d090773cba5",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
-        "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
-        "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
+        "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a"
       },
       "api-verification-status": "extracted_from_library_source",
       "property-verification-status": "extracted_from_library_source",
@@ -3793,14 +3943,15 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageFilter.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFlexItem": {
       "source-class": "B4XDaisyFlexItem",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "dd8b476ebe6fbaa4d9512b4c08fe8915a15b0da2af3cc45ead4f925fcd8bf6c5",
       "member_checksums": {
         "Public Sub Initialize": "28c2057350c295a46b63e7fd60d350840e7ca71e1ae20100d05f9e6b09c9e266",
@@ -3838,12 +3989,12 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFlexLayout": {
       "source-class": "B4XDaisyFlexLayout",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "4bfd7e887e1b63dfdf6450e4ebdd868bb8182cf0bbd1120d6f66601a9b34fd22",
       "member_checksums": {
         "Public Sub Initialize": "1695dcb4986b7aa61bc6f2487d2033433b43f54861b4b12e8d2286b7aaf0592a",
@@ -3871,13 +4022,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyFlexPanel": {
       "source-class": "B4XDaisyFlexPanel",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "8fb8b9f6e4ee50510bad0163503491f3360f5b59745280ddf3653982bec0cb67",
+      "library-version": "0.98",
+      "checksum": "c3e60dae22a616e8e0daec127b67aa022e3bfe24892c032339c22817dc1d845d",
       "member_checksums": {
         "#Event": "3ee8ea8335797ded5caee1240910a3e499392a25043abb7d8501bdadd876e1ec",
         "#DesignerProperty": "9514a6cc7d8492d2ea46d482c22fcad41de9f376626b158c6327c022d00615ee",
@@ -3887,6 +4038,7 @@
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub Base_Resize": "c9c447e1965bc9717f1ca402333121db6fd3181ff4d7cda831cc19b3f7e40bbf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getIsInitialized As Boolean": "26042e05d3c18237d818a229eba80fe3c0793ed09d8e3bc42082bc55f7d6eeeb",
         "Public Sub GetContentPanel As B4XView": "6109bd77c961e1924dea730000a8b359eb49e304486b6325e221ecdc621b7465",
@@ -3971,17 +4123,18 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyGrid": {
       "source-class": "B4XDaisyGrid",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "e416f7af4b35e335c6dcb04b1f20854dd423062015063ea47b37473a2c3ba5b0",
+      "library-version": "0.98",
+      "checksum": "0c6286fde4b6674d587589d06bc92b16f9696dccbbd3ce7e2ec094376291e07c",
       "member_checksums": {
         "#Event": "464598f04c1bfde6f858f2a9a5749faeb109fafa35b531d9c4b9ab1c160345e3",
         "#DesignerProperty": "fe5f5bedad7023b454729ba528d8b954f93a29f0f66691a2113e04322f26fd8f",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getIsInitialized As Boolean": "26042e05d3c18237d818a229eba80fe3c0793ed09d8e3bc42082bc55f7d6eeeb",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -4073,13 +4226,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyHero": {
       "source-class": "B4XDaisyHero",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "0d5e611deb878ad0bed4d4da0d53ebde85dda0d20e6a333182ed5766dc8f31be",
+      "library-version": "0.98",
+      "checksum": "8b31a3fcba08b5e5222f3e418e18f107f1031fe9aa424105f5dda69140eb9599",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "89f08354b224fd6e384b7e3031a46f82ca11eacea6abfaae86539524faaecaab",
@@ -4138,7 +4291,10 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
-        "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f"
       },
       "api-verification-status": "extracted_from_library_source",
       "property-verification-status": "extracted_from_library_source",
@@ -4146,15 +4302,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageHero.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyHover3d": {
       "source-class": "B4XDaisyHover3d",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "7aa3c9cf219577bb279ecc15a3a929cd02590425262ea5d4a7b6568be020d180",
+      "library-version": "0.98",
+      "checksum": "9a376ff57b3473735541381ffb3f99280161c5b5756d506e8a7d9283dab794c2",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "81837848c588b24ea4ee69d054c491e76b2cdce988c0d6587e2671a9b8f7233b",
@@ -4217,10 +4374,13 @@
         "Public Sub setTop": "edd8756b712c16f5938eed065745a66fecb77d7ec93e1901f40afba289680585",
         "Public Sub getTop As Int": "48bb611314b75e2f530495430fa004ba7a5b285f87c0aa6e24282d090773cba5",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -4229,15 +4389,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageHover3d.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyIconButton": {
       "source-class": "B4XDaisyIconButton",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "8c71732c7b64390ab1cc6024ebd65e42f54a63ce006192e3c5f8ca323bcd886f",
+      "library-version": "0.98",
+      "checksum": "d5cc4047599f427d7b4566e4c2c1a530d86ec9785517be1899f24d82b43e298f",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "b2de598fbc93d2ce8faa6f35251e0f06eb9c5356ef71f7b3d7944d62809f52d7",
@@ -4282,6 +4443,10 @@
         "Public Sub getClickable As Boolean": "0dec496e4e23ffebb279ba00c80508a6d9ca039594e55423fcd5d24acb84931c",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub GetComputedWidth As Int": "01a11e865504d50df5e8853c8f4f5fd4597e2471ab5331a87e92b281f6dea1f8",
@@ -4305,17 +4470,19 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageIconButton.bas",
         "B4XPageList.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyImage": {
       "source-class": "B4XDaisyImage",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "59b45b7e3adafb32b1b83ee2ecd7493714537c27f1c7e7b04eb8b7a3a47a82f0",
+      "library-version": "0.98",
+      "checksum": "a7dea08589b0c08dd35e80d0215f4a19d8df9d7e664b404a08fba7af14312a1d",
       "member_checksums": {
         "#DesignerProperty": "0255cf128762bb7752351dd0496d6dbcf3f3771a76befe2d026dd2c5c2955db0",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
@@ -4324,6 +4491,8 @@
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub Base_Resize": "c9c447e1965bc9717f1ca402333121db6fd3181ff4d7cda831cc19b3f7e40bbf",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub getRounded As Boolean": "67a345e64a601c2a650a87da6d4587b64884164a1f69baef4b7777ad21caa01b",
         "Public Sub setRounded": "659f00dad002375d9a0771c6bcb14ed4799f8cab46dc2521b12966ea78421671",
         "Public Sub getCornersRadius As Int": "2850223db7b6f192ba237925afdc7d739fb0dcf7b1705cc2e64be2e5d3517a79",
@@ -4352,6 +4521,7 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -4360,15 +4530,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyIndicator": {
       "source-class": "B4XDaisyIndicator",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "dff3bdefb950eb48316dbfe60dc90c00be3bd4c6ce5675f46581b45d72cdd0a7",
+      "library-version": "0.98",
+      "checksum": "1e4e61960d909c5125bde3c099082e6012427490240fb46cc0f365cccd28ce4e",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "ced11a17ccc2c7bfe0b897f86e2f3eabfc779037b1eb564dfc2d3d7b081e3700",
@@ -4377,6 +4548,7 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -4443,18 +4615,19 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDropdown.bas",
         "B4XPageIndicator.bas",
         "B4XPageNavbar.bas",
         "B4XPageSvgIcon.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyInfoCard": {
       "source-class": "B4XDaisyInfoCard",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "9952ef86a7286a2ec8669114fb02890bee9a58a276f9d089c21110e217881d43",
+      "library-version": "0.98",
+      "checksum": "8d462379ac3b727523db8eb644124189e308eb5a03a537e818d1c770109f60dd",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "479900f8416e55a9c94fbd7a963313a6715760d873a3ac420df9b952441460c8",
@@ -4462,6 +4635,7 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -4535,20 +4709,24 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageInfoCard.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyInput": {
       "source-class": "B4XDaisyInput",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "49004ce07a911f3948ac525a0ca4f727cf01a6264b1d54d9ae2cd60b9b7d70ea",
+      "library-version": "0.98",
+      "checksum": "c168d8268ee7e13c7c6c3870bc19452f8ba74b6626d49ba3d247dd3da3a4600f",
       "member_checksums": {
+        "#Event": "0e313510bfc814810e2640a615e3937b423e7ed85170378b2a8bdc8da414e086",
+        "#DesignerProperty": "311a9c31177654b3e54b66f80e331e801ac6888b03efe0858211f6389bd449d3",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
@@ -4715,8 +4893,10 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageColorWheel.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFieldset.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageFocus.bas",
         "B4XPageInput.bas",
         "B4XPageNativeDialogs.bas",
@@ -4725,13 +4905,13 @@
         "B4XPageSheetModal.bas",
         "B4XPageTextarea.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyKbd": {
       "source-class": "B4XDaisyKbd",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "d42acdcaf7c8f5fd61754a7c1a7dea4daaa9f5a342147b9601319b5cabdd8025",
+      "library-version": "0.98",
+      "checksum": "c21b59cfb7663279aa3680cc90dec5e42c5812d26fa7cd07f67b71b1f9ad3412",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "7ffface0d5628faa08916e1cc2f5d09acdf5819425191a5689f1d264a120cc0b",
@@ -4772,6 +4952,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -4782,19 +4963,21 @@
       "demos": [
         "B4XPageKbd.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyList": {
       "source-class": "B4XDaisyList",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "ee87592fc626d348d3554ce5fb9c50a87555b4bb28dd6a1605901145761feaa6",
+      "library-version": "0.98",
+      "checksum": "698d095ea9573e7974d1e834de9003f25dcf0870b8606891afa5badb09f2a7b0",
       "member_checksums": {
         "#Event": "f7c7d30c225ebcd80a5c9b266ebcd213a297fed495510d49ca3f1cb396518ea5",
         "#DesignerProperty": "048cf1e7d6e8a74f7a5978e577846eb7e4bfb09fb50f96f0d153f63ab48f681b",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub ResizeToFitContent": "e0306d6faf782be9a4eeb0010c5b8ec6e6c5e563a83eab33f57b4e074ab36e32",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub RegisterTemplate": "5ea8088b5dbe017a411a2a8cb5d1bca7a543fe2dd09b073a056bf9a3bee230b9",
         "Public Sub AddRowDataWithTemplate": "0223df44f43dba708a64a862dbcb3e73b14c738e4a0671c98723d254a7533268",
@@ -4857,6 +5040,7 @@
         "Public Sub setAutoHeight": "2130313d05a281f5b4825504c35287e2bd8c23a3491b37e381abb51503050512",
         "Public Sub getAutoHeight As Boolean": "9a588cfdf648ff2cd10364e9949a22db08830d59426cc3b236e42e0b349be5fc",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Release": "d7a1a34f43b82c6213f01a4fbc164c3f103a82f2efaaeebfea0243c552249270",
         "Public Sub GetCurrentRowPanel As B4XView": "1eccb2f4aeba2fad42179a877a02754a9bf6da87b44791d3cce4821d43391396",
@@ -4879,16 +5063,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageList.bas",
         "B4XPageList1K.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyLoading": {
       "source-class": "B4XDaisyLoading",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "1ec4b2a9fbed88f56dd84a313bfb58d5ba69fe3d54ea5167f7a0e480ac6538cb",
+      "library-version": "0.98",
+      "checksum": "017e68f3fd7036703103c57b89eeda8f4b7dabb38fb36d4049f38e2662e14f04",
       "member_checksums": {
         "#DesignerProperty": "677033c8925accc1af2addd934fd9bf4e0aaa15e41f7b6a144987e8544360d4c",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
@@ -4916,6 +5101,7 @@
         "Public Sub setColor": "edd08f27ea7965cc47b31dd419fb0890c1f52d1a0f74e79f13552b07fafb7cca",
         "Public Sub getColor As Int": "102289b72f3208d6259e1ea904603bd73ec3e388e93e84c9249187d460928d9f",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -4935,15 +5121,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageLoading.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyMenu": {
       "source-class": "B4XDaisyMenu",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "b6ffd045bf4c131b03888d77be3493cffc39035a9c8cb06fcdaffb121029e013",
+      "library-version": "0.98",
+      "checksum": "285a41330f4c45d7aa4e50112e441013ed805ea92cafe6163ba05f4d134b76ac",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "58f9e91202d20312f577bb4e2b2ab0c018742bf797f43102aa0554b126e618f2",
@@ -5009,6 +5196,7 @@
         "Public Sub SetPopupMode": "47f952dbc36b242360c4ff1bfacf8d5d3ed162f197be69192cdedac8783fe28d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -5080,7 +5268,9 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDock.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDropdown.bas",
@@ -5088,13 +5278,13 @@
         "B4XPageMenuRuntime.bas",
         "B4XPageMenuRuntime2.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyModal": {
       "source-class": "B4XDaisyModal",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "4bdc47ba7a8b496cd764bac9e4f1abddd75dc874b628664752c65f227cdc6e96",
+      "library-version": "0.98",
+      "checksum": "c5dbd4d067e15b751ad995f99bb5f9334070430bddb896daf71809af0c4cf248",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "e7034b6e9ef36785ebf7073309e3cb9a415022376bd62d2514c0d4d0097bc45d",
@@ -5103,6 +5293,7 @@
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub CreateView": "f16bf46a40d1c91254c498a15006897fc9d2b57a8ed92414066cdd9b609e3680",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
@@ -5217,13 +5408,13 @@
         "B4XPageModal.bas",
         "B4XPagePicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyNavbar": {
       "source-class": "B4XDaisyNavbar",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "1c7e5c49fcdbd5bd7648abb986532b66dffbd51027bbd8e506fb6c1e84126c4a",
+      "library-version": "0.98",
+      "checksum": "2626270b260a30137eb9ea80fa5c66173f240444216586ef447397e87ddf2243",
       "member_checksums": {
         "#Event": "4366b5b90b720f91c27338bfdd1da4204d4ae4c56209301443bd78e34c5bb320",
         "#DesignerProperty": "d1dd0c6a9170bd9db322683c0859a8b0dcae8767f99af9afa5a4f13e71eac9be",
@@ -5321,6 +5512,7 @@
         "Public Sub getHeight As Float": "7069949b2bbd0397e4b6c65d21910fad90a680534415078c7539933e3604707b",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -5342,6 +5534,7 @@
       "demos": [
         "B4XPageColorWheel.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDock.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDualRange.bas",
@@ -5353,19 +5546,20 @@
         "B4XPagePicker.bas",
         "B4XPageSheetModal.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyOTP": {
       "source-class": "B4XDaisyOTP",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "9fde7468ac54878ea514b7fa6626d919b0e0aa85fa1ffcd2f2681159a95270c4",
+      "library-version": "0.98",
+      "checksum": "f6bdd636d2fdc41aa33ef9b3f56cfc768b4be7ef5b9b7ca487924571a6038735",
       "member_checksums": {
         "#Event": "4bc33b45b61640edd7dd32a1463bc2082d2e625f9b9e96102511ef8b8943f7e0",
         "#DesignerProperty": "6a212d8b92e56f512fc841296dd76e831a48e6f30a37146895bfe6fc337bb4d9",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
@@ -5439,15 +5633,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageOTP.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyOverlay": {
       "source-class": "B4XDaisyOverlay",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "25a65df18e3da9d51b8164cfc26f5c346d3dcfd624d81af4c3558cf8a28e75f6",
+      "library-version": "0.98",
+      "checksum": "5f31d76ab5c2cbd37b84c5d791fdde9f21668d55b4e7bed103ceb27db5f2c88d",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "cc71f46edac746a3fe91b9cd04b933ce07204f6634dca607691dc6735de0eeac",
@@ -5492,6 +5687,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -5502,14 +5698,15 @@
       "demos": [
         "B4XPageOverlay.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPageScroll": {
       "source-class": "B4XDaisyPageScroll",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "6495af9bf31d808eb7f300bdb58cd968bd6139f7bf7043f3e0910474406cffad",
+      "library-version": "0.98",
+      "checksum": "a2b7ec469d0d333769778e9e774a06aac95ca25ed405879079a0d1727e77dc5a",
       "member_checksums": {
+        "#Event": "014c02ec4041748ad83852152a07ba5c18e1c68acb4a4899800498a32dbd6742",
         "#DesignerProperty": "09f050648a084f085acab2e2b91620248097b5ca08df782cb810e38629af006b",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -5564,6 +5761,7 @@
         "Public Sub getHeight As Int": "8afe5c39ffa17f9499b4f68c77ab4b220a96aacab11c2ea020c97508e9f44421",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -5578,6 +5776,9 @@
         "B4XPageCanvasSpinner.bas",
         "B4XPageColorWheel.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDockActivity.bas",
+        "B4XPageDrawerDockHome.bas",
+        "B4XPageDrawerDockSettings.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDualRange.bas",
@@ -5599,13 +5800,13 @@
         "B4XPageSweetAlertInputs.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPagination": {
       "source-class": "B4XDaisyPagination",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "77e37ed53236396b1bec31da169ce4406f505e57fb79f4ce38c687abcef0d3b8",
+      "library-version": "0.98",
+      "checksum": "96fc6099dd9ddca5f696666faac144f306ad180bec89b12ebf4fb464edbb8e9c",
       "member_checksums": {
         "#Event": "96c379ff61f9d96980b91e92a6640a80fff0f6b65d895cd43e6b217750c4dea3",
         "#DesignerProperty": "2f3ab40d4ae8a2c62d7fb1b459ebf7cc0bf8e824ab4d7f7e1c0da69381cbee3f",
@@ -5651,6 +5852,7 @@
         "Public Sub setGapX": "cb9b5012dc7427a24044105332346a2d8cb8acb225d1d3a472216644cf84eab4",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub GetActualPageCount As Int": "8877651d8bbbdd3d5fdae842408a06a99893c2ac0fc394e929b5fb6e626370d2",
@@ -5678,21 +5880,23 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPagePagination.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPDFView": {
       "source-class": "B4XDaisyPDFView",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "3288bffc2ab4c74b241f9459be6aa681268342e1c7b8309871b80850d103c311",
+      "library-version": "0.98",
+      "checksum": "1cb0c8b0a42cecb875b3470fa03cc64c1f9763cdfb7bceec119b42662fbd409d",
       "member_checksums": {
         "#Event": "5e33827492e27fb36b01b60e3e1c6c0d334689a271a4c7902bdd18d0d976d760",
         "#DesignerProperty": "7302238acfc33ecd7dac0000bb294066a394daa59edd62d5669cbf23ebdff5f9",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub AddToParent": "678e74228cfef716c651051f9e863f072917ca882ce70258f9ef90877403e25d",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub Base_Resize": "97d2e48ab4024fc918f39f47c54a8a2479538281d70b4840392a0cdeb67b84ae",
         "Public Sub LoadFile": "cf961ebcd587293bad2f6b467a0f12e407e7b5e204ef3e699a68c6fba5a6f000",
         "Public Sub LoadAsset": "5a37ca550dbc8af4ae67f0ec7de2f8f64de40ba03baff02e8301ffa381ad3596",
@@ -5730,15 +5934,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPagePDFView.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPicker": {
       "source-class": "B4XDaisyPicker",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a7eb040aa62bf5a748d343afbe07be8ec75cc74433e90ed757d6f53a0172a1bf",
+      "library-version": "0.98",
+      "checksum": "2a67e3b62e88fd632805712cd6c13ecbf5e2b738738a5f2c9b9178151285f8ec",
       "member_checksums": {
         "#Event": "28f2659bcc6fe75e3064e6e6de0768db608f5bdaa6e30572e491b8499d42c977",
         "#DesignerProperty": "3e1c921415fbf3757efb47b00dfe4e68cac9ad53b46258337eaf3b110cd5ff99",
@@ -5803,6 +6008,7 @@
         "Public Sub GetValueList As List": "b3e262ec9628004057ef9ec95153b01029b7628e0765430fc1b3c2ccf74fd787",
         "Public Sub GetValue As String": "125d50b274b0dc85a2416db055f1ad8df6e8d5d026a232d9076b97ef53c02044",
         "Public Sub GetDisplayValue As String": "b76ea8208f1516dd66b653b5e0e98e02d6c8f0013d1f6da4bc5de69b9400a0d5",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -5826,12 +6032,12 @@
       "demos": [
         "B4XPagePicker.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPiecePlaceManager": {
       "source-class": "B4XDaisyPiecePlaceManager",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "56373b5f1e7261a936e2c73f65eed1a24b56da7e4deee002102f83b109149250",
       "member_checksums": {
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
@@ -5842,12 +6048,12 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyPocketBase": {
       "source-class": "B4XDaisyPocketBase",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "ed0810c6a825a0e2c2347c59d16a084af3748b77d54d8f130771670579ad9e6c",
       "member_checksums": {
         "#Event": "019cfbef53754b76921c7f240cd52761a9c5e00bb66ff735f84f397fdcc619b0",
@@ -5861,13 +6067,13 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyProgress": {
       "source-class": "B4XDaisyProgress",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "68a85b37d67b0f63dabd7d5a69183cfc210c6158213850a541fef67cb1cef768",
+      "library-version": "0.98",
+      "checksum": "f1d273da696e283971b9adba5e700b8b6d7b83be7468347e6c63490a680550c4",
       "member_checksums": {
         "#Event": "4c747fa9c0ada11c6b2874cb07c855bebb957ba41d735d6ade8521f7d20908cf",
         "#DesignerProperty": "85fc3f506617d9285b83c2b1e2ba1b77cad548978c9164b5d52b619beeae4f1a",
@@ -5926,6 +6132,8 @@
         "Public Sub setTooltipOpen": "1de5d4b538b70e720e7201b2206e0c04fc34f06d62d746725988722ea9bfec27",
         "Public Sub getTooltipOpen As Boolean": "8146a52c004ff00372f1a6ed6a1e62a38e0de1f1bc14d32caa78d9baaa7ff522",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub setWidth": "23c7524c8bf9f031e3e61320875d8db5126ad70926ff568cd4f29c1af5aabcf3",
@@ -5943,16 +6151,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageProgress.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyRadialProgress": {
       "source-class": "B4XDaisyRadialProgress",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "fb3135d91b52b419db42122333b43ef691f9e41a98cb22963ac2faa8dbeecffc",
+      "library-version": "0.98",
+      "checksum": "283d47d3556e7393396ca0c699ceea7cdbb70c7b4b380243ee5a2f87e9abe7af",
       "member_checksums": {
         "#Event": "70373321dfb96ad03c94c758bbdb344d353bba69a2159ab753ff305ee35d303b",
         "#DesignerProperty": "2c683878deaa4b7e17c22fd2e14fb8784c0bc237d4165a4ed09d746ec228c634",
@@ -5960,6 +6169,8 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub DrawComponent": "4862a34de45baa8740c187510b6324298ff97b9f7ebf383d3c94a9fd1e37f024",
         "Public Sub SetValueAnimated": "9036e5346a981291110dc6100902f002d7b0a3b6e0f577d698fccee5a11f0eee",
@@ -5979,8 +6190,8 @@
         "Public Sub getText As String": "03a2f69e10fb61a262823e90602265b395eb9c548c0864dd577047d246d7c406",
         "Public Sub setVariant": "00bbf9cd596698fa4716b5e32215a800a007171a86788b3871b033bfc27e958b",
         "Public Sub getVariant As String": "53c93305f44b3e4b5ec7da0845ca4b1b8283510f651d370d3668a7cce0dd6af7",
-        "Public Sub setSize": "bd5441a515a88e83d43428b703d8e4136c742d80e1b1ef8e838eb28c7f075d34",
-        "Public Sub getSize As Float": "1b791a5691b3717867ed1826f5a891940c8fe754aa4bee3cf2c9ac6c556af909",
+        "Public Sub setSize": "251f8a3ad11c914c2fcc520d86388291b97b203d11f50cda1499501b88f0bcca",
+        "Public Sub getSize As String": "636e8ddf220a83a7b06febee75c27338f9d01500e9bdec22282e89bf4c8824c9",
         "Public Sub getWidth As Float": "aeffad7fc1d43e3dc9b7de32bd90da646d8783f6b517ff454ec30cbe59d2d6be",
         "Public Sub getHeight As Float": "7069949b2bbd0397e4b6c65d21910fad90a680534415078c7539933e3604707b",
         "Public Sub setThickness": "ed7073e22b2dc46e1ed204eb80681217511946a8bb4eb80738c433444dcc3bc0",
@@ -6007,6 +6218,7 @@
         "Public Sub getBorderColor As Int": "f602dad7c11c23a216b902380c1052768eaf9225539a00d4a4372ccf723b2825",
         "Public Sub setBorderWidth": "1c96012f4c9a61cc4980731ef7e1d99d79697d43c3a0f1d525b79d97aec34d81",
         "Public Sub getBorderWidth As String": "0a9a45f437f845e495cf3640d902efbc27d9c25c55310d1db04c0a5beea92488",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
@@ -6029,16 +6241,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageRadialProgress.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyRadio": {
       "source-class": "B4XDaisyRadio",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "ba7f7e9f5e4ab1fce1b4b89552dd8821079d501637ed12b35fc09198b6786fdf",
+      "library-version": "0.98",
+      "checksum": "ff14788046dd6740664f9272ef1c0f3279ee948229a90f177d80e393010b042a",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "1e54ec7733ce8dc559a2d7602a11a2970a19307683156ee35d8c8bb95e6c09b5",
@@ -6090,6 +6303,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub RequestFocus": "c3f720e320e92f682ebfd79bbcc7f6ab05e46092300f86c1e2ef075a4474d2f3",
@@ -6120,13 +6334,13 @@
         "B4XPageFocus.bas",
         "B4XPageRadio.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyRadioGroup": {
       "source-class": "B4XDaisyRadioGroup",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "72b91421d635c69c712606a86a5403d170f3120b9da1c10897cba5eed8f29dd3",
+      "library-version": "0.98",
+      "checksum": "4187d2d28861bb35d5a3657a862cb6bdd0313bec544262a321265d537952c546",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "692d357e551fd31c6504b67c2a6415e56a604b7e118e5489799c97dd347553ac",
@@ -6135,6 +6349,7 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -6232,15 +6447,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageRadioGroup.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyRange": {
       "source-class": "B4XDaisyRange",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "691101af7f868d1b9f51d28cd858cc4a0ffa775d1c8da8f1d938a1eb5ce00e5f",
+      "library-version": "0.98",
+      "checksum": "f738db00dbc390b92405517ef8ae19c5acd63e824eb7fba745dfeea37423e72d",
       "member_checksums": {
         "#Event": "2f4cfebf3046ccb039fbfdd4578303caaf89d487c5c77724ad99df2ebeffcc6a",
         "#DesignerProperty": "5665384d50fec989626ae6eaf6553bfc4fd55e14aeb0c2c610e5a0af80a755a2",
@@ -6308,6 +6524,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
@@ -6341,6 +6558,7 @@
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
         "B4XPageCanvasSpinner.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFocus.bas",
         "B4XPageNavScrollDock.bas",
@@ -6348,13 +6566,13 @@
         "B4XPageSignaturePad.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyRating": {
       "source-class": "B4XDaisyRating",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "1f3012d74603db5fe21afed4769dcb9882c3bc9aaafa7f586fbde01897f4e3c7",
+      "library-version": "0.98",
+      "checksum": "ccf86a1d138ddb2e8bef5035e9693fc3f91a0ed09516c5f33f36534c59b23c7e",
       "member_checksums": {
         "#Event": "409ce8f13d55d072d20aeea87fa6621b7c4aede5028d325813ca4d45172e5446",
         "#DesignerProperty": "a861fa48c77f18e7c2c8376dca0e4df0c236b3cb35eeeca0c0b5224f59f03f6e",
@@ -6405,6 +6623,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
@@ -6436,18 +6655,127 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFocus.bas",
         "B4XPageNavScrollDock.bas",
         "B4XPageRating.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
+    },
+    "B4XDaisyRow": {
+      "source-class": "B4XDaisyRow",
+      "source-commit": "unknown",
+      "library-version": "0.98",
+      "checksum": "cc6464a79b93adc235bd573b53da813765f4146232e03514124b27b50eff33e3",
+      "member_checksums": {
+        "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
+        "#DesignerProperty": "90e72b6d8c7c902b3b3f120210df31b43572d27ed1e3393c08a858f81cb3b6f4",
+        "Public Sub getRowHeight As Int": "6993bd5423839da1ba868eac76d76346ddb9cf242aa500023b231407d0bea05f",
+        "Public Sub setStaging": "65691ec335931d39e34757c04dbb84d0de852fe69b1c20a36f3352cddc299622",
+        "Public Sub getStaging As B4XView": "f6ddf17645bc41c9aef04056193f22a5bd1bd143948d38c19f4408341ba808d4",
+        "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
+        "Public Sub DesignerCreateView": "b940abc1fc399f3a537028470d3b4d320720ae303e1c1e5ad3690fe0c9da5c15",
+        "Public Sub AddToParent": "678e74228cfef716c651051f9e863f072917ca882ce70258f9ef90877403e25d",
+        "Public Sub Add": "77f28cadec7a28f81befc71bfb51b621f5a9fe97752ced9313465521ab5502d5",
+        "Public Sub AddWithWeight": "31465065b7d0427b6fe1fd6b0129d65bcebd8a85be1c251e5b727ec9da1c2248",
+        "Public Sub AddWithDimensions": "568b24d8d1aeef20de8ac2d9412465c95df3acccbe17ff95b4d7a17fc26cb3e0",
+        "Public Sub AddWithMargins": "3bd4ffafe8500ec6be3b44f9715bfff4444dabf7b039cd6eb50088e21d8b5679",
+        "Public Sub AddSpacer": "14b55051ee02050a5b5a8868d452119fe901ebc604b2abbb3a51fb5314bb16b4",
+        "Public Sub AddFlexSpacer": "cc208f802203c647f33e71dbc002ab3001589f88add53487dbe509edfc2356f2",
+        "Public Sub AddDivider As B4XDaisyDivider": "9a76af2b21ef081e70f51ddbd816ba8b2c40eaf53cad379b6e7d1e758c502ec2",
+        "Public Sub Clear": "ffa778d0664aa711599f29ab1a757642463d2e3075c2c64763ce3af8e5f2bad1",
+        "Public Sub RemoveChild": "3df0e0ca291435517b8b248a906806d8717cd01547510ef781c40b76246ce21e",
+        "Public Sub Reflow": "202a7dbe9622b3b7987c6034e64a281f016d99ff2820173f7fc3714e5fa87ea9",
+        "Public Sub setSpacing": "0286badfd6b336405b41701de55730c0fed10f3a53491dbf383a8cc399c6d325",
+        "Public Sub getSpacing As Int": "372c51943165e692926c12dc111cf71238d3b61ef2b4aabad4e3fcd0d2952e3e",
+        "Public Sub SetPadding": "8eb245bf42ed889958b25c3a7b98562bba808e692d09ea4e2139ec46ca456cda",
+        "Public Sub setHorizontalAlignment": "11e5624e357b5f856fc0eab156bbc9b9ef079342a716912f6e93eb7487034135",
+        "Public Sub getHorizontalAlignment As String": "4193a1570e1775c7d9a17c7d32beca84c0149371ed3f8b0c60dc1d458ff1bc34",
+        "Public Sub setVerticalAlignment": "156e42264920bf7a93366ee75eb3ec91f934c1837d6364b7b3ece4e56d0cabc5",
+        "Public Sub getVerticalAlignment As String": "1e286390d58ed8b3fe5992db71ce023234c8725860e2004bed97a4bfa19b8d20",
+        "Public Sub setWeightSum": "0a7f7993c4a32ee3225137965e4225ca4fd2a6cc24bbe0002576ae2e218f8e47",
+        "Public Sub getWeightSum As Float": "3935f4655d43d83877885befc82c3d5f59576606593a06933791ff30474ae3af",
+        "Public Sub setBackgroundColor": "075bec41c0e4a0c95eeff97f31d0d39afaf2921138edb7efe2eb9dd8be945f02",
+        "Public Sub getBackgroundColor As Int": "b2beaeb46b70566604ae0dd943ad853996786e80ed7cc9e7c330b1fd7634a7a4",
+        "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub setTag": "71bab16965b9afb2895c35e3462ad1645bfa7c1dfa12f6fbd7e552058af17c52",
+        "Public Sub getNativeLayout As JavaObject": "1c6ffa5850f531b3922d24518c9dad498ba3dff38e52e2ab1494d30d47dff326",
+        "Public Sub getChildCount As Int": "f6458060176a30f8958a2ced9e64e3f625a287a37dc4240c044880dbc91539d6"
+      },
+      "api-verification-status": "extracted_from_library_source",
+      "property-verification-status": "extracted_from_library_source",
+      "event-verification-status": "extracted_from_library_source",
+      "styling-verification-status": "not_checked",
+      "demo-evidence-status": "class_name_text_reference",
+      "demos": [
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas"
+      ],
+      "generated-at": "2026-12-02 13:37 UTC"
+    },
+    "B4XDaisyScaffold": {
+      "source-class": "B4XDaisyScaffold",
+      "source-commit": "unknown",
+      "library-version": "0.98",
+      "checksum": "ac1a1ccdc4fdd555a7bdc96858d43e87e31ab0fd672a6f0f3a82bb874ba9d674",
+      "member_checksums": {
+        "#Event": "ad39185d5a3404653375785c012b72068480b4cf803325a229856cda5599c864",
+        "#DesignerProperty": "c87d2ddbcd3f03b319aec0c131f2a8ad8247c66254ea28b7753dc0410da12aa4",
+        "Public Sub Initialize": "b307fdf67433748423178b69e933747f425f075d2b11adcb6d49e86c6575d958",
+        "Public Sub DesignerCreateView": "b940abc1fc399f3a537028470d3b4d320720ae303e1c1e5ad3690fe0c9da5c15",
+        "Public Sub Create": "ea311d7fb50d6653ff2b5d316ae874071b7c9c6765d3f5a5cfbcf93a00537922",
+        "Public Sub AddToParent": "7b8a29dd936cedfd29e8eb0d18e7f2771896e9165659ab76354172210efb013b",
+        "Public Sub getStage As B4XView": "b21d1b4b1496bae620bf1dfea84a9b6545cfa0039e82e34e44c575e407d7197c",
+        "Public Sub Title": "d470cfb653ecf1de7dc1e52621868ab93f6adf47fcad017d7641f96df20cd934",
+        "Public Sub Subtitle": "bf063f3b720a15ea1c7a03f3165e9f4fea7d63f9168a137c7d26a6b39de8caa0",
+        "Public Sub Variant": "fc72eb389d578c9acea710ef8c9ada3f25dc0c90b96620a6eb02ed8c33963153",
+        "Public Sub WithBackNavigation": "cc939b3d664fb699e13b9c908c473ac5d97a191ce24e810d3d3dd9d028778eaf",
+        "Public Sub NavbarHeight": "86e6734baf1bb8f359651c24d49bb7ac2dadb16fec8a68c85487afd95ba4213c",
+        "Public Sub HasNavbar": "d6b61bdbacd8909d60961b53799bf2ed741ee08f3d6089495fb90cae12489193",
+        "Public Sub TopBar": "70d7e6e8535f5f085019d9b6f94bbad6ffb9dec13b2eec3a3fe4a3b6b2deeb9c",
+        "Public Sub getNavbar As B4XDaisyNavbar": "503df2f4c10632d9f6f2ede02bfe3cfba0a6d8246a1c0b124792cf60fd68b0e6",
+        "Public Sub BottomBar": "91d6edeb16ffbc236eb1ed072bd6bece9791f48fd4873612614521725ce3e1d8",
+        "Public Sub BottomDock": "5c8243e5da3b006a0e3d185301fa150ce498d20068250d9fd3486d426cee6bf1",
+        "Public Sub BottomDockView": "1c7d8130dd7eb7326f9d5c4739658ad33cdb486f701f50ffc541ec70bc81d6ab",
+        "Public Sub BottomBarHeight": "1b48c4610a4173df8f08109c52c5af3cac379e2f5a0903bad8a0551cb88ff696",
+        "Public Sub HasBottomBar": "c806bd1c6fec0b4c5ef32784c44ffb1a9fef5f3644008da5621751f0b1dc89ab",
+        "Public Sub getBodyColumn As B4XDaisyColumn": "38ede58780bf989cd788f4c5a850898631231bd4e3bed4a7fead9a370a3c41fa",
+        "Public Sub Body": "0df428b247cec9ff9a640ca62776c0a0fed13dfc9d100c8e5f2c82da6fe5a3a1",
+        "Public Sub PagePadding": "95f7452e854be404863119f6d425e19eeeb04f85591774add564065dd05723c1",
+        "Public Sub BodyPadding": "48687c443b68a2a8325829d747f51f54a2330183196cecc1faee7619e2a1c1fd",
+        "Public Sub Spacing": "70325f356f3ae2c9a4da87e504332897d89288b430aa106bcd36c406716545b8",
+        "Public Sub Clear": "ffa778d0664aa711599f29ab1a757642463d2e3075c2c64763ce3af8e5f2bad1",
+        "Public Sub getBodyChildCount As Int": "41ac645eba9d1a6d261c73932fa8f418d41cb6e27e81933addba8b0dd1769a8b",
+        "Public Sub FAB": "e6acd9198d569b8ecb4bc01573641efc68680ee4892195f310b45f4950928a8e",
+        "Public Sub FABView": "275854b8eedd57730f198fdd4f6ff4ad405b31dbe4ac5c7d0597e33dea9803bc",
+        "Public Sub FabSize": "a9f0ae26746a04dc5e8e3c2de9265b5f124fb98fd31307b3bd1f3aaa315094bb",
+        "Public Sub FabMargin": "4c01f05b3040352df7d6d39c7f62009b09338aeb3f5c7d24abe67827e2e02c10",
+        "Public Sub HasFab": "e046f3e348cc5fc76a0aa9f51b66d77b9a364fe30c61c51af32d155d93282385",
+        "Public Sub Build As B4XView": "b7ea501111e29609ff143d43f7ec1060df8775c4837f7f4d6b19124a5c1c5ccc",
+        "Public Sub Resize": "ffd75bd78299793b553d1c66b421815897b86b9b546f6b13019071f74de9b1ae",
+        "Public Sub IME_HeightChanged": "7c38f156b843af5fe169f32ccd2e263dc548c402d426a5b7b07a0e196fb60b12",
+        "Public Sub getRoot As B4XView": "8b594e90cd5de26977e11ca1c456b49141ef18a1ea6b59dc466a2780fcc62ad8",
+        "Public Sub getView As B4XView": "f45b97d4fa380628c39ad8d123f590ba4ff8a6454debc277527322d7257d7da1",
+        "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub setTag": "71bab16965b9afb2895c35e3462ad1645bfa7c1dfa12f6fbd7e552058af17c52"
+      },
+      "api-verification-status": "extracted_from_library_source",
+      "property-verification-status": "extracted_from_library_source",
+      "event-verification-status": "extracted_from_library_source",
+      "styling-verification-status": "not_checked",
+      "demo-evidence-status": "class_name_text_reference",
+      "demos": [
+        "B4XPageDeclarativeDemo.bas",
+        "B4XPageFlexLayoutDemo.bas"
+      ],
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySegment": {
       "source-class": "B4XDaisySegment",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "46761293c19ff38bde5abdf840e1f6fe5eec88e0ccc73530b18bff49c1c17862",
+      "library-version": "0.98",
+      "checksum": "d5f83883067cb4612217aff1aed7ccf4f502c2a8459130abb10470a722ec9564",
       "member_checksums": {
         "#Event": "d6a92907698d91a76bf41f21b59d38e97ede3a6d4ff2b6bb47ec7c61acf73d04",
         "#DesignerProperty": "37559168fac7d08003b6294fbfa8d86f87e657f8ebc5265bad7a873a689be951",
@@ -6464,6 +6792,7 @@
         "Public Sub SetValue": "cd731036f68747e1cfd2c5ab298e3203194e708fdb85e6344745b70b940b4a08",
         "Public Sub GetValue As String": "125d50b274b0dc85a2416db055f1ad8df6e8d5d026a232d9076b97ef53c02044",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub Clear": "ffa778d0664aa711599f29ab1a757642463d2e3075c2c64763ce3af8e5f2bad1",
         "Public Sub RemoveButton": "713e245cc0106edfe43d28ea30c1a82d5b526e6be1aa76bc22b63ff0cbd0fed8",
         "Public Sub SetButtonEnabled": "e1d540fc6f5628c2151c5806a3f3e84a525a765c06717535b5517191f375cd9e",
@@ -6486,6 +6815,7 @@
         "Public Sub getShadow As String": "fac0ea861d02ab39f01f85678c9803144b6fdb257127ebae824a31b06ee21ac4",
         "Public Sub setButtonLayout": "349fc5c6500393733c58f8f247222a433eb8d6f832833442c26083ff51b213c4",
         "Public Sub getButtonLayout As String": "60689658e5d8995ca754b73e6cfb5e9db8ba1c916b8672cb6dffcc759b672846",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -6507,21 +6837,25 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageSegment.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySelect": {
       "source-class": "B4XDaisySelect",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "e69c2602187c9f666a35cdb3d0dcab4a3330ba0a2c8118acd3c7d7c681acc42e",
+      "library-version": "0.98",
+      "checksum": "1c5fa62b8b5ccafddc0c2fa6af59eb6eb3c5e784031b8edad80680b89445e91d",
       "member_checksums": {
+        "#Event": "e69236961857b58f33b31047df34f48f1933698044c000fe4a9965d926daa6a6",
+        "#DesignerProperty": "1384cfc895c33f588b266d44a02c44fe8d4ccf3c2ab8881536813364459d3d9c",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
@@ -6608,19 +6942,21 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFieldset.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageFocus.bas",
         "B4XPageNavScrollDock.bas",
         "B4XPageSelect.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySheetModal": {
       "source-class": "B4XDaisySheetModal",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "c2974fe3a0210ff97fb68b0954148266bba950f31ccba5f5598785e7d1dc7139",
+      "library-version": "0.98",
+      "checksum": "2d3c94cb72bbc77b9423743e37f0d9c2eb7846a0a833bbf428421de816e7ac23",
       "member_checksums": {
         "#Event": "e2b91f5e775fb586a9a561649dc61549190ccc107868d83dfc59e570b514a74f",
         "#DesignerProperty": "13116ab4fa7994c83e6927de67ab3f47d043640f36a461c6c79ea630d828d260",
@@ -6633,6 +6969,7 @@
         "Public Sub getScrollPanel As B4XView": "8962d81b9abe188a21a2a1a4d7fde33928d56651caa4c2f13c05dc7a284dc87f",
         "Public Sub getScrollView As B4XView": "fcf54242931306bb1acc1ef58e16a9314f9bfaa991f9bf3092bfd42e4a73a1b5",
         "Public Sub getContentBox As B4XView": "fb5bdc57521c4d9151ee93d2c0b8b6454c9a6cd98f3f796d0dfd49fdf59b5323",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getScrollOffset As Int": "0612ff621398711cd4d0e65a6371bccbb55275e9490222a6de38ae722cbd76b0",
         "Public Sub setScrollOffset": "ee934f8347b1f9477963bee92584ca22665fa2b98b14dd144e95aed44c324b5a",
@@ -6725,13 +7062,13 @@
         "B4XPagePicker.bas",
         "B4XPageSheetModal.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyShineButton": {
       "source-class": "B4XDaisyShineButton",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "1b9f78472e74895e33234137227a2aaeaf27ac51ad7b4476bff66267638079dd",
+      "library-version": "0.98",
+      "checksum": "c764da23248912ff3216c8ac5c6cd3ac4cd44ae1c0dc04b2c971fce8a798a1d8",
       "member_checksums": {
         "#Event": "efd75b23caefd22eb32543637812ec31065295a774d9bcc825af57c16000b323",
         "#DesignerProperty": "bcb7267f281a58bb23daa4752796303548befbff8e1ead4259d2310579d69354",
@@ -6781,6 +7118,10 @@
         "Public Sub getShineDistanceMultiple As Float": "c1826a16b24c4df3575f6aee1a2c26c5b2be02f5f8bed322d10efa6ad3fc548c",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -6800,15 +7141,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageShineButton.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySignature": {
       "source-class": "B4XDaisySignature",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "5fce810e37d2a0c30f7b63f35ff32cd901afe3048a5d4e4f6c21f72e2d36b7d0",
+      "library-version": "0.98",
+      "checksum": "6053ff75e25abafd78a601a7eb186a15b97f56730c5f480083859cb7e34fcb13",
       "member_checksums": {
         "#Event": "a2d20311acda2a4b32693585999d9232eee8fd56c0511a6a25aac21250f54373",
         "#DesignerProperty": "a6b781eb4e43e580c79933605d3502e1999bf35623fe080fd8b5b0504d1e384f",
@@ -6816,6 +7158,7 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -6933,13 +7276,13 @@
       "demos": [
         "B4XPageSignaturePad.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySignaturePad": {
       "source-class": "B4XDaisySignaturePad",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a09764e9497ed5b594fa315dd2570ca62ceb331b7b354794a0ee331ea55b3ec9",
+      "library-version": "0.98",
+      "checksum": "08557a58013a4418762ef1f8950fac2aa9c68151f174b87f7a2d0e26162e0e93",
       "member_checksums": {
         "#Event": "a2d20311acda2a4b32693585999d9232eee8fd56c0511a6a25aac21250f54373",
         "#DesignerProperty": "1927b66798b2a5a14c575c4ea1577599d6febec9d47bb8e2525b32d8ff089f8a",
@@ -6965,6 +7308,7 @@
         "Public Sub getPenColor As Int": "1a46f1ec8a7d7a49f14d45ebe573cf29bc3b54e985a237558bb936fe8495deed",
         "Public Sub setBackgroundColor": "e5b2a2da6e451b56bc9c63af1904e0ed4edbfa0b4214875feaefa2fff178c376",
         "Public Sub getBackgroundColor As Int": "b2beaeb46b70566604ae0dd943ad853996786e80ed7cc9e7c330b1fd7634a7a4",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub GetComputedWidth As Int": "01a11e865504d50df5e8853c8f4f5fd4597e2471ab5331a87e92b281f6dea1f8",
@@ -7019,15 +7363,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageSignaturePad.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyStack": {
       "source-class": "B4XDaisyStack",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "05cdc583b04f71d2d76ddd14ed64f3ff788d2afd242fd0c927e46e20c313e89a",
+      "library-version": "0.98",
+      "checksum": "cb1fb0db208600958fb4cc57a4efaad48ee055cdf2daba228aec373d017d454d",
       "member_checksums": {
         "#DesignerProperty": "8702ead28599ea98c006c14a382b13367e589fc48930866d3d1f33bb380323c6",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -7035,6 +7380,7 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
         "Public Sub AddLayer": "5ac74c652af9843fed5c4a2ac2b536395d76c85846ce3a58bfeb7636bb01944c",
@@ -7092,15 +7438,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageStack.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyStat": {
       "source-class": "B4XDaisyStat",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "93a017ec3373a54160a28bb31fe883e59bf81971d41e3bea89202c72ef0af9b4",
+      "library-version": "0.98",
+      "checksum": "06ca95a0b8725cb645066251abbf83e73e13a25ada7245301d03dd583627e9c4",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "d8e2501b5bde6ed0ba9a57b4dae81d59fa449448fceed2f7e9fa83b3da86ce76",
@@ -7110,7 +7457,7 @@
         "Public Sub getContentHeight As Int": "60cd8020a3c935f6294c4969c3421b8cdf093327c297ad5421dedd1f739d77f4",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
-        "Public Sub AddItem": "bb514fd9a030e1f893c380f6ccdd5818889cfe4dec513d36174127336ed533ce",
+        "Public Sub AddItem": "038f6b0d2d7ab0bd70facaf496bd6a62481cdd40887703b0c0a27413c8c4446f",
         "Public Sub AddItem1": "3f435ff3d22b7867517e46326089f3e355c46b8ea28dc973c4b346ab385485ef",
         "Public Sub AddItem2": "c86097df9bb0be9b15fc3344a649e2731b4a7acfe3e8d6b458be73623fdef5d1",
         "Public Sub StartAnimation": "73774e1e1c6fb58560bd3df24f7c2fbc6fd3e57e3b05f2ade6049d14abd04154",
@@ -7147,6 +7494,7 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -7155,16 +7503,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyStatItem": {
       "source-class": "B4XDaisyStatItem",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "4d17de56e8d710c525767351c990a8f6313840da89e641906727f7f4d8e6977a",
+      "library-version": "0.98",
+      "checksum": "93fb40426c7d2ccc37e4c85afc9bcfeefad1aca31a0945d15c0ccc3281b07494",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "02d0e6143ef50b9abaa5c0917f17e46bdfab1c5881a1982583168bf61f042a6a",
@@ -7251,6 +7600,7 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -7262,13 +7612,13 @@
         "B4XPageDrawerRail.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyStatus": {
       "source-class": "B4XDaisyStatus",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "64f441f200a9f4ac1525d30e95eb088d7032c824627556a2f9eed7a884474de4",
+      "library-version": "0.98",
+      "checksum": "391829607cdaa96acc895454d1cf365a9c991eeeb96b50b89bc06b9f2dd1f94b",
       "member_checksums": {
         "#DesignerProperty": "e7f8779b070c5ba103e53c9efc83d708ba60170685b2cf266dfa05d0d277d96b",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -7277,6 +7627,7 @@
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub CenterInParent": "16a4f620948909b99ea6ba0d134dd4b21568767a4daec3aef88c8345f324d42f",
@@ -7324,20 +7675,22 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageStatus.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySteps": {
       "source-class": "B4XDaisySteps",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "9d6d95c577a431d07148a335c32e100689ebe28af35bf58dfe6b8e016aeeadc1",
+      "library-version": "0.98",
+      "checksum": "b518556625830d6e2fb7b854b442a31ea474255ae00ff97137edb7c504396cc4",
       "member_checksums": {
         "#Event": "590533ae5f4be7db87034ba0968ddbd6bcecc19cf6b016b16ee605dec839a5fd",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddStep": "303a1d2c6e7e9489949d6931579a26900a5fe43430eaabbe8f32b54c5c92cc0f",
@@ -7378,6 +7731,8 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -7393,15 +7748,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageSteps.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySvgIcon": {
       "source-class": "B4XDaisySvgIcon",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "65a53eec5b5e13a071f4db6ccee0e18c21dd317534ce59a5cc7e6c5506087005",
+      "library-version": "0.98",
+      "checksum": "52097d05e948facdea8c334b09d2d3ee04b37b0848b8f771b6cc747754d04235",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "9f275c23ee0607c066493de7c8fa999faa524dd8a06cc34a9c74ee1020e62ec9",
@@ -7411,6 +7767,10 @@
         "Public Sub Base_Resize": "c9c447e1965bc9717f1ca402333121db6fd3181ff4d7cda831cc19b3f7e40bbf",
         "Public Sub ResizeToParent": "77a8227eaece5a4c37b81d6bf1e8ea9427e57f82607b43a6e6c77775ec0bef2e",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetActualHeight As Int": "834ed5e38b25784977e6ae17d193e239a1d3e93b46c9d1c5f15cb8be45c1a6ee",
         "Public Sub GetActualWidth As Int": "4330bfa68e1f37176c40686788b41fd2dfe480a38e507448d04ac3d8ca0539c8",
@@ -7472,18 +7832,19 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDropdown.bas",
         "B4XPageIndicator.bas",
         "B4XPageNavbar.bas",
         "B4XPageSvgIcon.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySwap": {
       "source-class": "B4XDaisySwap",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "ad25e9b70280787fdfd180d5de1efc825c5c361e1c489a0ea22f17a1f0c1e278",
+      "library-version": "0.98",
+      "checksum": "cc99ab5fc7346da8b813e35e9c13e03389e38b6d6213e46062d10aab4615a17b",
       "member_checksums": {
         "#Event": "ccb39515db146370e30cc166216301dcd8e61562e395151f05671ea60c775138",
         "#DesignerProperty": "e96e17f6e163c1174f5da5c9d15a89c70f1dcb71c710caaff4e46077f2f3630d",
@@ -7492,6 +7853,7 @@
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Toggle": "9213643599dce0e4405e396ee369ee5fc965817d56b6e4c6d972a38be79c4e1d",
@@ -7556,15 +7918,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageSwap.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySweetAlert": {
       "source-class": "B4XDaisySweetAlert",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "006a040805f8ba0c8e33af980f86bc3271ba33403b18f42a7a3dd27707a854c4",
+      "library-version": "0.98",
+      "checksum": "f2c5a3838b0fc5e34ecba9ed1357e7a87875f209f901714103b5b8ff8edf24ba",
       "member_checksums": {
         "#Event": "c4ed1a3f77fe997d53a2bb24d5688a6a0e07055f39446ab7d93e5c190a081a52",
         "#DesignerProperty": "d7ea9693219126c2da43a0f9548f259f9bd0d3e2e9313045c0016027d7ff02b8",
@@ -7685,13 +8048,13 @@
         "B4XPageSweetAlert.bas",
         "B4XPageSweetAlertInputs.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisySweetAlertIcon": {
       "source-class": "B4XDaisySweetAlertIcon",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "4c99a835427b21d5f9afd5a2f086555c13fbc132e1a05998e3e5210a27ff7e2c",
+      "library-version": "0.98",
+      "checksum": "39219bb2e354e74d2a0bdbd154f6956325d576cc07d94d985fe9d616c20f5749",
       "member_checksums": {
         "#DesignerProperty": "168ee14f0bfb2791fe8393263ef62c4f3baef360bdc5990dd08f667ef33b51f1",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -7720,27 +8083,34 @@
         "Public Sub SendToBack": "debd923b7823c8e5b42a15c4ff52c80a4f390c64c95c99885e66fa085593284a",
         "Public Sub setVisible": "6d6a1bef28bf12ef180036694862c57873e3cd4c6b3030413731b94610170fa3",
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
+        "Public Sub Reflow": "38809d64ba583b9f70ee5117fb9f8e7cf9ae6b8ee5394cb41e6291df7a6caa4b",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d"
       },
       "api-verification-status": "extracted_from_library_source",
       "property-verification-status": "extracted_from_library_source",
       "event-verification-status": "extracted_from_library_source",
       "styling-verification-status": "not_checked",
-      "demo-evidence-status": "none_found",
-      "demos": [],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "demo-evidence-status": "class_name_text_reference",
+      "demos": [
+        "B4XPageDeclarativeDemo.bas"
+      ],
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyTab": {
       "source-class": "B4XDaisyTab",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a3c19e330300fd5d2e3d761b45f92d239444699158cef185104d4618c2839d13",
+      "library-version": "0.98",
+      "checksum": "5822ba2051323c256813ef098af26161f3cde5a86eb710ca4120646f520859a8",
       "member_checksums": {
         "#Event": "058bdcda83773c0472db3d1cf7c8c6511f439d3434f8d3cf1ad1ce9eef4dd02d",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddTab": "b62c69047b15bce68e92aed27ca5d760283f232d6e2df149ccdf20f43dfdd225",
@@ -7757,6 +8127,8 @@
         "Public Sub ClearTabs": "8ce573ce2e224a7ec710314c3f031f7996f847e5e702c3b93747637a8f068168",
         "Public Sub getTabCount As Int": "7fabf36342b79d25e372a59a70bcbede269b2f529002dcb4cac574fdf73d8fe1",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub getPreferredWidth As Int": "c12de49afcf5cd031b9851090defb12ddd32a9053ccdc2099fd8504820aa4ac5",
         "Public Sub setActiveIndex": "6954c60cd9102f5bf3ba3379598f39310ac640dbebebfdaadda6d1aac348ce8a",
         "Public Sub getActiveIndex As Int": "b4b88ff1b64fdb824223bb56411c3437bcec18956b03a49cee67cef5db470e07",
         "Public Sub setStyle": "c5dc02ca8edb941b80935b9d67660088f548d52e1ae05314f9a897d1ee0cf44d",
@@ -7800,15 +8172,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageTab.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyTagSphere": {
       "source-class": "B4XDaisyTagSphere",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "a0efbabbd8ff5b9ca75a9c98e8e5d7e6cb6f29ae38d1cf8b1030f18250223a25",
+      "library-version": "0.98",
+      "checksum": "b67549e5bdf95c929e8ea686ae513bef11b470125732fdbda7a89ace6212760d",
       "member_checksums": {
         "#Event": "f532d76d4ad1b9f064ccf9b2c8c1e5851ff7acf93f6684a869f8247d5fd12b3e",
         "#DesignerProperty": "0d8456ce14373b4d0fce6b98f53f5ac2ab669dcf6237ce7772649e4173d08eda",
@@ -7857,6 +8230,7 @@
         "Public Sub clearTags": "8535c87bc1b1accc0f85f15d931e603be5a8ec5a863e0d69c9150269c73963ff",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub Redraw": "37e94224897de2686ac300db745ff593a7177003950ca00527745e5718f8c152",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
         "Public Sub setLeft": "a7f2b7c1faff4248267735e51555e8cf0cf61a7132c69337ab648dc4afb912cd",
@@ -7876,15 +8250,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyText": {
       "source-class": "B4XDaisyText",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "505c18ae2ba8e2d0086a5f2297ed1b45a6236231a50a7cf3cf481f0ed7ee4d2c",
+      "library-version": "0.98",
+      "checksum": "5db6f9fa5eb03b55d45997fcd72237412a8c970253a2c1e389cde70d356bb32e",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "89c4d847e0a800d4feb94f708a523cd9477213b48217e2d89a491e3392dd0c31",
@@ -7899,6 +8274,7 @@
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub setText": "35c2211f0b974e7e5ccf1a493c5ddd7d1c59cdfd6acef82aa6661c1a3d6a30f0",
@@ -8010,9 +8386,13 @@
         "B4XPageCheckboxGroup.bas",
         "B4XPageCollapse.bas",
         "B4XPageCountdown.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDiff.bas",
         "B4XPageDock.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDockActivity.bas",
+        "B4XPageDrawerDockHome.bas",
+        "B4XPageDrawerDockSettings.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDropdown.bas",
@@ -8020,6 +8400,7 @@
         "B4XPageFieldset.bas",
         "B4XPageFileInput.bas",
         "B4XPageFilter.bas",
+        "B4XPageFlexLayoutDemo.bas",
         "B4XPageHero.bas",
         "B4XPageHover3d.bas",
         "B4XPageIconButton.bas",
@@ -8062,13 +8443,13 @@
         "B4XPageTooltip.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyTextRotate": {
       "source-class": "B4XDaisyTextRotate",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "5bc45aac00441a184d56fd12b10dda46db2502c472490feaf53faec97bd294df",
+      "library-version": "0.98",
+      "checksum": "26963b534d9c5e6c84b53dfcddd1eaa6d9c9e36c6cc1125175830f5373297150",
       "member_checksums": {
         "#DesignerProperty": "e18f6087c91d4750e52000251dbe1b84607b270b04959b7693cb893963097aa2",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -8088,8 +8469,11 @@
         "Public Sub getVariant As String": "53c93305f44b3e4b5ec7da0845ca4b1b8283510f651d370d3668a7cce0dd6af7",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
+        "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
+        "Public Sub Reflow": "ac085add27cdcd4f777673cbb1f4a97f92c33ec3932afe65cfb77bfe9bfef18f",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
         "Public Sub SetLayoutAnimated": "898e332bf231aa29b2583e4ed6731d08cf072029692011eb993fd0d4a260f775",
@@ -8112,15 +8496,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageTextRotate.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyTimeline": {
       "source-class": "B4XDaisyTimeline",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "d038a6744c0d04bfc52f629e1b1342886abee0e6e86a1871c1f8ed41a33a0414",
+      "library-version": "0.98",
+      "checksum": "186462b5fee45340f92a9ab549a120a15296c93393c50f27d69606475756a929",
       "member_checksums": {
         "#Event": "ec918c40af54a0ebaf2dc2fc5dd88f0f20bd00dc9c4fc80cd98d1945265e69c3",
         "#DesignerProperty": "f79e572d937b11dedf9575bcc3ca6456f77dde4f477968c4fc16cb5b128f4b51",
@@ -8163,6 +8548,7 @@
         "Public Sub getVisible As Boolean": "7ee1f80401e5dd5f72bb76cead4ad666977adfac8588afa3f3cbdd96ae4c638e",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub GetContentHeight As Int": "1f8983d1372c5f6948b5edb6a28059e8d9481c53bcdc7e01ff59729685ebf39f",
@@ -8186,14 +8572,15 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageTimeline.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyToast": {
       "source-class": "B4XDaisyToast",
       "source-commit": "unknown",
-      "library-version": "0.96",
+      "library-version": "0.98",
       "checksum": "ed5c9fc8158499662051f1107afcd15a98919d277fce8347b2fb8a3ac3f9d913",
       "member_checksums": {
         "#Event": "6fc5ff734852cedce49e295b33996ad0cbad6062e22c3ae9f86de0274cd08e50",
@@ -8252,13 +8639,13 @@
         "B4XPageTagSphere.bas",
         "B4XPageToast.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyToggle": {
       "source-class": "B4XDaisyToggle",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "d645fbc495a27051a506b480590ceec117805abbd70c0a369dff3522cc2169ed",
+      "library-version": "0.98",
+      "checksum": "811d9b6e24150eb671e66ee9c5c1cd03ca05dd63019d740490c4dedd2ccd9d34",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "08ce49b554e205334252ac28cf8d488677c4ff95f9b8f24ea02b61bf452fd08a",
@@ -8312,6 +8699,7 @@
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub getComputedHeight As Int": "e8fa17304c41018f860b2c41d6bac1a7b6b4da74acd37e25af794859f391babb",
         "Public Sub RequestFocus": "c3f720e320e92f682ebfd79bbcc7f6ab05e46092300f86c1e2ef075a4474d2f3",
@@ -8339,6 +8727,7 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageEnjoyHint.bas",
         "B4XPageFocus.bas",
@@ -8347,13 +8736,13 @@
         "B4XPageTagSphere.bas",
         "B4XPageToggle.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyToggleGroup": {
       "source-class": "B4XDaisyToggleGroup",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "bc6b4669b010027554e6e4e12cdfdab1d8b31949a6a555588fe6a86463ad9cb3",
+      "library-version": "0.98",
+      "checksum": "adf87b46275cdddacd23bf11b4de8ca7a9ead5ae77727e23e34dfac6d16ececc",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
@@ -8362,6 +8751,7 @@
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub AddToParentAt": "b2158ceef605e0358ee75ce317c69aed158e45ec4daac67f6df78845b9a7c256",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub IsReady As Boolean": "7a4f037659c0803176a65c811fa0946b3b986d712eaf497c27eb47db34531eb8",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -8461,15 +8851,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageToggleGroup.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyTooltip": {
       "source-class": "B4XDaisyTooltip",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "b7f959bfe70557dae69c82105b8113ae5de4698332ce285b70e086691f2136ac",
+      "library-version": "0.98",
+      "checksum": "46ddfb9aa045c45b84bbfefdf4644f0601d030c54ec09460ca85398e99e2dcc1",
       "member_checksums": {
         "#Event": "d8c080b2443d64e0a056b7d166726671ad72aeba181ae60e151bcbab6fff58f9",
         "#DesignerProperty": "389159d7d3fea0973ead61fd4492722aea28ecf14a0676ccf9ed04a4dd83691d",
@@ -8501,6 +8892,7 @@
         "Public Sub SetCustomContent": "7437297b8c6a8a6cf0aa6154ffb5b84800e4b1e98195d7dbf30e4c9af252faed",
         "Public Sub BringToFront": "92747712c4c1c6459bb240dcb3f39fcb1a79f10ef1044f9e0316437a255d6492",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetActualHeight As Int": "834ed5e38b25784977e6ae17d193e239a1d3e93b46c9d1c5f15cb8be45c1a6ee",
         "Public Sub GetActualWidth As Int": "4330bfa68e1f37176c40686788b41fd2dfe480a38e507448d04ac3d8ca0539c8",
@@ -8530,13 +8922,13 @@
       "demos": [
         "B4XPageTooltip.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyVariants": {
       "source-class": "B4XDaisyVariants",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "2e447e6bcbd4e73e8119a9a7b1b4e681b7b89584a568a7fa688daafbae4f15d6",
+      "library-version": "0.98",
+      "checksum": "9f59048f0755c7bc3d0dd86751df1128c35eb7ea7cef8684574175238a0ae6dd",
       "member_checksums": {
         "Public Sub HSLToInt": "8df32673bfc26f650bf488da517e3d822f3baa9182d74a26c0ca110f8bd22f29",
         "Public Sub SetTextOrCSBuilderToLabel": "3e98d2a40bb9372108e3c3c8869c6564b7d1dec2dafa81b42dcace5a9cba52d2",
@@ -8712,9 +9104,11 @@
         "B4XPageCard.bas",
         "B4XPageChat.bas",
         "B4XPageColorWheel.bas",
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageDivider.bas",
         "B4XPageDock.bas",
         "B4XPageDrawer.bas",
+        "B4XPageDrawerDock.bas",
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas",
         "B4XPageDropdown.bas",
@@ -8738,13 +9132,13 @@
         "B4XPageTagSphere.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     },
     "B4XDaisyWindow": {
       "source-class": "B4XDaisyWindow",
       "source-commit": "unknown",
-      "library-version": "0.96",
-      "checksum": "81f4db81377914ea2c7e4f2faf8956ee8ab48e2398f6897960b69bbfefcfe303",
+      "library-version": "0.98",
+      "checksum": "677e0062f06cd0a683c15464bd6fab8fb6db242eff8f1b3952df708499243799",
       "member_checksums": {
         "#DesignerProperty": "9ebf506974a92178d59afa8b679a374768b4505edc6e72aa0d0ad46edc6f706f",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
@@ -8763,6 +9157,7 @@
         "Public Sub ClearHeader": "3e7cc396e966dd0abbade7ab7b72415856fd0604bb798e18d00e574940418eac",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
+        "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
         "Public Sub RemoveViewFromParent": "a87320b341ad7fb028fd5db21e775f550facf35787a1aefb09881fa831dd1ecf",
@@ -8810,9 +9205,10 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "class_name_text_reference",
       "demos": [
+        "B4XPageDeclarativeDemo.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-10-07 01:17 UTC"
+      "generated-at": "2026-12-02 13:37 UTC"
     }
   }
 }

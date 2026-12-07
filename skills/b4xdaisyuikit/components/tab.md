@@ -6,7 +6,7 @@ DaisyUI `Tab` component for B4X (B4A Android).
 - **Class**: `B4XDaisyTab`
 - **Lifecycle Type**: `Non-standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyTab.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyTab.bas)
-- **Demo Reference**: B4XPageTab.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageTab.bas
 - **Web DaisyUI Mapping**: `.tab` → `B4XDaisyTab`
 
 ## DaisyUI Web Class Translation
@@ -102,6 +102,7 @@ y = AddDescription(contentLeft, y, maxW, "Default tab style with no special styl
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `AddTab(Text As String)`
@@ -118,6 +119,8 @@ y = AddDescription(contentLeft, y, maxW, "Default tab style with no special styl
 - `ClearTabs`
 - `getTabCount As Int`
 - `GetComputedHeight As Int`
+- `getPreferredHeight As Int`
+- `getPreferredWidth As Int`
 - `setActiveIndex(Value As Int)`
 - `getActiveIndex As Int`
 - `setStyle(Value As String)`

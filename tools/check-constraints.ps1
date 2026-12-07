@@ -174,8 +174,14 @@ if (Test-Path $parityPath) {
 # ----------------------------------------------------------------------------
 $validatorScript = Join-Path $Root "tools\validate-skills.ps1"
 if (Test-Path $validatorScript) {
-    $valOutput = & powershell -NoProfile -ExecutionPolicy Bypass -File $validatorScript 2>&1
+    $valOutput = & powershell -NoProfile -ExecutionPolicy Bypass -File $validatorScript -RepoRoot $Root 2>&1
     $valCode = $LASTEXITCODE
+    foreach ($vline in $valOutput) {
+        $vstr = [string]$vline
+        if ($vstr -match '^WARN:\s*(.+)$') {
+            Add-Warn ("validate-skills: " + $Matches[1])
+        }
+    }
     if ($valCode -ne 0) {
         Add-Fail "validate-skills.ps1 failed with exit code $valCode"
     } else {
@@ -183,6 +189,26 @@ if (Test-Path $validatorScript) {
     }
 } else {
     Add-Warn "validate-skills.ps1 not found in tools/"
+}
+
+$discoveryScript = Join-Path $Root "tools\check-discovery.ps1"
+if (Test-Path $discoveryScript) {
+    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $discoveryScript 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        Add-Fail "check-discovery.ps1 failed with exit code $LASTEXITCODE"
+    } else {
+        Add-Pass "check-discovery.ps1 passed with 0 errors"
+    }
+}
+
+$driftScript = Join-Path $Root "tools\check-recipe-drift.ps1"
+if (Test-Path $driftScript) {
+    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $driftScript 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        Add-Fail "check-recipe-drift.ps1 failed with exit code $LASTEXITCODE"
+    } else {
+        Add-Pass "check-recipe-drift.ps1 passed with 0 unknown tokens"
+    }
 }
 
 # ----------------------------------------------------------------------------
@@ -215,6 +241,8 @@ if ($Json) {
     Write-Host ""
     if ($isPass) {
         Write-Host "RESULT: ALL CONSTRAINTS SATISFIED" -ForegroundColor Green
+    } elseif ($failures.Count -eq 0 -and $Strict) {
+        Write-Host "RESULT: CONSTRAINTS FAILED (-Strict mode: $($warnings.Count) warning(s))" -ForegroundColor Red
     } else {
         Write-Host "RESULT: CONSTRAINTS FAILED ($($failures.Count) failure(s))" -ForegroundColor Red
     }

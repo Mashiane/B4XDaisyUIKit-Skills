@@ -78,6 +78,7 @@ colTitle.Text = "Click to toggle content"
 - `getHeight As Int`
 - `BringToFront`
 - `SendToBack`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

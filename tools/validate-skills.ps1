@@ -102,7 +102,7 @@ if ($truthHits -gt 1) { Warn("truth block duplicated in $truthHits SKILL.md file
 # snapshots are data-dense and have explicit ceilings; other files retain the
 # 400 KB advisory limit.
 foreach ($f in (Get-ChildItem -LiteralPath (Join-Path $RepoRoot 'skills') -Recurse -File)) {
-  $isComponentTruth = $f.FullName -match '[\\/]references[\\/]component-(api|events|properties|provenance)\.json$'
+  $isComponentTruth = $f.FullName -match '[\\/]references[\\/](?:component-(?:api|events|properties|provenance)\.json|api-cheat-sheet\.md)$'
   $isCorpusSnapshot = $f.FullName -match '[\\/]sd5-book-to-skill[\\/]work[\\/]components(?:\.prev|\.v\d+)?\.json$'
   $limit = if ($isComponentTruth) { 1MB } elseif ($isCorpusSnapshot) { 4MB } else { 400KB }
   if ($f.Length -gt $limit) { Warn("oversize file ($([math]::Round($f.Length/1KB)) KB; limit $([math]::Round($limit/1KB)) KB): $($f.FullName.Replace($RepoRoot,''))") }

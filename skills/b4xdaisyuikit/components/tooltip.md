@@ -123,6 +123,7 @@ Dim btnInfo As B4XDaisyButton = CreateButton("Show Info Tooltip", "v_info")
 - `SetCustomContent(CustomView As B4XView)`
 - `BringToFront`
 - `GetComputedHeight As Int`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `GetActualHeight As Int`
 - `GetActualWidth As Int`

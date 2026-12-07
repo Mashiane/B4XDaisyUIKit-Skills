@@ -154,6 +154,7 @@ currentY = currentY + stats1.ContentHeight + gap
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
 ## 7. Public Fields

@@ -6,7 +6,7 @@ DaisyUI `List` component for B4X (B4A Android).
 - **Class**: `B4XDaisyList`
 - **Lifecycle Type**: `Standard`
 - **Library Source** *(read-only reference — never add to user project)*: [`B4XDaisyList.bas`](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI/blob/main/B4XDaisyUIKit/B4XDaisyList.bas)
-- **Demo Reference**: B4XPageList.bas, B4XPageList1K.bas
+- **Demo Reference**: B4XPageDeclarativeDemo.bas, B4XPageList.bas, B4XPageList1K.bas
 - **Web DaisyUI Mapping**: `.list` → `B4XDaisyList`
 
 ## DaisyUI Web Class Translation
@@ -116,6 +116,8 @@ End Sub
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `ResizeToFitContent`
+- `getPreferredHeight As Int`
+- `Reflow(AvailableWidth As Int) As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `RegisterTemplate(TemplateName As String, Callback As Object, EventName As String)`
 - `AddRowDataWithTemplate(Data As Map, TemplateName As String) As Int`
@@ -178,6 +180,7 @@ End Sub
 - `setAutoHeight(Value As Boolean)`
 - `getAutoHeight As Boolean`
 - `RemoveViewFromParent`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `Release`
 - `GetCurrentRowPanel As B4XView`

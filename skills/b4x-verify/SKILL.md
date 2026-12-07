@@ -1,4 +1,4 @@
-﻿---
+---
 name: b4x-verify
 description: Use when validating a generated B4XDaisyUIKit user interface app before build (conformance / compile-readiness / static layout gate), inspecting or navigating a built app on an Android device, OR when running a post-build visual UX review of rendered screens against supplied screenshot references, approved visual direction, Nielsen heuristics, Material Design, and WCAG 2.2 AA.
 metadata:
@@ -6,79 +6,35 @@ metadata:
   triggers: verify app, conformance check, invented api, module wiring, NumberOfModules, before build, before install, gate, coverage, user interface, development, user experience, tailwindcss, native, android, ux review, ui review, screenshot review, visual review, mobile ux review, accessibility audit, post-build review, IME form handling, keyboard form navigation, hardware Tab order, ADB UI hierarchy, UI tree, find Android element, wait for element, device navigation, navigation evidence
 ---
 
-
 See [truth-and-accuracy.md](../b4xdaisyuikit/references/truth-and-accuracy.md) — applies to every response.
-
----
 
 # B4X Verify
 
-The gate between composition and build. Catches the two failure modes that
-silently break a generated B4XDaisyUIKit app: invented component APIs, and
-unwired page modules. Operates in synergy with the core B4X compile checklist and syntax rules established by prerequisite **[Jerryk133/b4x-skill](https://github.com/Jerryk133/b4x-skill)**.
+The gate between composition and build. Catches invented component APIs, unwired page modules, IME form regressions, and post-build UX defects. Operates alongside prerequisite **[Jerryk133/b4x-skill](https://github.com/Jerryk133/b4x-skill)**.
 
 ## Full Pipeline (shift-left)
 
 ```text
-G0 contract       ->  verify-contract.ps1 (schema gate; build-manifest.ps1
-                      regenerates application-manifest.json)  ->
-Stage 5 generate  ->  pre-scan.ps1  ->  verify-conformance.ps1  ->
-  verify-ime-forms.ps1 -Phase Static  ->
-  ./install.ps1  (auto-runs build-watch.ps1 after launch)  ->
-  ui-inspect.ps1 / navigate.ps1 (optional device interaction)  ->
-  capture-screens.ps1  ->  verify-ime-forms.ps1 -Phase Runtime  ->
-  ux-review.md (consumes BUILD-WATCH + IME reports)
+G0 contract -> verify-contract.ps1 (build-manifest.ps1 regenerates application-manifest.json)
+  -> Stage 5 generate -> pre-scan.ps1 -> verify-conformance.ps1 -> verify-ime-forms.ps1 -Phase Static
+  -> ./install.ps1 (auto-runs build-watch.ps1) -> ui-inspect.ps1 / navigate.ps1 (optional)
+  -> capture-screens.ps1 -> verify-ime-forms.ps1 -Phase Runtime -> ux-review.md
 ```
 
-- **verify-contract.ps1** (this skill): G0 contract-schema gate
-  (docs/contracts/CONTRACT-SCHEMA.md §6). Validates `contract/*.md` +
-  `.agent` state mechanically before any generation: sections, defined IDs,
-  OPEN dependencies, critical REQ→TEST, screen parentage, provenance.
-  Exit 1 = do not generate.
-- **build-manifest.ps1** (this skill): regenerates
-  `application-manifest.json` (+ timestamped prior) from `contract/`,
-  source modules, and `component-provenance.json`
-  (docs/architecture/MANIFEST-GENERATOR.md). Never hand-edit the manifest.
-- **pre-scan.ps1** (this skill): fast negative-knowledge grep. Catches the bans
-  the conformance gate does not (web tech, Flex/Grid, Parent.AddView, broken
-  validator, documented-only misuse). Advisory + hard-fail on clear bans. Run
-  before verify-conformance.ps1 so the gate confirms rather than discovers.
-- **verify-conformance.ps1** (this skill): authoritative pre-build gate
-  (conformance, documented-only, compile-readiness, static layout). Exit 1 = do
-  not build.
-- **verify-ime-forms.ps1** (this skill): form-specific gate. `-Phase Static`
-  blocks builds when a `B4XDaisyInput` form lacks a declared focus-order
-  contract, explicit IME action/Enter mapping, focus/IME handlers, or the
-  Activity-level resize and event dispatch. `-Phase Runtime` blocks release
-  readiness until IME actions, viewport behavior, hardware Tab (or a justified
-  out-of-scope result), and TalkBack have device evidence.
-- **build-watch.ps1** (b4x-project-bootstrap skill, auto-run by install.ps1):
-  build-stage runtime gate. Evidences the UX-review items a screenshot cannot
-  prove (crash/ClassNotFound, touch-target dp, TalkBack labels, startup time,
-  jank). Writes `ux-review/BUILD-WATCH-<YYYYMMDD>.md`.
-- **capture-screens.ps1** + **ux-review.md** (this skill): post-build visual
-  review. When source screenshots are supplied, compares each rendered screen
-  with its corresponding reference. Reads the BUILD-WATCH report and marks its
-  verified items as **Verified at build** instead of Verification Required.
+- **verify-contract.ps1**: G0 contract-schema gate (`docs/contracts/CONTRACT-SCHEMA.md` §6). Exit 1 = do not generate.
+- **build-manifest.ps1**: regenerates `application-manifest.json` (+ timestamped prior) from `contract/`, modules, and `component-provenance.json`. Never hand-edit.
+- **pre-scan.ps1**: fast negative-knowledge grep (web tech, WebView, Flex/Grid, `Parent.AddView`, direct sizing, broken validator, documented-only misuse). Run before `verify-conformance.ps1`.
+- **verify-conformance.ps1**: authoritative pre-build gate (conformance, API members, documented-only approval, compile-readiness, static layout). Exit 1 = do not build.
+- **verify-ime-forms.ps1**: blocks builds (`-Phase Static`) when `B4XDaisyInput` forms lack focus-order contracts, IME/Enter handlers, or Activity resize dispatch; blocks release (`-Phase Runtime`) without device evidence.
+- **build-watch.ps1** (`b4x-project-bootstrap`, auto-run by `install.ps1`): checks crash/ANR/`ClassNotFound`/`ResourceNotFound`, touch targets < 48dp, TalkBack labels, startup time, and jank; writes `ux-review/BUILD-WATCH-<YYYYMMDD>.md`.
+- **capture-screens.ps1** + **ux-review.md**: captures device PNGs and runs post-build visual review, marking `BUILD-WATCH` items **Verified at build**.
 
-## When to Use
+## When to Use / NOT to Use
 
-- After composing app pages with the `b4xdaisyuikit` skill, before
-  `./install.ps1`.
-- A page compiles standalone but the build omits it (module not wired).
-- Suspecting a referenced component method/property does not actually exist.
-- Inspecting a built app's Android UI hierarchy or running a guarded device navigation plan with evidence.
-- Final check before declaring a generated app done.
-
-## When NOT to Use
-
-- Composing pages (use `b4xdaisyuikit`).
-- Scaffolding the shell (use `b4x-project-bootstrap`).
-- The library source itself (immutable; out of scope).
+- **Use:** after composing pages with `b4xdaisyuikit` (before `./install.ps1`), when a page is omitted from build, when inspecting/navigating an Android UI tree, or for post-build UX review.
+- **Do NOT use:** to compose pages (use `b4xdaisyuikit`), scaffold the shell (use `b4x-project-bootstrap`), or edit library source (`B4A/B4XDaisy*.bas` is immutable).
 
 ## The Quality Inspector Gate (Five Checks)
-
-Run the checker from the app folder:
 
 ```powershell
 pwsh -File <skill>/references/verify-conformance.ps1 -AppFolder C:\b4a\workspace\<AppName>
@@ -86,251 +42,87 @@ pwsh -File <skill>/references/verify-conformance.ps1 -AppFolder C:\b4a\workspace
 
 Exit 0 = pass, 1 = fail.
 
-1. **Component conformance.** Every `B4XDaisy*` type referenced in the app's `.bas` files must exist in `component-manifest.md`. Catches invented APIs and misspelled component names.
-
-2. **API-member conformance.** Every member called on a declared B4XDaisy component variable must exist in the generated API corpus.
-
-3. **Documented-only.** Flags use of components marked `Documented-only` (per manifest rule: requires explicit user approval before introducing).
-
-4. **Compile-readiness.** Catches `.b4a` project file and module wiring defects before invoking `B4ABuilder`:
-   - Every `ModuleN=<Name>` has a matching `<Name>.bas` file; `NumberOfModules` matches the count; `B4XMainPage` is present.
-   - One `FileGroupN=Default Group` per `FileN`, and `NumberOfFiles` matches.
-   - Every `FileN` exists in `Files\`.
-   - `#AdditionalRes` target folder exists.
-   - The `.b4a` first line is `Build1=` and every `.bas` first line is `B4A=true`.
-
-5. **Static Layout & UX Quality Gate.** Inspects code patterns against mandatory runtime rules and Definition of Done:
-   - Verifies that any file referencing `B4XDaisyPageScroll` calls `.AutoFit` at the end of rendering (`RULE-LAYOUT-003`).
-   - Verifies that `navbar.BringToFront` is called directly, rejecting `.getView.BringToFront` anti-patterns (`RULE-INTERACT-001`).
-   - Verifies that structured error logging is present (detects empty `Catch` blocks, `RULE-CODE-002`).
-   - Warns if touch-drag gesture components (`ColorWheel`, `Range`, `DualRange`, `Carousel`) are nested in scroll containers without `DisallowParentIntercept` (`RULE-INTERACT-002`).
-
----
+1. **Component conformance:** Every `B4XDaisy*` type referenced in `.bas` files must exist in `component-manifest.md`.
+2. **API-member conformance:** Every member/event on a `Dim x As B4XDaisy*` variable must exist in the extracted API corpus.
+3. **Documented-only:** Fails on `Documented-only` components unless listed in `<AppFolder>\approved-components.json`.
+4. **Compile-readiness:** Verifies `ModuleN=` / `NumberOfModules`, `B4XMainPage` presence, `FileN=` / `FileGroupN=Default Group` / `Files\`, `#AdditionalRes` targets, `Build1=` on line 1 of `.b4a`, and `B4A=true` on line 1 of every `.bas`.
+5. **Static Layout & UX Gate:** Verifies `pageScroll.AutoFit` (`RULE-LAYOUT-003`), direct `navbar.BringToFront` (`RULE-INTERACT-001`), non-empty `Catch` logging (`RULE-CODE-002`), `DisallowParentIntercept` for nested gesture views (`RULE-INTERACT-002`), Hungarian prefixes (`RULE-CODE-001`), `pageScroll.Clear` (`RULE-LAYOUT-001`), and `dip` units (`RULE-ANTI-003`).
 
 ## B4XDaisyInput Form Navigation Gate
 
-Run this gate for every app with app-authored `B4XDaisyInput` fields. Apps with
-no such forms pass as not applicable.
+For apps with app-authored `B4XDaisyInput` fields (apps without forms pass as not applicable):
 
-1. Copy `references/IME-VERIFICATION.template.json` to
-   `<AppFolder>/ux-review/IME-VERIFICATION.json` and record every form module,
-   its screen contract, each input's `Initialize` event name, `ImeOptions`
-   action, and explicit Enter target or final action. Use `NEWLINE` as the
-   target for multiline fields that preserve Enter as a newline.
-2. Run the static gate before build:
-
+1. Copy `references/IME-VERIFICATION.template.json` to `<AppFolder>/ux-review/IME-VERIFICATION.json` and map each form module, screen contract, `Initialize` eventName, `ImeOptions` action, and Enter target (`NEWLINE` for multiline).
+2. Run static gate before build (`Exit 1` blocks `./install.ps1`):
    ```powershell
-   pwsh -File <skill>/references/verify-ime-forms.ps1 `
-     -AppFolder C:\b4a\workspace\<AppName> -Phase Static
+   pwsh -File <skill>/references/verify-ime-forms.ps1 -AppFolder C:\b4a\workspace\<AppName> -Phase Static
    ```
-
-   Exit 1 blocks `./install.ps1`. Fix missing or inconsistent implementation
-   and contract rows first. The gate confirms source declarations and wiring;
-   it cannot prove keyboard behavior on a device.
-3. After build, test every form on device. Record device model, Android
-   version, keyboard, evidence file, and results in the JSON report. Use
-   `PASS` only for behavior actually tested. Use `NOT_IN_SCOPE` only with a
-   reason; `NOT_RUN` and `FAIL` block completion.
-4. Run the runtime gate before marking UX review or release readiness complete:
-
+3. After build, test on device and record model, Android version, keyboard, evidence file, and results (`PASS`, or `NOT_IN_SCOPE` with reason; `NOT_RUN`/`FAIL` block completion).
+4. Run runtime gate before marking forms or UX review complete:
    ```powershell
-   pwsh -File <skill>/references/verify-ime-forms.ps1 `
-     -AppFolder C:\b4a\workspace\<AppName> -Phase Runtime
+   pwsh -File <skill>/references/verify-ime-forms.ps1 -AppFolder C:\b4a\workspace\<AppName> -Phase Runtime
    ```
-
-   This separately checks soft-keyboard Enter actions, IME viewport resize and
-   restoration, hardware Tab/Shift+Tab, and TalkBack focus. A build-watch report
-   or screenshot does not substitute for these results.
-
-The gate report belongs to the app's review artifacts. Do not edit the
-read-only B4XDaisyUIKit library to satisfy it.
-
----
 
 ## Automated Inspection & Repair Loop
 
 ```text
-┌────────────────────────┐
-│  Run verify script     │ ◄──────────┐
-└───────────┬────────────┘            │
-            │                         │
-      Pass or Fail?                   │
-            │                         │
-     ┌──────┴──────┐                  │
-     ▼             ▼                  │
-   PASS          FAIL                 │
-     │             │                  │
-     │     ┌───────┴───────────────┐  │
-     │     │ Execute Targeted Fix  │  │
-     │     │ (Re-read rule/spec)   │  │
-     │     └───────┬───────────────┘  │
-     │             │                  │
-     │             └──────────────────┘
-     ▼
-Launch ./install.ps1
+Run verify script -> PASS -> ./install.ps1
+        ^              |
+        |            FAIL -> Targeted fix -> Re-run (cap 3 per (gate, scope))
 ```
 
-1. **If Conformance Fails**: Locate the flagged token in the `.bas` file. Replace it with a verified method or component from `component-manifest.md` and `components/<name>.md`.
-2. **If API-member or Compile-Readiness Fails**: Replace the member with an API from the generated corpus, or adjust `.b4a` `ModuleN` entries, bump `NumberOfModules`, or fix file headers.
-3. **If Static Layout Fails**: Add `pageScroll.AutoFit` to the end of the page render routine or fix `navbar.BringToFront`.
-4. **Re-run Gate (cap 3 per scope, then escalate):** track attempts in `.agent/STATE.md` as `remediation-loop-count: {<gate>: {<scope-id>: <n>}}` (scope = feature/screen ID per GATE-STATE-MACHINE §2; a global-per-gate counter is wrong). Each re-evaluation appends a new `GATE-INSTANCE` node — never overwrite. Pass resets that `(gate, scope)` counter to 0. On the 4th failure of the same `(gate, scope)`: halt, do NOT attempt again, do NOT run `./install.ps1`, and escalate to the human with failing gate, scope, all prior `GATE-INSTANCE` refs, and the specific unresolved question (Constitution Art X, GATE-STATE-MACHINE §3). Await human decision recorded in DECISIONS.md.
+1. **Conformance / API-member fails:** Replace flagged token/member with a verified one from `component-manifest.md` and `components/<name>.md`.
+2. **Compile-readiness fails:** Fix `ModuleN=` / `NumberOfModules`, `FileN=` / `FileGroupN=`, or file headers.
+3. **Static layout fails:** Add `pageScroll.AutoFit` at end of render or fix `navbar.BringToFront`.
+4. **Cap 3 per `(gate, scope)`:** Track in `.agent/STATE.md` as `remediation-loop-count: {<gate>: {<scope-id>: <n>}}`, appending a new `GATE-INSTANCE` node on each evaluation and resetting on pass. On a 4th failure of the same `(gate, scope)`, halt and escalate to the human (`DECISIONS.md`) per Constitution Art X and `GATE-STATE-MACHINE.md` §3.
 
 ## Testing Pyramid (70 / 20 / 10, B4X-adapted)
 
-Static gates prove the app is wired; tests prove it behaves. Three tiers:
+1. **Unit (70%):** Pure validation subs, formatters, state mappers, coordinate math (no views/HttpJob).
+2. **Integration (20%):** SQLite round-trips and `HttpJob` calls against staging/recorded fixtures including retry/backoff paths.
+3. **E2E (10%):** Critical journeys via `build-watch.ps1` + `capture-screens.ps1` + `ux-review.md` on a real device.
 
-1. **Unit (70%)** — pure logic: validation subs, formatters, state mappers, coordinate math. Isolate from views/HttpJob (pass Maps/Lists in, assert out). Target: every validation + mapper sub covered.
-2. **Integration (20%)** — SQLite round-trips (in-memory or scratch DB) and HttpJob calls against staging with recorded fixtures. Verifies cache + remote coordination and the §9.2 retry paths (force timeout once, assert backoff + fallback).
-3. **E2E (10%)** — critical journeys only (login, core action, checkout): `build-watch.ps1` (crash/ANR, touch dp, TalkBack, startup, jank) + `capture-screens.ps1` + `ux-review.md`. Run on a real device before release; smoke subset on every PR.
+## Phase 1 Procedure (Pre-Build)
 
-Rules: hermetic tests (no shared mutable state), factories over copy-paste fixtures, one failing-before/passing-after test per bug fix (root-cause proof).
-
-## Procedure
-
-1. **Pre-scan first** (advisory, catches bans the gate does not):
-   ```powershell
-   pwsh -File <skill>/references/pre-scan.ps1 -AppFolder C:\b4a\workspace\<AppName>
-   ```
-   Fix any FAIL (web tech, Flex/Grid, Parent.AddView) and review WARN (direct
-   sizing, broken validator, documented-only) before running the gate.
-2. Run the conformance checker against the app folder.
-3. If the app contains `B4XDaisyInput`, prepare
-   `<AppFolder>/ux-review/IME-VERIFICATION.json` from
-   `references/IME-VERIFICATION.template.json` and run the IME gate in Static
-   mode. A failed or missing IME contract blocks the build. Apps without forms
-   pass as not applicable.
-4. If CONFORMANCE fails: open each flagged file, find the invented
-   reference, replace with a real component/recipe from the `b4xdaisyuikit`
-   skill. Do NOT "fix" by editing the library.
-5. If DOCUMENTED-ONLY warns: confirm the user approved each, or swap to a
-   `Demo-referenced` component after inspecting its linked demo and confirming
-   the relevant API is actually used there.
-6. If API-member or COMPILE-READINESS fails: replace the invalid member, or add the missing `ModuleN=<Name>` line to the
-   `.b4a`, bump `NumberOfModules`, or create the missing `.bas`. Check
-   `B4XMainPage` is present and named exactly.
-7. Re-run every failed static gate until PASS subject to the same cap-3 per `(gate, scope)` rule as step 4 of the Repair Loop above (counter in `.agent/STATE.md`, new `GATE-INSTANCE` per attempt, escalate — never a 4th attempt — per Constitution Art X).
-8. Then run `./install.ps1` for the real build ONLY on PASS or human override recorded in DECISIONS.md. install.ps1 auto-runs
-   build-watch.ps1 after launch; read its `ux-review/BUILD-WATCH-*.md` output
-   before the post-build visual review.
-9. For each form, complete the device results and evidence paths in
-   `IME-VERIFICATION.json`, then run `verify-ime-forms.ps1 -Phase Runtime`.
-   Runtime FAIL or NOT_RUN blocks form completion and release readiness.
+1. Run `pwsh -File <skill>/references/pre-scan.ps1 -AppFolder C:\b4a\workspace\<AppName>`. Fix FAILs and review WARNs.
+2. Run `verify-conformance.ps1`; fix invented APIs, unapproved `Documented-only` components, or `.b4a` wiring defects without editing `B4A/B4XDaisy*.bas`.
+3. If `B4XDaisyInput` forms exist, complete `IME-VERIFICATION.json` and pass `verify-ime-forms.ps1 -Phase Static`.
+4. Loop failed static gates (max 3 per `(gate, scope)`).
+5. Run `./install.ps1` ONLY on PASS (or recorded human override in `DECISIONS.md`), then read `ux-review/BUILD-WATCH-*.md`.
+6. Complete device results in `IME-VERIFICATION.json` and pass `verify-ime-forms.ps1 -Phase Runtime`.
 
 ## Red flags (STOP)
 
 | Thought | Reality |
-|---------|---------|
-| "The checker is wrong, this method exists" | Manifest is mechanically extracted from the packaged library. If it is not there, it does not exist. Do not override. |
+|---|---|
+| "The checker is wrong, this method exists" | Manifest is extracted from packaged library. Do not override. |
 | "I'll add the method to the library .bas" | `B4A/*.bas` are immutable. Compose differently. |
-| "ModuleN wiring is cosmetic" | Unwired pages are silently omitted from the build. Non-negotiable. |
-| "NumberOfModules off by one is fine" | It is not. The IDE/build trusts the count. Fix it. |
-| "Coverage must pass too" | Coverage is a judgment call, not scriptable. Done during composition. |
+| "ModuleN wiring / NumberOfModules is cosmetic" | Unwired pages are omitted from the build. Fix it. |
 
 ## Phase 2 — Visual UX Review (Post-Build)
 
-The static gate above runs **before** `./install.ps1`. Phase 2 runs **after**
-the app builds, installs, and launches on a device or emulator. It reviews
-what the user actually sees on the rendered screen, not the source. Source
-review cannot catch low-contrast text, cramped touch targets, a missing
-empty state, or a primary action buried below the fold.
+Run **after** `./install.ps1` builds, installs, and launches on a device/emulator. Do not review from source alone.
 
-### When to Use
-
-- After `./install.ps1` succeeds and the app launches.
-- Before declaring a generated screen shippable.
-- When a screen "looks off" but passes the static gate.
-
-### When NOT to Use
-
-- Before build (use the static gate above).
-- Without a rendered screenshot. A review from source alone is guessing.
-
-### Procedure
-
-1. **Build + install**: `./install.ps1` (builds + installs to device/emulator).
-   The default install updates the app and preserves local data. Use
-   `-CleanInstall` only when intentionally uninstalling the package and clearing
-   its data; use `-DeviceId <id>` to limit installation to one device.
-2. **Select and inspect the device** with `references/device-info.ps1`. If one
-   device is connected, the helper selects it; with multiple devices, pass
-   `-DeviceId` explicitly. Use that same ID for install, capture, logcat, and
-   every later ADB operation. Read `references/device-interaction.md` before
-   coordinate-driven interaction or when inspecting canvas-rendered content.
-   Pass the selected serial as `-DeviceId` to the capture and logcat helpers too.
-   Use `references/ui-inspect.ps1` for compact hierarchy snapshots, text/resource
-   ID lookup, and wait-for-element checks. For repeatable journeys with
-   accessible postconditions, use `references/navigate.ps1`; read
-   `references/device-interaction.md` for its JSON plan and evidence format.
-3. **Capture screenshots** (auto, adb):
-   ```powershell
-   pwsh -File <skill>/references/capture-screens.ps1 -AppFolder C:\b4a\workspace\<AppName> -Label "LoginPage" -DeviceId "emulator-5554"
-   ```
-   Navigate the app to the next screen, re-run with a new `-Label`. With no
-   device attached, the script prints the fallback folder
-   (`<AppFolder>/ux-review/screens/`); drop PNGs there manually. Manually
-   dropped PNGs are unverified evidence — G6 stays OPEN until provenance
-   (adb capture or human DECISION accepting the shots) is recorded.
-4. **Read the build-stage report first**: open
-   `<AppFolder>/ux-review/BUILD-WATCH-<YYYYMMDD>.md` (auto-generated by
-   build-watch.ps1 during install). Mark its **Verified at build** items
-   (crash-free, touch-target dp, TalkBack labels, startup time, jank) as
-   verified in the UX review, not Verification Required. Carry its warnings
-   and errors into the Issue Register.
-5. **Review**: follow `references/ux-review.md`. When a screen contract has a
-   source screenshot, include it in the direct reference-to-render comparison;
-   if no reference is available, review against the approved visual direction
-   and app conventions. Two modes: `quick`
-   (7-category UX pass) for fast iteration, `full` (14-category audit before
-   ship: Visual UI, Visual Hierarchy, UX Heuristics, Material/Android,
-   Accessibility, Touch Targets, Form Usability, Information Architecture,
-   Error Prevention, Perceived Performance, Dark Mode, Tablet/Foldable,
-   Design System/DaisyUI consistency, Conversion). Every finding carries
-   severity 1-5 **and** Priority Now/Next/Later, Confidence High/Medium/Low,
-   and Verification Required where a screenshot cannot prove the issue (dp
-   sizes, TalkBack, contrast ratios, runtime performance). Produce a report
-   at `<AppFolder>/ux-review/UX-REVIEW-<YYYYMMDD>.md` with the Issue Register
-   (Problem, Evidence, Why It Matters, Recommendation, Expected Impact,
-   Screenshot Location file+area, drafted B4X fix ticket), Summary Sections
-   (Top 5/10, Quick Wins, Accessibility Blockers, Runtime Verification
-   Checklist, Performance Perception Risks, Strengths, Design Consistency
-   Risks), Flow Assessment (multi-screen), and Final Assessment (Release
-   Readiness tier).
-6. **Apply fixes**: the user unlocks the flagged app-authored page `.bas` (orchestrator/human unlock flow with existing tooling), pastes the drafted snippet, re-locks. Do not edit `B4A/B4XDaisy*.bas` library source; app-authored page `.bas` remain agent-editable pre-release per Constitution Art II.5.
-7. **Re-verify (cap 3 per `(gate, scope)`, then escalate):** re-run the static gate, re-capture, re-review until no severity >= 4 remains, subject to the same cap-3 per `(G6, screen)` rule as the Repair Loop above (counter in `.agent/STATE.md`, new `GATE-INSTANCE` per attempt, escalate — never a 4th attempt — per Constitution Art X).
+1. **Build + install:** `./install.ps1` (preserves local data; add `-CleanInstall` only to wipe data, `-DeviceId <id>` to target one device).
+2. **Inspect & navigate device:** Select device with `references/device-info.ps1` (pass `-DeviceId` consistently). Use `references/ui-inspect.ps1` for compact UI tree snapshots/waits and `references/navigate.ps1` for guarded navigation plans (see `references/device-interaction.md`).
+3. **Capture screenshots:** `pwsh -File <skill>/references/capture-screens.ps1 -AppFolder C:\b4a\workspace\<AppName> -Label "LoginPage" -DeviceId "emulator-5554"`. Manual PNG drops leave G6 `OPEN` until provenance is recorded.
+4. **Read build report first:** Open `<AppFolder>/ux-review/BUILD-WATCH-<YYYYMMDD>.md`, carry its warnings/errors into the Issue Register, and mark its passed checks **Verified at build**.
+5. **Review:** Follow `references/ux-review.md` (`quick` 7-category or `full` 14-category audit; compare against `Design Reference` when present) together with `../b4xdaisyuikit/references/anti-slop.md` (3-finding cap, `review`/`polish`/`distill` modes) and the 6-dimension G6 quality rubric in `../b4xdaisyuikit/references/design-quality-playbook.md` (min 3 per dimension, avg >= 3.5, primary screen 4 on Distinctiveness). Emit `<AppFolder>/ux-review/UX-REVIEW-<YYYYMMDD>.md` with severity (1-5), Priority (Now/Next/Later), Confidence, `Verification Required` for runtime-only claims, screenshot path + area, drafted B4X fix tickets, summary sections, flow assessment, and Release Readiness tier.
+6. **Apply fixes:** User unlocks flagged app-authored page `.bas` (pre-release per Constitution Art II.5), applies snippet, re-locks. Never edit `B4A/B4XDaisy*.bas`.
+7. **Re-verify (cap 3 per `(G6, screen)`):** Re-run static gate, capture, and review until 0 `severity >= 4`, escalating on a 4th failure.
 
 ### Output Contract
 
-- Report path: `<AppFolder>/ux-review/UX-REVIEW-<YYYYMMDD>.md`.
-- Mode (`quick` or `full`) stated at the top.
-- Every finding distinguishes observed vs inferred vs runtime-verification
-  (Confidence + Verification Required). No claiming dp sizes, TalkBack,
-  contrast ratios, or performance from a screenshot.
-- Every finding cites a screenshot path that exists in
-  `<AppFolder>/ux-review/screens/` and a rule ID from the doctrine refs.
-- Every fix ticket names a real property from `component-manifest.md` or the
-  component's `.md` spec. If a property is uncertain, the ticket says so and
-  leaves a comment instead of code (Verification Required: Yes).
-- Do not invent problems to appear thorough; do not confuse preference with
-  defect.
+- Path: `<AppFolder>/ux-review/UX-REVIEW-<YYYYMMDD>.md`; state mode (`quick` / `full`) at top.
+- Separate observed vs inferred vs runtime-verification; never claim dp sizes, TalkBack, contrast ratios, or perf from screenshots alone.
+- Cite existing `<AppFolder>/ux-review/screens/*.png` paths, doctrine rule IDs, and real `component-manifest.md` properties in fix tickets.
 
 ## References
 
-- `references/verify-contract.ps1` (G0 contract-schema gate per docs/contracts/CONTRACT-SCHEMA.md §6)
-- `references/build-contract-index.ps1` (contract.index.json generator per CONTRACT-SCHEMA.md DECISION-001; run before verify-contract.ps1)
-- `references/build-manifest.ps1` (application-manifest.json generator + gate evidence write-back per docs/architecture/MANIFEST-GENERATOR.md)
-- `references/pre-scan.ps1` (fast negative-knowledge pre-scan, run before the gate)
-- `references/verify-conformance.ps1` (static pre-build gate script)
-- `references/verify-ime-forms.ps1` (B4XDaisyInput static + runtime gate)
-- `references/IME-VERIFICATION.template.json` (per-form gate evidence template)
-- `references/production-hardening.md` and `references/verify-production-hardening.ps1` (release-only security gate)
-- `references/capture-screens.ps1` (Phase 2 adb screenshot capture)
-- `references/device-info.ps1` (ADB device selection and diagnostics)
-- `references/device-interaction.md` (coordinate mapping, safe input, and canvas targeting)
-- `references/input.ps1` (ADB tap, swipe, text, and key-event wrapper)
-- `references/adb-ui-common.ps1`, `references/ui-inspect.ps1`, and `references/navigate.ps1` (compact hierarchy, selectors/waits, guarded navigation, JSON evidence)
-- `references/find-colors.py` (Pillow-based color cluster finder for screenshot/canvas content)
-- `references/ux-review.md` (Phase 2 reviewer prompt + report format)
-- `../b4x-project-bootstrap/references/build-watch.template.ps1` (build-stage runtime gate; dropped as `build-watch.ps1` and auto-run by `install.ps1`; writes `ux-review/BUILD-WATCH-<YYYYMMDD>.md` consumed by Phase 2)
-- `../b4xdaisyuikit/references/component-manifest.md` (source of truth, read-only)
-- `../b4xdaisyuikit/references/ux-master-doctrine.md` (quantitative UX rules)
-- `../b4xdaisyuikit/references/design-heuristics.md` (design heuristics)
+- `references/verify-contract.ps1`, `references/build-contract-index.ps1`, `references/build-manifest.ps1`
+- `references/pre-scan.ps1`, `references/verify-conformance.ps1`, `references/verify-ime-forms.ps1`, `references/IME-VERIFICATION.template.json`
+- `references/production-hardening.md`, `references/verify-production-hardening.ps1`
+- `references/capture-screens.ps1`, `references/device-info.ps1`, `references/device-interaction.md`, `references/input.ps1`, `references/adb-ui-common.ps1`, `references/ui-inspect.ps1`, `references/navigate.ps1`, `references/find-colors.py`
+- `references/ux-review.md`
+- `../b4x-project-bootstrap/references/build-watch.template.ps1`
+- `../b4xdaisyuikit/references/component-manifest.md`, `../b4xdaisyuikit/references/ux-master-doctrine.md`, `../b4xdaisyuikit/references/design-heuristics.md`

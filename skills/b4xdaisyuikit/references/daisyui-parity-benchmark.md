@@ -5,9 +5,9 @@ description: Formal parity benchmark & blindspot audit of B4XDaisyUIKit native A
 
 # daisyUI v5 Parity Benchmark & Blindspots — Native Edition
 
-> **Generated:** 2026-11-23 22:43:41 UTC  
-> **Coverage:** **68 / 68 components (100.0%)** mapped to verified native Android views.  
-> **Native Catalog:** 108 custom view classes, 1,591 properties, 58 content defaults audited.
+> **Generated:** 2026-12-02 13:50:00 UTC  
+> **Mapped Coverage:** **68 / 68 components (100.0%)** (**53** exact 1:1 native widgets (77.9%), **15** composition/adapter mappings).  
+> **Native Catalog:** 107 custom view classes, 1,591 properties, 58 content defaults audited.
 
 ---
 
@@ -26,74 +26,74 @@ Unlike web frameworks that emit HTML strings and CSS classes, B4XDaisyUIKit conv
 
 | daisyUI Component | Native B4XDaisy Class | Parity Status | Variant Support | Blindspot Traps |
 | :--- | :--- | :---: | :---: | :--- |
-| `accordion` | `B4XDaisyAccordion` | **FULL** | Shape | None (Clean) |
-| `alert` | `B4XDaisyAlert` | **FULL** | Color, Size, Shape | `Text = "12 unread messages. Tap to see."` |
-| `aura` | `B4XDaisyAura` | **FULL** | Color, Size, Shape | None (Clean) |
-| `avatar` | `B4XDaisyAvatar` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `badge` | `B4XDaisyBadge` | **FULL** | Color, Size, Shape | `Text = "Badge"` |
-| `breadcrumbs` | `B4XDaisyBreadcrumbs` | **FULL** | Standard | `TextSize = "text-sm"` |
-| `button` | `B4XDaisyButton` | **FULL** | Color, Size, Shape | `Text = "Button"` |
-| `calendar` | `B4XDaisyPicker` | **FULL** | Shape | None (Clean) |
-| `card` | `B4XDaisyCard` | **FULL** | Color, Size, Shape | `Title = "Card Title"` |
-| `carousel` | `B4XDaisyCarousel` | **FULL** | Size, Shape | None (Clean) |
-| `chat` | `B4XDaisyChat` | **FULL** | Size | None (Clean) |
-| `checkbox` | `B4XDaisyCheckbox` | **FULL** | Color, Size | None (Clean) |
-| `collapse` | `B4XDaisyCollapse` | **FULL** | Color, Size, Shape | `TitleText = "Click to expand"` |
-| `countdown` | `B4XDaisyCountdown` | **FULL** | Color, Shape | None (Clean) |
-| `diff` | `B4XDaisyDiff` | **FULL** | Color, Size, Shape | `Text1 = "DAISY"` |
-| `divider` | `B4XDaisyDivider` | **FULL** | Color, Size | `TextSize = "text-sm"` |
-| `dock` | `B4XDaisyDock` | **FULL** | Size, Shape | None (Clean) |
-| `drawer` | `B4XDaisyDrawer` | **FULL** | Shape | None (Clean) |
-| `dropdown` | `B4XDaisyDropdown` | **FULL** | Standard | None (Clean) |
-| `fab` | `B4XDaisyFab` | **FULL** | Standard | `TriggerText = "F"` |
-| `fieldset` | `B4XDaisyFieldset` | **FULL** | Color, Shape | None (Clean) |
-| `file-input` | `B4XDaisyFileInput` | **FULL** | Color, Size | `ButtonText = "Choose file"` |
-| `filter` | `B4XDaisyFilter` | **FULL** | Color, Size, Shape | `ResetText = "x"` |
-| `footer` | `B4XDaisyDivision` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `hero` | `B4XDaisyHero` | **FULL** | Color, Size, Shape | `ContentAlignment = "center"` |
-| `hover-3d` | `B4XDaisyHover3d` | **FULL** | Color, Size, Shape | `ContentType = "custom"` |
-| `hover-gallery` | `B4XDaisyCarousel` | **FULL** | Size, Shape | None (Clean) |
-| `indicator` | `B4XDaisyIndicator` | **FULL** | Color, Size, Shape | None (Clean) |
-| `input` | `B4XDaisyInput` | **FULL** | Color, Size | `Placeholder = "Type here"` |
-| `join` | `B4XDaisyFlexPanel` | **FULL** | Standard | `JustifyContent = "start"` |
-| `kbd` | `B4XDaisyKbd` | **FULL** | Size, Shape | `Text = "K"` |
-| `label` | `B4XDaisyText` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `link` | `B4XDaisyText` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `list` | `B4XDaisyMenu` | **FULL** | Size, Shape | None (Clean) |
-| `loading` | `B4XDaisyLoading` | **FULL** | Color, Size | None (Clean) |
-| `mask` | `B4XDaisyAvatar` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `megamenu` | `B4XDaisyMenu` | **FULL** | Size, Shape | None (Clean) |
-| `menu` | `B4XDaisyMenu` | **FULL** | Size, Shape | None (Clean) |
-| `mockup-browser` | `B4XDaisyWindow` | **FULL** | Size, Shape | `ContentPadding = "p-4"` |
-| `mockup-code` | `B4XDaisyText` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `mockup-phone` | `B4XDaisyWindow` | **FULL** | Size, Shape | `ContentPadding = "p-4"` |
-| `mockup-window` | `B4XDaisyWindow` | **FULL** | Size, Shape | `ContentPadding = "p-4"` |
-| `modal` | `B4XDaisyModal` | **FULL** | Size, Shape | `Title = "Modal Title"` |
-| `navbar` | `B4XDaisyNavbar` | **FULL** | Color, Size, Shape | `TitlePosition = "start"` |
-| `otp` | `B4XDaisyOTP` | **FULL** | Color, Size | None (Clean) |
-| `pagination` | `B4XDaisyPagination` | **FULL** | Color, Size, Shape | `PrevText = "chevron-left-solid.svg"` |
-| `progress` | `B4XDaisyProgress` | **FULL** | Color, Size | None (Clean) |
-| `radial-progress` | `B4XDaisyRadialProgress` | **FULL** | Color, Size | None (Clean) |
-| `radio` | `B4XDaisyRadio` | **FULL** | Color, Size | None (Clean) |
-| `range` | `B4XDaisyRange` | **FULL** | Color, Size | None (Clean) |
-| `rating` | `B4XDaisyRating` | **FULL** | Color, Size | None (Clean) |
-| `select` | `B4XDaisySelect` | **FULL** | Color, Size | `Placeholder = "Pick an option"` |
-| `skeleton` | `B4XDaisyDivision` | **FULL** | Color, Size, Shape | `TextSize = "text-sm"` |
-| `stack` | `B4XDaisyStack` | **FULL** | Size, Shape | None (Clean) |
-| `stat` | `B4XDaisyStat` | **FULL** | Size, Shape | None (Clean) |
-| `status` | `B4XDaisyStatus` | **FULL** | Color, Size | None (Clean) |
-| `steps` | `B4XDaisySteps` | **FULL** | Size | None (Clean) |
-| `swap` | `B4XDaisySwap` | **FULL** | Size | `OnText = "ON"` |
-| `tab` | `B4XDaisyTab` | **FULL** | Color, Size | None (Clean) |
-| `table` | `B4XDaisyMenu` | **FULL** | Size, Shape | None (Clean) |
-| `text-rotate` | `B4XDaisyTextRotate` | **FULL** | Color | None (Clean) |
-| `textarea` | `B4XDaisyInput` | **FULL** | Color, Size | `Placeholder = "Type here"` |
-| `theme-controller` | `B4XDaisyVariants` | **FULL** | Standard | None (Clean) |
-| `timeline` | `B4XDaisyTimeline` | **FULL** | Standard | `TextSize = "text-xs"` |
-| `toast` | `B4XDaisyToast` | **FULL** | Standard | None (Clean) |
-| `toggle` | `B4XDaisyToggle` | **FULL** | Color, Size | None (Clean) |
-| `tooltip` | `B4XDaisyTooltip` | **FULL** | Color | `Message = "Tooltip message"` |
-| `validator` | `B4XDaisyInput` | **FULL** | Color, Size | `Placeholder = "Type here"` |
+| `accordion` | `B4XDaisyAccordion` | **EXACT** | Shape | None (Clean) |
+| `alert` | `B4XDaisyAlert` | **EXACT** | Color, Size, Shape | `Text = "12 unread messages. Tap to see."` |
+| `aura` | `B4XDaisyAura` | **EXACT** | Color, Size, Shape | None (Clean) |
+| `avatar` | `B4XDaisyAvatar` | **EXACT** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `badge` | `B4XDaisyBadge` | **EXACT** | Color, Size, Shape | `Text = "Badge"` |
+| `breadcrumbs` | `B4XDaisyBreadcrumbs` | **EXACT** | Standard | `TextSize = "text-sm"` |
+| `button` | `B4XDaisyButton` | **EXACT** | Color, Size, Shape | `Text = "Button"` |
+| `calendar` | `B4XDaisyPicker` | **COMPOSITION** | Shape | None (Clean) |
+| `card` | `B4XDaisyCard` | **EXACT** | Color, Size, Shape | `Title = "Card Title"` |
+| `carousel` | `B4XDaisyCarousel` | **EXACT** | Size, Shape | None (Clean) |
+| `chat` | `B4XDaisyChat` | **EXACT** | Size | None (Clean) |
+| `checkbox` | `B4XDaisyCheckbox` | **EXACT** | Color, Size | None (Clean) |
+| `collapse` | `B4XDaisyCollapse` | **EXACT** | Color, Size, Shape | `TitleText = "Click to expand"` |
+| `countdown` | `B4XDaisyCountdown` | **EXACT** | Color, Shape | None (Clean) |
+| `diff` | `B4XDaisyDiff` | **EXACT** | Color, Size, Shape | `Text1 = "DAISY"` |
+| `divider` | `B4XDaisyDivider` | **EXACT** | Color, Size | `TextSize = "text-sm"` |
+| `dock` | `B4XDaisyDock` | **EXACT** | Size, Shape | None (Clean) |
+| `drawer` | `B4XDaisyDrawer` | **EXACT** | Shape | None (Clean) |
+| `dropdown` | `B4XDaisyDropdown` | **EXACT** | Standard | None (Clean) |
+| `fab` | `B4XDaisyFab` | **EXACT** | Standard | `TriggerText = "F"` |
+| `fieldset` | `B4XDaisyFieldset` | **EXACT** | Color, Shape | None (Clean) |
+| `file-input` | `B4XDaisyFileInput` | **EXACT** | Color, Size | `ButtonText = "Choose file"` |
+| `filter` | `B4XDaisyFilter` | **EXACT** | Color, Size, Shape | `ResetText = "x"` |
+| `footer` | `B4XDaisyDivision` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `hero` | `B4XDaisyHero` | **EXACT** | Color, Size, Shape | `ContentAlignment = "center"` |
+| `hover-3d` | `B4XDaisyHover3d` | **EXACT** | Color, Size, Shape | `ContentType = "custom"` |
+| `hover-gallery` | `B4XDaisyCarousel` | **COMPOSITION** | Size, Shape | None (Clean) |
+| `indicator` | `B4XDaisyIndicator` | **EXACT** | Color, Size, Shape | None (Clean) |
+| `input` | `B4XDaisyInput` | **EXACT** | Color, Size | `Placeholder = "Type here"` |
+| `join` | `B4XDaisyRow` | **EXACT** | Standard | None (Clean) |
+| `kbd` | `B4XDaisyKbd` | **EXACT** | Size, Shape | `Text = "K"` |
+| `label` | `B4XDaisyText` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `link` | `B4XDaisyText` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `list` | `B4XDaisyMenu` | **COMPOSITION** | Size, Shape | None (Clean) |
+| `loading` | `B4XDaisyLoading` | **EXACT** | Color, Size | None (Clean) |
+| `mask` | `B4XDaisyAvatar` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `megamenu` | `B4XDaisyMenu` | **COMPOSITION** | Size, Shape | None (Clean) |
+| `menu` | `B4XDaisyMenu` | **EXACT** | Size, Shape | None (Clean) |
+| `mockup-browser` | `B4XDaisyWindow` | **COMPOSITION** | Size, Shape | `ContentPadding = "p-4"` |
+| `mockup-code` | `B4XDaisyText` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `mockup-phone` | `B4XDaisyWindow` | **COMPOSITION** | Size, Shape | `ContentPadding = "p-4"` |
+| `mockup-window` | `B4XDaisyWindow` | **EXACT** | Size, Shape | `ContentPadding = "p-4"` |
+| `modal` | `B4XDaisyModal` | **EXACT** | Size, Shape | `Title = "Modal Title"` |
+| `navbar` | `B4XDaisyNavbar` | **EXACT** | Color, Size, Shape | `TitlePosition = "start"` |
+| `otp` | `B4XDaisyOTP` | **EXACT** | Color, Size | None (Clean) |
+| `pagination` | `B4XDaisyPagination` | **EXACT** | Color, Size, Shape | `PrevText = "chevron-left-solid.svg"` |
+| `progress` | `B4XDaisyProgress` | **EXACT** | Color, Size | None (Clean) |
+| `radial-progress` | `B4XDaisyRadialProgress` | **EXACT** | Color, Size | None (Clean) |
+| `radio` | `B4XDaisyRadio` | **EXACT** | Color, Size | None (Clean) |
+| `range` | `B4XDaisyRange` | **EXACT** | Color, Size | None (Clean) |
+| `rating` | `B4XDaisyRating` | **EXACT** | Color, Size | None (Clean) |
+| `select` | `B4XDaisySelect` | **EXACT** | Color, Size | `Placeholder = "Pick an option"` |
+| `skeleton` | `B4XDaisyDivision` | **COMPOSITION** | Color, Size, Shape | `TextSize = "text-sm"` |
+| `stack` | `B4XDaisyStack` | **EXACT** | Size, Shape | None (Clean) |
+| `stat` | `B4XDaisyStat` | **EXACT** | Size, Shape | None (Clean) |
+| `status` | `B4XDaisyStatus` | **EXACT** | Color, Size | None (Clean) |
+| `steps` | `B4XDaisySteps` | **EXACT** | Size | None (Clean) |
+| `swap` | `B4XDaisySwap` | **EXACT** | Size | `OnText = "ON"` |
+| `tab` | `B4XDaisyTab` | **EXACT** | Color, Size | None (Clean) |
+| `table` | `B4XDaisyList` | **COMPOSITION** | Size, Shape | None (Clean) |
+| `text-rotate` | `B4XDaisyTextRotate` | **EXACT** | Color | None (Clean) |
+| `textarea` | `B4XDaisyInput` | **COMPOSITION** | Color, Size | `Placeholder = "Type here"` |
+| `theme-controller` | `B4XDaisyVariants` | **EXACT** | Standard | None (Clean) |
+| `timeline` | `B4XDaisyTimeline` | **EXACT** | Standard | `TextSize = "text-xs"` |
+| `toast` | `B4XDaisyToast` | **EXACT** | Standard | None (Clean) |
+| `toggle` | `B4XDaisyToggle` | **EXACT** | Color, Size | None (Clean) |
+| `tooltip` | `B4XDaisyTooltip` | **EXACT** | Color | `Message = "Tooltip message"` |
+| `validator` | `B4XDaisyInput` | **COMPOSITION** | Color, Size | `Placeholder = "Type here"` |
 
 ---
 
