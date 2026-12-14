@@ -38,7 +38,7 @@ The skill corpus and test suites must never ratchet backward. Metrics must meet 
 | :--- | :---: | :---: | :--- |
 | **Documented Components** | $\ge 108$ | 111 (`107` API classes; 4 intentional variant docs: `mask`, `skeleton`, `textarea`, `link`) | `tools/check-contract.ps1` |
 | **Production Skills** | $\ge 10$ | 10 (`skills-registry.json`, incl. `b4x-chart`) | `tools/validate-skills.ps1` |
-| **Reference Guides** | $\ge 20$ | 28 | `references/*.md` count |
+| **Reference Guides** | $\ge 20$ | 29 | `references/*.md` count |
 | **Domain Cookbooks** | $\ge 9$ | 10 | `chapters/*.md` count |
 | **Formalized Negative Rules** | $\ge 50$ | 50 | `references/negative-knowledge.md` (`NEG-*`) |
 | **daisyUI v5 Parity Coverage** | $\ge 95\%$ | 100.0% mapped (53/68 exact 1:1, 15/68 composition) | `daisyui-parity-benchmark.md` |

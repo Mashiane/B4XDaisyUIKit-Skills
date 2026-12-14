@@ -174,6 +174,19 @@ foreach ($f in $basFiles) {
     if ($radii.Count -gt 2) {
         $warnings += "$name : [FINISH-RADIUS] $($radii.Count) distinct Rounded tokens used ($(($radii | Sort-Object) -join ', ')) - lock to a single radius scale"
     }
+
+    # 8. Bitmap resize hygiene (Native Feel / P2) - raw LoadBitmap without LoadBitmapResize risks OOM / jank.
+    if ($text -match '(?i)\bxui\.LoadBitmap\s*\(' -and $text -notmatch '(?i)LoadBitmapResize') {
+        $warnings += "$name : [PERF-BITMAP] Raw xui.LoadBitmap(...) found without LoadBitmapResize(...) - size bitmaps to container dip dimensions"
+    }
+
+    # 9. Motion duration ceiling (Emil / design-quality-playbook) - ShiftSiblingsBelow > 300ms feels sluggish.
+    foreach ($sm in [regex]::Matches($text, '(?i)ShiftSiblingsBelow\s*\([^,]+,[^,]+,\s*(\d+)\s*\)')) {
+        $ms = [int]$sm.Groups[1].Value
+        if ($ms -gt 300) {
+            $warnings += "$name : [MOTION-DURATION] ShiftSiblingsBelow duration ${ms}ms > 300ms ceiling - keep UI settle transitions <= 250ms"
+        }
+    }
 }
 
 # --- Report ---

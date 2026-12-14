@@ -65,7 +65,7 @@ You write app-specific `B4XPage*.bas` files using the component APIs from [compo
 
 If you are unfamiliar with B4X syntax, read **[b4x-primer.md](references/b4x-primer.md)** first. It teaches the B4X language constructs you will need: Sub declarations, variable types, event wiring, B4XPages lifecycle, Wait For/ResumableSub, and `dip` units.
 
-For core interaction design, quantitative laws (Fitts, Hick, Miller), WCAG contrast, 4-state UI completeness, and Definition of Done, consult **[ux-master-doctrine.md](references/ux-master-doctrine.md)** alongside **[design-intelligence.md](references/design-intelligence.md)** (`DI-1`–`DI-12`), **[state-recipes.md](references/state-recipes.md)**, and **[navigation-and-state.md](references/navigation-and-state.md)**.
+For core interaction design, quantitative laws (Fitts, Hick, Miller), WCAG contrast, 4-state UI completeness, and Definition of Done, consult **[ux-master-doctrine.md](references/ux-master-doctrine.md)** alongside **[design-intelligence.md](references/design-intelligence.md)** (`DI-1`–`DI-14`), **[design-archetypes.md](references/design-archetypes.md)** (6 native UI archetypes & concentric radius scaling), **[state-recipes.md](references/state-recipes.md)**, and **[navigation-and-state.md](references/navigation-and-state.md)**.
 
 For every component you use, consult **[component-manifest.md](references/component-manifest.md)**.
 

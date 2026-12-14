@@ -19,8 +19,10 @@ $combined = ($sourceFiles | ForEach-Object { Get-Content -LiteralPath $_ -Raw })
 $failures = New-Object System.Collections.Generic.List[string]
 
 if ($combined -match '(?i)android:debuggable["'']?\s*,\s*["'']true') { [void]$failures.Add("android:debuggable is true") }
+if ($combined -match '(?i)android:usesCleartextTraffic["'']?\s*=\s*["'']true') { [void]$failures.Add("android:usesCleartextTraffic is true") }
 if ($combined -match '(?i)Core\.NetworkClearText') { [void]$failures.Add("Core.NetworkClearText is enabled") }
 if ($combined -match '(?i)(?:api[_-]?key|secret|access[_-]?token)\s*=\s*["''][^"'']{12,}["'']') { [void]$failures.Add("literal provider credential detected in source") }
+if ($combined -match '(?ms)^\s*Catch\s*\r?\n\s*End\s+Try\b') { [void]$failures.Add("empty Catch block violates RULE-CODE-002 / NEG-043") }
 
 if ([string]::IsNullOrWhiteSpace($ApprovedPermissionsPath)) { $ApprovedPermissionsPath = Join-Path $app "approved-permissions.json" }
 $approved = @()

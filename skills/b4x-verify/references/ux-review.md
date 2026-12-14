@@ -413,7 +413,7 @@ screenshots.
    or user data is at risk, nothing less.
 
 7. **Review against the approved visual direction and design quality bar.** Read the screen contract's
-   `Visual Direction` and `Visual Review Criteria`, plus `../b4xdaisyuikit/references/anti-slop.md` (apply the 3-finding material cap and `distill` subtractive checks) and `../b4xdaisyuikit/references/design-quality-playbook.md` §5 (score the 6 dimensions 0–4: min 3, avg >= 3.5, primary/home screen 4 on Distinctiveness & Hero Moment). Compare the rendered
+   `Visual Direction` and `Visual Review Criteria`, plus `../b4xdaisyuikit/references/anti-slop.md` (apply the 3-finding material cap, `distill` Design Debt Audit, and **grayscale-first hierarchy dominance check**) and `../b4xdaisyuikit/references/design-quality-playbook.md` §5 (score the 6 dimensions 0–4: min 3, avg >= 3.5, primary/home screen 4 on Distinctiveness & Hero Moment). Verify concentric `dip` radii (`R_outer = R_inner + P`), optical icon alignment, and vertical headroom for larger system font scales (`1.5x–2.0x`) so text wraps cleanly without clipping `AutoFit` cards. Compare the rendered
    screenshot with its stated hierarchy, density, visual character, and
    guardrails. Report concrete, observable departures with screenshot evidence;
    do not turn personal taste into a defect. An approved direction never

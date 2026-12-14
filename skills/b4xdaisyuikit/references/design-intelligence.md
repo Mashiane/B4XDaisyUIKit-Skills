@@ -115,6 +115,17 @@ Never map mockup pixels 1:1 to components. Extract **function first, structure s
 - "There is a card" → grouped visual region → choose `B4XDaisyCard`, `B4XDaisyDivision`, `B4XDaisyList`, or plain spacing.
 - "There is a button" → an action → choose `B4XDaisyButton`, `B4XDaisyIconButton`, `B4XDaisyMenu`, or `B4XDaisyText`.
 
+## DI-13 · Tesler's Law (Conservation of Complexity)
+
+Every screen carries irreducible complexity—either the **application** absorbs it (smart defaults, prefilled values, inferred navigation, single-tap retry) or the **user** pays it in inputs, dialogs, and friction. Simplify user-facing fields by pushing complexity into system defaults cleanly.
+
+## DI-14 · Concentric Geometry, Optical Alignment & Tabular Numerals
+
+1. **Concentric Radii**: Nested surfaces follow `OuterRadius = InnerRadius + Padding`. Do not mix disconnected `Rounded` values inside padded cards without a deliberate scale rule.
+2. **Optical over Geometric**: Asymmetric icons (play triangles, directional chevrons, circular badge offsets) require subtle `+1–2dip` optical adjustment where mathematical centering looks skewed.
+3. **Tabular Numerals**: Counters, currency rows, stock quantities, and countdowns require fixed-width numerals so live updates scan vertically and never jitter horizontally.
+4. **De-Cardification**: Prefer whitespace -> tonal contrast -> divider -> card (`DI-3`). Do not wrap lists or tables in redundant outer card borders.
+
 ---
 
 ## Relationship to other doctrine
@@ -123,6 +134,7 @@ Never map mockup pixels 1:1 to components. Extract **function first, structure s
 |---|---|
 | `ux-master-doctrine.md` | Quantitative laws (Fitts/Hick/Miller/WCAG) + Definition of Done |
 | `creative-director.md` | Theme/density/palette decisions for a project |
+| `design-archetypes.md` | Curated native archetypes, concentric geometry, and 5-part Design Rationale |
 | `state-recipes.md` | Native 4-state UI recipes (Loading, Populated, Empty, Error) |
 | `navigation-and-state.md` | B4XPages stack, drawers/sheets, Back key, state lifetime |
 | `rules-enforcer.md` | Mechanical rules enforced by `b4x-verify` |

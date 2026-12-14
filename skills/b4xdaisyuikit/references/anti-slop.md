@@ -29,17 +29,19 @@ State the active mode in the first line of your response. If the user asks for a
 1. **At most three material findings**: Order strictly by user impact on mobile ergonomics and task completion. Minor nits go to a bulleted "noted, not blocking" footnote or are dropped. A wall of 15 nits conceals the one critical touch target or hierarchy defect that actually breaks the app.
 2. **Evidence, then the smallest correction**: Each finding must cite concrete observations in the rendered Android UI (specific view, coordinate offset, touch-target bounding box, contrast ratio) and propose the minimal code edit that resolves it.
 3. **Audit does not modify**: A review of existing work reports findings and stops. Never rewrite code under an audit prompt unless explicit instruction is given.
-4. **Polish does not conceal a redesign**: Preserve the screen's architecture and functional scope. Visual treatment may change within the requested polish scope when it fixes generic or incoherent presentation. If the change would replace an approved product direction or alter navigation and behavior, state the case and seek direction before proceeding.
+4. **Polish uses Before / After / Why**: In `polish` mode, present concrete B4X edits in a compact `| Before | After | Why |` markdown table instead of multi-paragraph prose. Visual treatment may change within the requested polish scope when it fixes generic or incoherent presentation, without altering navigation or approved product direction.
 5. **One coherent pass**: Fix related layout and spacing issues together. Do not perform speculative refactoring on regions that already function well.
 6. **Stop when it is coherent**: Once the screen is visually clear, ergonomically sound, and accessible, cease modifications. Avoid endless cosmetic micro-iterations.
 
 ---
 
-## 3. Distill (Subtractive Mobile Pass)
+## 3. Distill & Design Debt Audit (Subtractive Mobile Pass)
 
 When a mobile screen feels overwhelming or clumsy, remove clutter before adding new elements:
 
 - **Strip redundant containers**: Prefer clean vertical spacing (`16dip` padding, `8dip` gap) over nesting every control inside its own `B4XDaisyCard`.
+- **Design debt audit**: Eliminate drifted gutter spacing (`12dip`/`16dip`/`20dip` mixed inconsistently), unaligned radii (`R_outer != R_inner + P`), excessive motion durations (`> 250ms`), and unmotivated hex color overrides.
+- **Grayscale-first check**: Inspect device captures desaturated (mentally or via grayscale review) to confirm Rank 1–4 hierarchy, font weight contrast, and primary CTA dominance hold without color hues.
 - **Eliminate decorative noise**: Remove arbitrary horizontal divider lines, redundant badge labels, and decorative container borders that do not aid grouping.
 - **Protect action hierarchy**: Make the main next step obvious. Use primary styling for the key action and subdued styling for secondary actions; use more than one strong action only when the task genuinely has parallel priorities.
 - **Consolidate form fields**: Group related inputs under a single `B4XDaisyFieldset` with a clear legend rather than scattering loose labels.

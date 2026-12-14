@@ -145,3 +145,11 @@ tiltCard.AddView(cardTitle.CreateView(maxW - 32dip, 36dip), 16dip, 50dip, maxW -
 y = y + tiltCard.GetComputedHeight + gap
 
 ```
+
+---
+
+## 5. Native Bitmap Sizing, Aspect Locks & Theme-Safe Icons
+
+- **Always size decoded bitmaps to target `dip` bounds:** Use `xui.LoadBitmapResize(File.DirAssets, "photo.jpg", targetW, targetH, True)` instead of unresized `LoadBitmap` so large product photos do not exhaust heap or stall scroll frames (`[PERF-BITMAP]`).
+- **Preserve concentric radii on media frames:** Match image container corner radius cleanly to parent card radius (`R_outer = R_inner + cardPadding`, per `DI-14`).
+- **Keep UI chrome icons vector/SVG:** Use monochrome SVG icons tinted via active theme foreground tokens so dark/light switching (`B4XDaisyVariants.SetActiveTheme`) preserves contrast cleanly without hardcoded light-only PNGs.

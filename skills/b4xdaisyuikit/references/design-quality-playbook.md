@@ -82,7 +82,8 @@ Native Android screens require distinct typographic scale steps:
    - **Populated**: Formatted cards, metric stats, or item lists.
    - **Empty**: Informative graphic/icon + explanatory message + CTA to add data.
    - **Error**: Clear error message + retry action button.
-5. **Purposeful Motion**: Use motion only when it clarifies cause and effect, shows where focus moved, preserves spatial continuity, or gives the hero interaction character. Keep supporting transitions quiet, interruptible where practical, and consistent with the chosen direction. Provide a way to reduce or avoid non-essential motion where the app supports it.
+5. **Purposeful Motion & Frequency Economics**: Use motion only when it clarifies cause/effect, focus, continuity, or hero character. Actions triggered frequently (`B4XDaisyDock` tab switches, search filtering, keyboard/IME submit) MUST use `0ms` transition—never delay repeat flows. Keep press feedback `<= 160ms`, `B4XDaisyVariants.ShiftSiblingsBelow` / dialog/sheet transitions `<= 250ms` with smooth decelerating (`ease-out`) settle, avoid `scale(0)` pops, and respect system reduced-motion settings cleanly.
+6. **Concentric Geometry, Optical Balance, Tabular Numbers & Bitmaps**: Follow `OuterRadius = InnerRadius + Padding` (`design-archetypes.md`), align numeric columns with fixed-width numerals without forcing monospace onto headings, apply `+1–2dip` optical nudges on asymmetric icons inside circles, and decode raster images via `LoadBitmapResize` matching view `dip` bounds so scrolling stays junk-free (`OOM`-safe).
 
 ---
 
