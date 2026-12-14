@@ -145,18 +145,18 @@ Private Sub OpenFilterSheet
     ' Add filter controls to content area
     Dim sheetTitle As B4XDaisyText
     sheetTitle.Initialize(Me, "sheetTitle")
+    sheetTitle.AddToParent(sheet.getContentView, 16dip, 16dip, Root.Width - 32dip, 36dip)
     sheetTitle.Text = "Filter Products"
     sheetTitle.Heading = "h3"
-    sheet.AddContentView(sheetTitle.getView, 16dip, 16dip, sheet.getContentWidth - 32dip, 36dip)
 
     Dim rg As B4XDaisyRadioGroup
     rg.Initialize(Me, "rg")
+    rg.AddToParent(sheet.getContentView, 16dip, 60dip, Root.Width - 32dip, 160dip)
     rg.Legend = "Sort By"
     rg.AddItem("price_asc", "Price: Low to High")
     rg.AddItem("price_desc", "Price: High to Low")
     rg.AddItem("popular", "Most Popular")
     rg.setChecked("popular")
-    sheet.AddContentView(rg.getView, 16dip, 60dip, sheet.getContentWidth - 32dip, 160dip)
 
     Wait For (sheet.Present) sheet_DidDismiss(Role As String, Data As Object)
     ' Apply selected filters
@@ -175,20 +175,20 @@ Private Sub ShowLoadingState(pnl As B4XView, W As Int, H As Int)
     Dim skAvatar As B4XDaisyDivision
     skAvatar.Initialize(Me, "skAvatar")
     skAvatar.AddToParent(pnl, 16dip, 16dip, 48dip, 48dip)
-    skAvatar.Shape = "circle"
-    skAvatar.Animated = True
+    skAvatar.Rounded = "full"
+    skAvatar.IsSkeleton = True
 
     Dim skTitle As B4XDaisyDivision
     skTitle.Initialize(Me, "skTitle")
     skTitle.AddToParent(pnl, 76dip, 16dip, W - 92dip, 20dip)
-    skTitle.Shape = "rounded"
-    skTitle.Animated = True
+    skTitle.Rounded = "md"
+    skTitle.IsSkeleton = True
 
     Dim skBody As B4XDaisyDivision
     skBody.Initialize(Me, "skBody")
     skBody.AddToParent(pnl, 76dip, 44dip, W - 140dip, 16dip)
-    skBody.Shape = "rounded"
-    skBody.Animated = True
+    skBody.Rounded = "md"
+    skBody.IsSkeleton = True
 End Sub
 
 ```

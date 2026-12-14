@@ -15,8 +15,8 @@ DaisyUI `SweetAlertIcon` component for B4X (B4A Android).
 Dim swalIcon As B4XDaisySweetAlertIcon
 swalIcon.Initialize(Me, "swalIcon")
 swalIcon.AddToParent(pnlHost, (maxW - 80dip)/2, 20dip, 80dip, 80dip)
-swalIcon.Icon = "success"
-swalIcon.PlayAnimation
+swalIcon.IconType = "success"
+swalIcon.Play
 ```
 
 ## 3. Native Composition Rules & Gotchas

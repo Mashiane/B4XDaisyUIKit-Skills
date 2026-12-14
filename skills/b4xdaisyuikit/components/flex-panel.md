@@ -16,7 +16,7 @@ Dim fp As B4XDaisyFlexPanel
 fp.Initialize(Me, "fp")
 fp.AddToParent(pnlHost, 0, 0, maxW, 150dip)
 fp.Direction = "row"
-fp.Wrap = True
+fp.WrapMode = "wrap"
 ```
 
 ## 3. Native Composition Rules & Gotchas

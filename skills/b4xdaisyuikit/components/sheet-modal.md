@@ -26,7 +26,7 @@ sheet.Animated = True
 Dim txtContent As B4XDaisyText
 txtContent.Initialize(Me, "")
 txtContent.Text = "Swipe sheet down to dismiss or up to expand full screen."
-txtContent.AddToParent(sheet.GetContentPanel, 16dip, 20dip, Root.Width - 32dip, 60dip)
+txtContent.AddToParent(sheet.getContentView, 16dip, 20dip, Root.Width - 32dip, 60dip)
 
 ' Present sheet:
 sheet.Present

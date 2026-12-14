@@ -10,7 +10,9 @@
        selected skill's registry keywords (either direction, case-insensitive).
     Exit 1 on any failure.
 #>
-param()
+param(
+  [switch]$RequireGolden
+)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $reg = Get-Content -LiteralPath (Join-Path $root 'skills-registry.json') -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -90,6 +92,9 @@ if (Test-Path $goldenPath) {
     $t = Get-Content -LiteralPath $p.FullName -Raw -Encoding UTF8
     if ($t -notmatch 'not in manifest') { $errors += "$($p.Name): probe must require 'not in manifest' refusal" }
   }
+} else {
+  $msg = "eval/golden directory absent; golden-task discovery check skipped (pass -RequireGolden in authoring repo)."
+  if ($RequireGolden) { $errors += $msg } else { Write-Host "NOTICE: $msg" }
 }
 Write-Host "discovery-check: $($rows.Count) table rows, $goldenCount golden tasks, $($errors.Count) error(s), $($warns.Count) warning(s)"
 foreach ($w in $warns) { Write-Host "WARN: $w" }

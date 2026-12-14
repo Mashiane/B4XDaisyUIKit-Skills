@@ -15,7 +15,7 @@ DaisyUI `ChatBubble` component for B4X (B4A Android).
 Dim bubble As B4XDaisyChatBubble
 bubble.Initialize(Me, "bubble")
 bubble.AddToParent(pnlHost, 12dip, 12dip, maxW - 24dip, 50dip)
-bubble.Text = "Hello! How can I help you today?"
+bubble.SetMessage("Hello! How can I help you today?")
 bubble.Variant = "primary"
 ```
 

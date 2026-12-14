@@ -18,17 +18,17 @@ boom.Initialize(Me, "boom")
 Dim sz As Int = 56dip
 Dim margin As Int = 24dip
 boom.AddToParent(Root, Root.Width - sz - margin, Root.Height - sz - margin, sz, sz)
-boom.DimBackground = True
+boom.BackdropEnabled = True
 boom.Duration = 300
 
 ' Add sub-buttons:
-boom.AddSubButton("share", "Share", "square-share-nodes-solid.svg", xui.Color_RGB(59, 130, 246))
-boom.AddSubButton("export", "Export", "file-export-solid.svg", xui.Color_RGB(16, 185, 129))
-boom.AddSubButton("delete", "Delete", "trash-solid.svg", xui.Color_RGB(239, 68, 68))
-boom.Build
+boom.AddButton("Share", "square-share-nodes-solid.svg", "share")
+boom.AddButton("Export", "file-export-solid.svg", "export")
+boom.AddButton("Delete", "trash-solid.svg", "delete")
+boom.Refresh
 
 ' Event handler:
-Private Sub boom_ButtonClicked(Index As Int, Tag As Object)
+Private Sub boom_BoomButtonClick(Index As Int, Tag As Object)
 	If B4XDaisyApp.DebugLogs Then Log("Boom button clicked: " & Index)
 End Sub
 ```

@@ -134,13 +134,13 @@ Dim badgePro As B4XDaisyBadge
 badgePro.Initialize(Me, "badgePro")
 badgePro.Text = "PRO PLAN"
 badgePro.Variant = "secondary"
-tiltCard.AddView(badgePro.getView, 16dip, 16dip, 80dip, 24dip)
+tiltCard.AddView(badgePro.CreateView(80dip, 24dip), 16dip, 16dip, 80dip, 24dip)
 
 Dim cardTitle As B4XDaisyText
 cardTitle.Initialize(Me, "cardTitle")
 cardTitle.Text = "Unlimited Cloud Storage"
 cardTitle.Heading = "h3"
-tiltCard.AddView(cardTitle.getView, 16dip, 50dip, maxW - 32dip, 36dip)
+tiltCard.AddView(cardTitle.CreateView(maxW - 32dip, 36dip), 16dip, 50dip, maxW - 32dip, 36dip)
 
 y = y + tiltCard.GetComputedHeight + gap
 

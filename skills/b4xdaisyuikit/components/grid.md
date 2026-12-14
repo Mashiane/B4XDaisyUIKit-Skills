@@ -15,7 +15,7 @@ DaisyUI `Grid` component for B4X (B4A Android).
 Dim grid As B4XDaisyGrid
 grid.Initialize(Me, "grid")
 grid.AddToParent(pnlHost, 0, 0, maxW, 200dip)
-grid.Columns = 3
+grid.Cols = 3
 grid.Gap = 8dip
 ```
 
