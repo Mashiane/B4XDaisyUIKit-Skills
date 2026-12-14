@@ -1,4 +1,4 @@
-﻿# ⚡ B4XDaisyUIKit-Skills
+# ⚡ B4XDaisyUIKit-Skills
 
 > **Supercharge Claude Code, Antigravity, OpenCode, Codex & AI Coding Agents to build 100% native B4A (Android) apps with DaisyUI / Tailwind CSS design semantics.**
 
