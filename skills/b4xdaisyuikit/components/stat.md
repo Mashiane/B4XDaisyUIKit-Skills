@@ -13,7 +13,7 @@ DaisyUI `Stat` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `Component` | ``stats`` | Member | `.SetComponent(...)` | Native configuration |
+| `Component` | ``stats`` | — | — | CSS concept only; no public SetComponent API. |
 | `Part` | ``stat`, `stat-title`, `stat-value`, `stat-desc`, `stat-figure`, `stat-actions`` | Member | `.SetPart(...)` | Native configuration |
 | `Direction` | ``stats-horizontal`, `stats-vertical`` | Member | `.SetDirection(...)` | Native configuration |
 

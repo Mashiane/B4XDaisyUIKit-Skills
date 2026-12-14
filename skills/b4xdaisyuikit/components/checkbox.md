@@ -13,7 +13,7 @@ DaisyUI `Checkbox` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``checkbox`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``checkbox`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``checkbox-primary`, `checkbox-secondary`, `checkbox-accent`, `checkbox-neutral`, `checkbox-success`, `checkbox-warning`, `checkbox-info`, `checkbox-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `size` | ``checkbox-xs`, `checkbox-sm`, `checkbox-md`, `checkbox-lg`, `checkbox-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 

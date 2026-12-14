@@ -13,7 +13,7 @@ DaisyUI `Fieldset` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `Component` | ``fieldset`, `label`` | Member | `.SetComponent(...)` | Native configuration |
+| `Component` | ``fieldset`, `label`` | — | — | CSS concept only; no public SetComponent API. |
 | `Parts` | ``fieldset-legend`` | Member | `.SetParts(...)` | Native configuration |
 
 ### Web DaisyUI HTML Syntax

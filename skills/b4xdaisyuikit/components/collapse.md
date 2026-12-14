@@ -13,7 +13,7 @@ DaisyUI `Collapse` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``collapse`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``collapse`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``collapse-title`, `collapse-content`` | Sub-Panel | `getContentView` | Mount child views inside target sub-panel |
 | `modifier` | ``collapse-arrow`, `collapse-plus`, `collapse-open`, `collapse-close`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 

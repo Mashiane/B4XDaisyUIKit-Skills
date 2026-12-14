@@ -3,15 +3,16 @@
     Conformance + API + coverage + compile-readiness + UX quality gate for a generated B4XDaisyUIKit app.
 
 .DESCRIPTION
-    Five checks against the frozen component manifest and the extracted API cheat sheet:
+    Five checks against the frozen component manifest and the extracted API corpus:
       1. CONFORMANCE  - every B4XDaisy* type referenced in the app's .bas files
                          exists in component-manifest.md. Reports invented APIs.
                          The manifest is the ONLY source of type existence; component
                          guides never expand the authoritative component universe.
       2. API MEMBERS  - every member invoked on a component-typed variable
-                         (Dim x As B4XDaisy*) must exist in that component's extracted
-                         API (api-cheat-sheet.md): method, property setter/getter,
-                         public field, or declared event. Unknown members FAIL.
+                         (Private/Public/Dim x As B4XDaisy*) must exist in that
+                         component's extracted API (component-api/events/properties.json):
+                         method, property, public field, or declared event. Unknown
+                         members and wrong method/event argument counts FAIL.
                          Standard B4A View members are allowlisted.
       3. DOCUMENTED-ONLY - use of components the manifest marks Documented-only
                          FAILS unless listed in <AppFolder>\approved-components.json.
@@ -22,8 +23,8 @@
 
     Exit code 0 = pass, 1 = fail. Fail = do not ship.
 
-    NOTE: member scanning is regex-based over raw .bas text (comments included);
-    commented-out member calls are scanned like real code.
+    NOTE: member scanning is regex-based. Apostrophe/Rem comments and string
+    literals are excluded, but unusual multiline syntax may not be parsed.
 
 .PARAMETER AppFolder
     The generated app folder (contains <AppName>.b4a + B4XMainPage.bas + page .bas).
@@ -31,10 +32,15 @@
 .PARAMETER Manifest
     Path to component-manifest.md. Defaults to the sibling b4xdaisyuikit skill manifest.
 
-.PARAMETER ApiCheatSheet
-    Path to api-cheat-sheet.md (extracted library API). Defaults to the sibling
-    references folder. If missing, the gate fails closed (exit 1): member
-    existence cannot be verified without the corpus.
+.PARAMETER ApiCatalog
+    Path to component-api.json. Defaults beside the manifest. Missing or
+    incomplete API corpus files block verification (exit 1).
+
+.PARAMETER ApiEvents
+    Path to component-events.json. Defaults beside the manifest.
+
+.PARAMETER ApiProperties
+    Path to component-properties.json. Defaults beside the manifest.
 
 .EXAMPLE
     ./verify-conformance.ps1 -AppFolder C:\b4a\workspace\MyStore
@@ -42,16 +48,109 @@
 
 param(
     [Parameter(Mandatory = $true)][string]$AppFolder,
-    [string]$Manifest = ""
+    [string]$Manifest = "",
+    [string]$ApiCatalog = "",
+    [string]$ApiEvents = "",
+    [string]$ApiProperties = ""
 )
 
 $ErrorActionPreference = "Stop"
 $exitCode = 0
 
+function Get-TopLevelArgumentCount([string]$Text) {
+    if ([string]::IsNullOrWhiteSpace($Text)) { return 0 }
+
+    $count = 1
+    $depth = 0
+    $inString = $false
+    for ($i = 0; $i -lt $Text.Length; $i++) {
+        $ch = $Text[$i]
+        if ($inString) {
+            if ($ch -eq '"') {
+                if ($i + 1 -lt $Text.Length -and $Text[$i + 1] -eq '"') { $i++ }
+                else { $inString = $false }
+            }
+            continue
+        }
+        if ($ch -eq '"') { $inString = $true; continue }
+        if ($ch -eq '(') { $depth++; continue }
+        if ($ch -eq ')') { $depth--; continue }
+        if ($ch -eq ',' -and $depth -eq 0) { $count++ }
+    }
+    return $count
+}
+
+function Get-CallArgumentCount([string]$Text, [int]$OpenParenIndex) {
+    $depth = 0
+    $commas = 0
+    $hasArgument = $false
+    $inString = $false
+    for ($i = $OpenParenIndex; $i -lt $Text.Length; $i++) {
+        $ch = $Text[$i]
+        if ($inString) {
+            if ($ch -eq '"') {
+                if ($i + 1 -lt $Text.Length -and $Text[$i + 1] -eq '"') { $i++ }
+                else { $inString = $false }
+            }
+            continue
+        }
+        if ($ch -eq '"') { $inString = $true; $hasArgument = $true; continue }
+        if ($ch -eq '(') {
+            $depth++
+            if ($depth -gt 1) { $hasArgument = $true }
+            continue
+        }
+        if ($ch -eq ')') {
+            $depth--
+            if ($depth -eq 0) {
+                if (-not $hasArgument) { return 0 }
+                return ($commas + 1)
+            }
+            continue
+        }
+        if ($depth -eq 1 -and $ch -eq ',') { $commas++; continue }
+        if ($depth -eq 1 -and -not [char]::IsWhiteSpace($ch)) { $hasArgument = $true }
+    }
+    return -1
+}
+
+function Get-B4XExecutableText([string]$Text) {
+    $result = New-Object System.Collections.Generic.List[string]
+    foreach ($line in ($Text -split "`r?`n")) {
+        if ($line -match '^\s*Rem(?:\s|$)') { $result.Add(""); continue }
+        $builder = New-Object System.Text.StringBuilder
+        $inString = $false
+        for ($i = 0; $i -lt $line.Length; $i++) {
+            $ch = $line[$i]
+            if ($inString) {
+                if ($ch -eq '"') {
+                    if ($i + 1 -lt $line.Length -and $line[$i + 1] -eq '"') {
+                        [void]$builder.Append('""')
+                        $i++
+                    } else {
+                        [void]$builder.Append('"')
+                        $inString = $false
+                    }
+                }
+                continue
+            }
+            if ($ch -eq "'") { break }
+            if ($ch -eq '"') {
+                [void]$builder.Append('"')
+                $inString = $true
+                continue
+            }
+            [void]$builder.Append($ch)
+        }
+        $result.Add($builder.ToString())
+    }
+    return [regex]::Replace(($result -join "`n"), '"(?:""|[^"])*"', '""')
+}
+
 if ([string]::IsNullOrWhiteSpace($Manifest)) {
     $Manifest = Join-Path $PSScriptRoot "..\..\b4xdaisyuikit\references\component-manifest.md"
 }
-if (-not (Test-Path $Manifest)) {
+if (-not (Test-Path -LiteralPath $Manifest)) {
     Write-Host "ERROR: manifest not found: $Manifest" -ForegroundColor Red
     exit 1
 }
@@ -63,12 +162,14 @@ if (-not (Test-Path $AppFolder)) {
 
 $manifestText = Get-Content $Manifest -Raw
 
-# --- Known = every B4XDaisy* token declared in the MANIFEST ONLY.
-# Component guides (.md) must never expand the authoritative component universe,
-# otherwise prose mentions of retired/renamed components would become "valid".
+# --- Known classes come only from the manifest support index. ---
 $known = New-Object System.Collections.Generic.HashSet[string]
-foreach ($m in [regex]::Matches($manifestText, 'B4XDaisy[A-Za-z0-9_]+')) {
-    [void]$known.Add($m.Value)
+$manifestComponents = New-Object System.Collections.Generic.HashSet[string]
+foreach ($line in ($manifestText -split "`n")) {
+    if ($line -match '^\|\s*(B4XDaisy[A-Za-z0-9_]+)\s*\|') {
+        [void]$known.Add($Matches[1])
+        [void]$manifestComponents.Add($Matches[1])
+    }
 }
 
 # --- Documented-only set = Support index status column (components only) ---
@@ -82,71 +183,110 @@ foreach ($line in ($manifestText -split "`n")) {
 Write-Host "Manifest known B4XDaisy* tokens: $($known.Count) ($($docOnly.Count) Documented-only components)" -ForegroundColor Gray
 Write-Host "Severity: [P0]=ship-blocker (exit 1)  [P2]=advisory (exit 0)" -ForegroundColor Gray
 
-# --- API corpus: parse api-cheat-sheet.md into component -> member map.
-# Only the extracted library API establishes member existence; documentation prose
-# may explain an API but never establish that it exists.
-$ApiCheatSheetPath = Join-Path (Split-Path $Manifest) "api-cheat-sheet.md"
-$apiMembers = @{}      # component (lower) -> HashSet[lowercase member]
-$apiEvents  = @{}      # component (lower) -> HashSet[lowercase event]
-$apiStructs = @{}      # struct type (lower) -> HashSet[lowercase field names]
-$apiMissing = $true
-if (Test-Path $ApiCheatSheetPath) {
-    $apiMissing = $false
-    $cheat = Get-Content $ApiCheatSheetPath
-    $currentComp = $null
-    $section = ""
-    foreach ($line in $cheat) {
-        if ($line -match '^\s*##\s+(B4XDaisy[A-Za-z0-9_]+)\s*$') {
-            $currentComp = $Matches[1].ToLowerInvariant()
-            if (-not $apiMembers.ContainsKey($currentComp)) {
-                $apiMembers[$currentComp] = New-Object System.Collections.Generic.HashSet[string]
-                $apiEvents[$currentComp]  = New-Object System.Collections.Generic.HashSet[string]
-            }
-            $section = ""
+if ([string]::IsNullOrWhiteSpace($ApiCatalog)) { $ApiCatalog = Join-Path (Split-Path $Manifest) "component-api.json" }
+if ([string]::IsNullOrWhiteSpace($ApiEvents)) { $ApiEvents = Join-Path (Split-Path $Manifest) "component-events.json" }
+if ([string]::IsNullOrWhiteSpace($ApiProperties)) { $ApiProperties = Join-Path (Split-Path $Manifest) "component-properties.json" }
+
+$apiFiles = @($ApiCatalog, $ApiEvents, $ApiProperties)
+foreach ($path in $apiFiles) {
+    if (-not (Test-Path -LiteralPath $path)) {
+        Write-Host "BLOCKED: required API corpus file is missing: $path" -ForegroundColor Red
+        exit 1
+    }
+}
+try {
+    $apiCatalogData = Get-Content -LiteralPath $ApiCatalog -Raw | ConvertFrom-Json
+    $apiEventData = Get-Content -LiteralPath $ApiEvents -Raw | ConvertFrom-Json
+    $apiPropertyData = Get-Content -LiteralPath $ApiProperties -Raw | ConvertFrom-Json
+} catch {
+    Write-Host "ERROR: unable to parse required API corpus: $($_.Exception.Message)" -ForegroundColor Red
+    exit 1
+}
+if ($null -eq $apiCatalogData.components -or $null -eq $apiEventData.components -or $null -eq $apiPropertyData.components) {
+    Write-Host "ERROR: API corpus files must each contain a components object." -ForegroundColor Red
+    exit 1
+}
+
+$apiMethods = @{}       # component (lower) -> method (lower) -> HashSet[int] arities
+$apiPropertiesByClass = @{} # component (lower) -> HashSet[lowercase property/field]
+$apiEventsByClass = @{} # component (lower) -> event (lower) -> arity
+$apiStructs = @{}       # struct type (lower) -> HashSet[lowercase field names]
+$corpusErrors = @()
+
+foreach ($component in $apiCatalogData.components.PSObject.Properties) {
+    $className = $component.Name
+    $classKey = $className.ToLowerInvariant()
+    $apiMethods[$classKey] = @{}
+    foreach ($method in @($component.Value)) {
+        if ($null -eq $method.signature -or
+            $method.signature -notmatch '^\s*([A-Za-z_][A-Za-z0-9_]*)\s*(?:\((.*)\))?(?:\s+As\s+.+)?\s*$') {
+            $corpusErrors += "$ApiCatalog`: malformed method signature for $className"
             continue
         }
-        if ($null -eq $currentComp) { continue }
-        if ($line -match '^\s*###\s+(.+?)\s*$') { $section = $Matches[1]; continue }
-
-        if ($line -match '^\s*[-|]\s*`([^`]+)`') {
-            $decl = $Matches[1].Trim()
-            if ($section -eq "Types") {
-                # Struct declared inside the class: name + verbatim field names.
-                $typeName = ($decl -split '\(')[0].Trim()
-                [void]$known.Add($typeName)
-                $fields = New-Object System.Collections.Generic.HashSet[string]
-                if ($decl -match '\((.*)\)') {
-                    foreach ($fp in ($Matches[1] -split ',')) {
-                        $fn = ($fp -split '\s+As\s+')[0].Trim()
-                        if ($fn) { [void]$fields.Add($fn.ToLowerInvariant()) }
-                    }
-                }
-                $apiStructs[$typeName.ToLowerInvariant()] = $fields
-            }
-            elseif ($section -eq "Events") {
-                $ev = ($decl -split '\(')[0].Trim()
-                [void]$apiEvents[$currentComp].Add($ev.ToLowerInvariant())
-                [void]$apiMembers[$currentComp].Add($ev.ToLowerInvariant())
-            }
-            elseif ($section -eq "Public Methods") {
-                # Extraction quirk: "getHeightAs Int" / "ViewAs B4XView" merge the
-                # member name with a trailing "As Type" when there are no parens.
-                if ($decl -match '^([A-Za-z_][A-Za-z0-9_]*?)\s*(\(.*\))?( As .*)?$') {
-                    $mName = $Matches[1]
-                    if ($mName -and $mName.Trim() -ne "") {
-                        [void]$apiMembers[$currentComp].Add($mName.ToLowerInvariant())
-                    }
-                }
-            }
-            elseif ($section -eq "Designer Properties") {
-                # Property key K implies setter setK and getter getK.
-                if ($decl -match '^[A-Za-z_][A-Za-z0-9_]*$') {
-                    [void]$apiMembers[$currentComp].Add(("set" + $decl).ToLowerInvariant())
-                    [void]$apiMembers[$currentComp].Add(("get" + $decl).ToLowerInvariant())
-                }
-            }
+        $methodName = $Matches[1].ToLowerInvariant()
+        $arity = Get-TopLevelArgumentCount $Matches[2]
+        if (-not $apiMethods[$classKey].ContainsKey($methodName)) {
+            $apiMethods[$classKey][$methodName] = New-Object 'System.Collections.Generic.HashSet[int]'
         }
+        [void]$apiMethods[$classKey][$methodName].Add($arity)
     }
+}
+
+foreach ($component in $apiEventData.components.PSObject.Properties) {
+    $classKey = $component.Name.ToLowerInvariant()
+    $apiEventsByClass[$classKey] = @{}
+    foreach ($event in @($component.Value)) {
+        if ($null -eq $event.signature -or
+            $event.signature -notmatch '^\s*([A-Za-z_][A-Za-z0-9_]*)\s*(?:\((.*)\))?\s*$') {
+            $corpusErrors += "$ApiEvents`: malformed event signature for $($component.Name)"
+            continue
+        }
+        $eventName = $Matches[1].ToLowerInvariant()
+        $apiEventsByClass[$classKey][$eventName] = Get-TopLevelArgumentCount $Matches[2]
+    }
+}
+
+foreach ($component in $apiPropertyData.components.PSObject.Properties) {
+    $classKey = $component.Name.ToLowerInvariant()
+    $apiPropertiesByClass[$classKey] = New-Object 'System.Collections.Generic.HashSet[string]'
+    foreach ($property in @($component.Value.designer)) {
+        if ($property.key) { [void]$apiPropertiesByClass[$classKey].Add(([string]$property.key).ToLowerInvariant()) }
+    }
+    foreach ($field in @($component.Value.fields)) {
+        if ($field.name) { [void]$apiPropertiesByClass[$classKey].Add(([string]$field.name).ToLowerInvariant()) }
+    }
+    foreach ($type in @($component.Value.types)) {
+        if (-not $type.name) { continue }
+        $typeName = ([string]$type.name).ToLowerInvariant()
+        $fields = New-Object 'System.Collections.Generic.HashSet[string]'
+        foreach ($field in @($type.fields)) {
+            if ($field.name) { [void]$fields.Add(([string]$field.name).ToLowerInvariant()) }
+        }
+        $apiStructs[$typeName] = $fields
+        if ($type.name -match '^B4XDaisy[A-Za-z0-9_]+$') { [void]$known.Add([string]$type.name) }
+    }
+}
+
+$apiClassNames = New-Object System.Collections.Generic.HashSet[string]
+foreach ($name in $apiCatalogData.components.PSObject.Properties.Name) { [void]$apiClassNames.Add($name) }
+$apiEventClassNames = New-Object System.Collections.Generic.HashSet[string]
+foreach ($name in $apiEventData.components.PSObject.Properties.Name) { [void]$apiEventClassNames.Add($name) }
+$apiPropertyClassNames = New-Object System.Collections.Generic.HashSet[string]
+foreach ($name in $apiPropertyData.components.PSObject.Properties.Name) { [void]$apiPropertyClassNames.Add($name) }
+foreach ($name in $manifestComponents) {
+    if (-not $apiClassNames.Contains($name) -or
+        -not $apiEventClassNames.Contains($name) -or
+        -not $apiPropertyClassNames.Contains($name)) {
+        $corpusErrors += "API corpus has no complete entry for manifest component $name"
+    }
+}
+foreach ($name in $apiClassNames) {
+    if (-not $manifestComponents.Contains($name)) { $corpusErrors += "API corpus contains component absent from manifest: $name" }
+}
+if ($corpusErrors.Count -gt 0) {
+    Write-Host "ERROR: API corpus integrity check failed:" -ForegroundColor Red
+    foreach ($problem in $corpusErrors) { Write-Host "  - $problem" -ForegroundColor Red }
+    exit 1
 }
 
 # Standard B4A/B4XView members usable on any view or object wrapper.
@@ -174,9 +314,11 @@ if ($basFiles.Count -eq 0) {
 # --- CONFORMANCE + DOCUMENTED-ONLY: scan As B4XDaisy* refs ---
 $referenced = New-Object System.Collections.Generic.HashSet[string]
 $refByFile = @{}
+$codeByFile = @{}
 foreach ($f in $basFiles) {
-    $text = Get-Content $f.FullName -Raw
-    $matches = [regex]::Matches($text, 'B4XDaisy[A-Za-z0-9_]+')
+    $code = Get-B4XExecutableText (Get-Content $f.FullName -Raw)
+    $codeByFile[$f.FullName] = $code
+    $matches = [regex]::Matches($code, 'B4XDaisy[A-Za-z0-9_]+')
     foreach ($m in $matches) {
         [void]$referenced.Add($m.Value)
         if (-not $refByFile.ContainsKey($m.Value)) { $refByFile[$m.Value] = @() }
@@ -238,67 +380,92 @@ if ($docUsed.Count -eq 0) {
 $apiProblems = @()
 Write-Host ""
 Write-Host "=== [P0] API MEMBERS (member-level verification vs extracted library API) ===" -ForegroundColor Cyan
-if ($apiMissing) {
-    Write-Host "ERROR: api-cheat-sheet.md not found at $ApiCheatSheetPath" -ForegroundColor Red
-    Write-Host "ERROR: API corpus missing - cannot verify members. Failing closed." -ForegroundColor Red
-    exit 1
+$variableDeclaration = '(?im)^\s*(?:(?:Private|Public|Dim)\s+)?([A-Za-z_][A-Za-z0-9_]*)\s+As\s+(B4XDaisy[A-Za-z0-9_]*)\b'
+foreach ($f in $basFiles) {
+    $code = $codeByFile[$f.FullName]
+    $varTypes = @{}
+    foreach ($dm in [regex]::Matches($code, $variableDeclaration)) {
+        $v = $dm.Groups[1].Value.ToLowerInvariant()
+        $t = $dm.Groups[2].Value.ToLowerInvariant()
+        if (-not $varTypes.ContainsKey($v)) { $varTypes[$v] = New-Object System.Collections.Generic.HashSet[string] }
+        [void]$varTypes[$v].Add($t)
+    }
+    if ($varTypes.Count -eq 0) { continue }
+
+    foreach ($am in [regex]::Matches($code, '(?i)(?<![A-Za-z0-9_\.])([a-z_][a-z0-9_]*)\.([a-z_][a-z0-9_]*)')) {
+        $v = $am.Groups[1].Value.ToLowerInvariant()
+        if (-not $varTypes.ContainsKey($v)) { continue }
+        $member = $am.Groups[2].Value.ToLowerInvariant()
+        $afterMember = $am.Index + $am.Length
+        while ($afterMember -lt $code.Length -and [char]::IsWhiteSpace($code[$afterMember])) { $afterMember++ }
+        $isCall = $afterMember -lt $code.Length -and $code[$afterMember] -eq '('
+        $argumentCount = -1
+        if ($isCall) { $argumentCount = Get-CallArgumentCount $code $afterMember }
+        $ok = $false
+        $reason = ""
+        foreach ($t in $varTypes[$v]) {
+            if ($isCall) {
+                if ($argumentCount -lt 0) {
+                    $reason = "has an unterminated argument list"
+                    continue
+                }
+                if ($apiMethods.ContainsKey($t) -and $apiMethods[$t].ContainsKey($member)) {
+                    if ($apiMethods[$t][$member].Contains($argumentCount)) { $ok = $true; break }
+                    $expected = @($apiMethods[$t][$member] | Sort-Object) -join " or "
+                    $reason = "expects $expected argument(s), got $argumentCount"
+                } else {
+                    $reason = "is not a public method"
+                }
+                continue
+            }
+
+            if ($builtinMembers.Contains($member)) { $ok = $true; break }
+            if ($apiPropertiesByClass.ContainsKey($t) -and $apiPropertiesByClass[$t].Contains($member)) {
+                $ok = $true
+                break
+            }
+            if ($apiMethods.ContainsKey($t) -and
+                (($apiMethods[$t].ContainsKey("get$member") -and $apiMethods[$t]["get$member"].Contains(0)) -or
+                 ($apiMethods[$t].ContainsKey("set$member") -and $apiMethods[$t]["set$member"].Contains(1)) -or
+                 ($apiMethods[$t].ContainsKey($member) -and $apiMethods[$t][$member].Contains(0)))) {
+                $ok = $true
+                break
+            }
+            if ($apiStructs.ContainsKey($t) -and $apiStructs[$t].Contains($member)) { $ok = $true; break }
+            $reason = "is not in the public API"
+        }
+        if (-not $ok) {
+            $apiProblems += "$($f.Name): '$($am.Groups[2].Value)' $reason on [$($varTypes[$v] -join ', ')] (variable '$($am.Groups[1].Value)')"
+        }
+    }
+
+    $handlerPattern = '(?im)^\s*(?:(?:Private|Public)\s+)?Sub\s+([a-z_][a-z0-9_]*)_([A-Za-z0-9_]+)\s*\(([^)]*)\)'
+    foreach ($sm in [regex]::Matches($code, $handlerPattern)) {
+        $v = $sm.Groups[1].Value.ToLowerInvariant()
+        if (-not $varTypes.ContainsKey($v)) { continue }
+        $ev = $sm.Groups[2].Value.ToLowerInvariant()
+        if ($builtinEvents.Contains($ev)) { continue }
+        $handlerArity = Get-TopLevelArgumentCount $sm.Groups[3].Value
+        $ok = $false
+        $reason = "is not declared"
+        foreach ($t in $varTypes[$v]) {
+            if ($apiEventsByClass.ContainsKey($t) -and $apiEventsByClass[$t].ContainsKey($ev)) {
+                $expectedArity = $apiEventsByClass[$t][$ev]
+                if ($handlerArity -eq $expectedArity) { $ok = $true; break }
+                $reason = "declares $expectedArity argument(s), handler has $handlerArity"
+            }
+        }
+        if (-not $ok) {
+            $apiProblems += "$($f.Name): event handler Sub $($sm.Groups[1].Value)_$($sm.Groups[2].Value) $reason for [$($varTypes[$v] -join ', ')]"
+        }
+    }
+}
+if ($apiProblems.Count -eq 0) {
+    Write-Host "PASS: API members and event handlers match the extracted signatures" -ForegroundColor Green
 } else {
-    foreach ($f in $basFiles) {
-        $text = Get-Content $f.FullName -Raw
-        # Map variable name -> set of B4XDaisy component types declared in this file.
-        # Union across scopes (Class_Globals + subs) only loosens acceptance, never tightens.
-        $varTypes = @{}
-        foreach ($dm in [regex]::Matches($text, '(?im)^\s*Dim\s+([A-Za-z_][A-Za-z0-9_]*)\s+As\s+(B4XDaisy[A-Za-z0-9_]*)')) {
-            $v = $dm.Groups[1].Value.ToLowerInvariant()
-            $t = $dm.Groups[2].Value.ToLowerInvariant()
-            if (-not $varTypes.ContainsKey($v)) { $varTypes[$v] = New-Object System.Collections.Generic.HashSet[string] }
-            [void]$varTypes[$v].Add($t)
-        }
-        if ($varTypes.Count -eq 0) { continue }
-
-        # Member access: <var>.<member> must exist in the component's extracted API.
-        # set<Name>/get<Name> count for property-style access; standard B4A View
-        # members are allowlisted.
-        foreach ($am in [regex]::Matches($text, '(?i)(?<![A-Za-z0-9_\.])([a-z_][a-z0-9_]*)\.([a-z_][a-z0-9_]*)')) {
-            $v = $am.Groups[1].Value.ToLowerInvariant()
-            if (-not $varTypes.ContainsKey($v)) { continue }
-            $member = $am.Groups[2].Value.ToLowerInvariant()
-            if ($builtinMembers.Contains($member)) { continue }
-            $ok = $false
-            foreach ($t in $varTypes[$v]) {
-                if ($apiMembers.ContainsKey($t) -and
-                    ($apiMembers[$t].Contains($member) -or
-                     $apiMembers[$t].Contains("get$member") -or
-                     $apiMembers[$t].Contains("set$member"))) { $ok = $true; break }
-                if ($apiStructs.ContainsKey($t) -and $apiStructs[$t].Contains($member)) { $ok = $true; break }
-            }
-            if (-not $ok) {
-                $apiProblems += "$($f.Name): '$($am.Groups[2].Value)' is not in the extracted API of [$($varTypes[$v] -join ', ')] (variable '$($am.Groups[1].Value)')"
-            }
-        }
-
-        # Event handlers: Sub <var>_<EventName>( must reference a declared or standard event.
-        foreach ($sm in [regex]::Matches($text, '(?im)^\s*(?:Private\s+|Public\s+)?Sub\s+([a-z_][a-z0-9_]*)_([A-Za-z0-9_]+)\s*\(')) {
-            $v = $sm.Groups[1].Value.ToLowerInvariant()
-            if (-not $varTypes.ContainsKey($v)) { continue }
-            $ev = $sm.Groups[2].Value.ToLowerInvariant()
-            if ($builtinEvents.Contains($ev)) { continue }
-            $ok = $false
-            foreach ($t in $varTypes[$v]) {
-                if ($apiEvents.ContainsKey($t) -and $apiEvents[$t].Contains($ev)) { $ok = $true; break }
-            }
-            if (-not $ok) {
-                $apiProblems += "$($f.Name): event handler Sub $($sm.Groups[1].Value)_$($sm.Groups[2].Value) handles an event not declared by [$($varTypes[$v] -join ', ')]"
-            }
-        }
-    }
-    if ($apiProblems.Count -eq 0) {
-        Write-Host "PASS: all member calls on B4XDaisy* variables exist in the extracted API" -ForegroundColor Green
-    } else {
-        $exitCode = 1
-        Write-Host "FAIL: $($apiProblems.Count) unknown API member(s)/event(s):" -ForegroundColor Red
-        foreach ($p in $apiProblems) { Write-Host "  - $p" -ForegroundColor Red }
-    }
+    $exitCode = 1
+    Write-Host "FAIL: $($apiProblems.Count) API member/event problem(s):" -ForegroundColor Red
+    foreach ($p in $apiProblems) { Write-Host "  - $p" -ForegroundColor Red }
 }
 
 # --- COMPILE-READINESS: project file + module wiring + file groups + headers ---

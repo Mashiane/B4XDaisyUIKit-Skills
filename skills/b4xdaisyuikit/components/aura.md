@@ -13,7 +13,7 @@ DaisyUI `Aura` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``aura`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``aura`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``aura-dual`, `aura-rainbow`, `aura-holo`, `aura-gold`, `aura-silver`, `aura-glow`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `size` | ``aura-xs`, `aura-sm`, `aura-md`, `aura-lg`, `aura-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 

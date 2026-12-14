@@ -13,7 +13,7 @@ DaisyUI `Diff` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``diff`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``diff`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``diff-item-1`, `diff-item-2`, `diff-resizer`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 
 ### Web DaisyUI HTML Syntax

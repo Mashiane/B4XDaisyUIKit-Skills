@@ -13,7 +13,7 @@ DaisyUI `Indicator` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``indicator`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``indicator`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``indicator-item`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `placement` | ``indicator-start`, `indicator-center`, `indicator-end`, `indicator-top`, `indicator-middle`, `indicator-bottom`` | Member | `.SetPlacement(...)` | Native configuration |
 

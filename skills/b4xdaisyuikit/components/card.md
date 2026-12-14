@@ -13,7 +13,7 @@ DaisyUI `Card` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``card`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``card`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``card-title`, `card-body`, `card-actions`` | Sub-Panel | `getTitleContainer`, `getBodyContainer`, `getActionsContainer` | Mount child views inside target sub-panel |
 | `style` | ``card-border`, `card-dash`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `modifier` | ``card-side`, `image-full`` | Property | `.LayoutMode = "side"` | Places media/figure alongside body |

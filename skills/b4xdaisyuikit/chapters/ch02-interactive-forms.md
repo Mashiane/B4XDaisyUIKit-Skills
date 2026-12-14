@@ -129,9 +129,11 @@ End Sub
 
 ---
 
-## 🔒 FORM VALIDATION & ASYNC POCKETBASE WORKFLOWS [511]
+## 🔒 FORM VALIDATION & DATA SERIALIZATION [511]
 
-Validation follows the B4XPage demo methodology: call `Validate()` on each required component directly and branch on its boolean (evidence: `B4XPageRange.bas:492-504`, `B4XPageRating.bas:510-522`). Do NOT use `B4XDaisyVariants.ValidateRequiredControls(Parent)` — it recurses into native `TextView` children and silently no-ops; see [negative-knowledge.md](../references/negative-knowledge.md) §3a. Successful fields serialize maps asynchronously directly to `B4XDaisyPocketBase` [521, 526]:
+Validation follows the B4XPage demo methodology: call `Validate()` on each required component directly and branch on its boolean (evidence: `B4XPageRange.bas:492-504`, `B4XPageRating.bas:510-522`). Do NOT use `B4XDaisyVariants.ValidateRequiredControls(Parent)` — it recurses into native `TextView` children and silently no-ops; see [negative-knowledge.md](../references/negative-knowledge.md) §3a.
+
+The extracted public API for `B4XDaisyPocketBase` contains only `Initialize`, `ListKeys`, and `GetJWTPayload`. It does not expose `SetField`, `CREATE`, or `Success`; this example validates and serializes the form but intentionally does not implement persistence. Use a separately verified HTTP integration for writes.
 
 ```b4x
 Private Sub btnSave_Click(Tag As Object)
@@ -148,44 +150,13 @@ Private Sub btnSave_Click(Tag As Object)
     
     ' 2. Pack form data into map object
     Dim payload As Map = CreateMap( _
-        "name"
-        inputName.getText, _
-        "role"
-        selectRole.getSelectedValue, _
-        "tech_stack"
-        badgesTech.getSelected, _
-        "agreed"
-        toggleTerms.getChecked _
+        "name": inputName.Text, _
+        "role": selectRole.SelectedValue, _
+        "tech_stack": badgesTech.Selected, _
+        "agreed": toggleTerms.Checked _
     )
     
-    ' 3. Perform Async pocketbase create-record promise
-    SaveProfileToDatabase(payload)
-End Sub
-
-Private Sub SaveProfileToDatabase(ProfileMap As Map)
-    ' Show non-blocking spinner loading block
-    B4XPages.MainPage.AppLoader.Show(Root.Parent)
-    
-    Dim pb As B4XDaisyPocketBase
-    pb.Initialize(Me, "pb", "https://my-daisy-backend.net", "profiles")
-    ' Set fields from profile map
-    For Each k As String In ProfileMap.Keys
-        pb.SetField(k, ProfileMap.Get(k))
-    Next
-    
-    ' Fire Async HTTP request and Wait For response completion
-    Wait For (pb.CREATE) Complete (res As Map)
-    
-    ' Hide loader block
-    B4XPages.MainPage.AppLoader.Hide
-    
-    If pb.Success Then
-        ' Trigger Swal Confirmation dialog and wait for backdrop dismiss
-        Wait For (B4XPages.MainPage.ShowSwalAlert("Success", "Account has been registered successfully.", "success", True)) Complete (res2 As Object)
-        B4XPages.ClosePage(Me)
-    Else
-        B4XPages.MainPage.ShowToastError("Database error. Please try again.", True)
-    End If
+    ' 3. Continue with a separately verified HTTP persistence layer.
 End Sub
 
 ```

@@ -13,7 +13,7 @@ DaisyUI `Radio` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``radio`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``radio`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``radio-neutral`, `radio-primary`, `radio-secondary`, `radio-accent`, `radio-success`, `radio-warning`, `radio-info`, `radio-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `size` | ``radio-xs`, `radio-sm`, `radio-md`, `radio-lg`, `radio-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 

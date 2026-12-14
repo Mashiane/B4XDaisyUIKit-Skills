@@ -43,7 +43,7 @@ pwsh -File <skill>/references/verify-conformance.ps1 -AppFolder C:\b4a\workspace
 Exit 0 = pass, 1 = fail.
 
 1. **Component conformance:** Every `B4XDaisy*` type referenced in `.bas` files must exist in `component-manifest.md`.
-2. **API-member conformance:** Every member/event on a `Dim x As B4XDaisy*` variable must exist in the extracted API corpus.
+2. **API-member conformance:** Every member/event on a `Private`, `Public`, or `Dim` `B4XDaisy*` variable must exist in the extracted API corpus, with method and event argument counts matching the recorded signatures.
 3. **Documented-only:** Fails on `Documented-only` components unless listed in `<AppFolder>\approved-components.json`.
 4. **Compile-readiness:** Verifies `ModuleN=` / `NumberOfModules`, `B4XMainPage` presence, `FileN=` / `FileGroupN=Default Group` / `Files\`, `#AdditionalRes` targets, `Build1=` on line 1 of `.b4a`, and `B4A=true` on line 1 of every `.bas`.
 5. **Static Layout & UX Gate:** Verifies `pageScroll.AutoFit` (`RULE-LAYOUT-003`), direct `navbar.BringToFront` (`RULE-INTERACT-001`), non-empty `Catch` logging (`RULE-CODE-002`), `DisallowParentIntercept` for nested gesture views (`RULE-INTERACT-002`), Hungarian prefixes (`RULE-CODE-001`), `pageScroll.Clear` (`RULE-LAYOUT-001`), and `dip` units (`RULE-ANTI-003`).

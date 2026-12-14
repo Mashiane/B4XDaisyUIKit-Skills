@@ -13,7 +13,7 @@ DaisyUI `Tooltip` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``tooltip`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``tooltip`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``tooltip-content`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `modifier` | ``tooltip-open`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `placement` | ``tooltip-top`, `tooltip-bottom`, `tooltip-left`, `tooltip-right`` | Member | `.SetPlacement(...)` | Native configuration |

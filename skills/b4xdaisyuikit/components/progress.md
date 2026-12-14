@@ -13,7 +13,7 @@ DaisyUI `Progress` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``progress`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``progress`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``progress-neutral`, `progress-primary`, `progress-secondary`, `progress-accent`, `progress-info`, `progress-success`, `progress-warning`, `progress-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 
 ### Web DaisyUI HTML Syntax

@@ -13,7 +13,7 @@ DaisyUI `Modal` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``modal`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``modal`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``modal-box`, `modal-action`, `modal-backdrop`, `modal-toggle`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `modifier` | ``modal-open`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `placement` | ``modal-top`, `modal-middle`, `modal-bottom`, `modal-start`, `modal-end`` | Member | `.SetPlacement(...)` | Native configuration |

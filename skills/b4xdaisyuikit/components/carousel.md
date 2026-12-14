@@ -13,7 +13,7 @@ DaisyUI `Carousel` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``carousel`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``carousel`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``carousel-item`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `modifier` | ``carousel-start`, `carousel-center`, `carousel-end`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `direction` | ``carousel-horizontal`, `carousel-vertical`` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |

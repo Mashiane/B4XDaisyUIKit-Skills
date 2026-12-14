@@ -13,10 +13,11 @@ DaisyUI `Button` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``btn`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``btn`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``btn-neutral`, `btn-primary`, `btn-secondary`, `btn-accent`, `btn-info`, `btn-success`, `btn-warning`, `btn-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `style` | ``btn-outline`, `btn-dash`, `btn-soft`, `btn-ghost`, `btn-link`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
-| `behavior` | ``btn-active`, `btn-disabled`` | Property | `.Enabled = False` | Disables touch and greys out view |
+| `behavior` | ``btn-active`` | Property | `.Active = True` | Applies the active state |
+| `behavior` | ``btn-disabled`` | Property | `.Disabled = True` | Disables touch and greys out view |
 | `size` | ``btn-xs`, `btn-sm`, `btn-md`, `btn-lg`, `btn-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 | `modifier` | ``btn-wide`, `btn-block`, `btn-square`, `btn-circle`` | Property | `.Shape = "circle"` / `.Shape = "square"` | Component aspect ratio shape |
 

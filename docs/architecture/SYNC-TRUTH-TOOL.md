@@ -24,7 +24,7 @@ hand-authored, never hand-patched**.
 
 The B4X extractor already exists:
 `skills/sd5-book-to-skill/scripts/extract.py` (`#Event`,
-`#DesignerProperty`, `Public Sub`, public fields, demo-usage scan →
+`#DesignerProperty`, explicit `Public Sub`, public fields, demo-usage scan →
 `work/components.json`) + `gen_components.py` (rewrites
 `api-cheat-sheet.md`, updates `component-manifest.md`, patches
 `components/*.md` API sections, writes `work/api-diff.md`).
@@ -32,9 +32,9 @@ The B4X extractor already exists:
 parser (e.g. external `tree-sitter-b4x`/`codegraph` WASM, which is not
 present in this repo and unreviewed). Two parsers disagreeing about a
 `.bas` file would itself be truth drift — the failure DECISION-001/003
-exist to prevent. Declarations always require parentheses in B4X, so
-the existing line-anchored extraction covers the declaration surface
-the manifest promises.
+exist to prevent. The source contains zero-argument public declarations without
+parentheses; extraction must preserve their signatures rather than
+treating them as absent.
 
 ## 3. Inputs
 
@@ -46,7 +46,7 @@ the manifest promises.
 
 ## 4. Extraction Algorithm (per `B4XDaisy*.bas`)
 
-1. `Public Sub` declarations + params + returns → methods.
+1. Explicit `Public Sub` declarations + params + returns → methods. Zero-argument declarations may omit parentheses; unqualified and `Private Sub` declarations are not exported.
 2. `#DesignerProperty` members → designer props; other `Public`
    members → runtime props.
 3. `Event` declarations + `RaiseEvent` sites → events.

@@ -13,7 +13,7 @@ DaisyUI `Loading` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``loading`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``loading`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``loading-spinner`, `loading-dots`, `loading-ring`, `loading-ball`, `loading-bars`, `loading-infinity`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `size` | ``loading-xs`, `loading-sm`, `loading-md`, `loading-lg`, `loading-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 

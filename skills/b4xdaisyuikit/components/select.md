@@ -13,7 +13,7 @@ DaisyUI `Select` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``select`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``select`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``select-ghost`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `color` | ``select-neutral`, `select-primary`, `select-secondary`, `select-accent`, `select-info`, `select-success`, `select-warning`, `select-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `size` | ``select-xs`, `select-sm`, `select-md`, `select-lg`, `select-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |

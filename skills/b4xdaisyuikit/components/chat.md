@@ -13,7 +13,7 @@ DaisyUI `Chat` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``chat`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``chat`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``chat-image`, `chat-header`, `chat-footer`, `chat-bubble`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `placement` | ``chat-start`, `chat-end`` | Member | `.SetPlacement(...)` | Native configuration |
 | `color` | ``chat-bubble-neutral`, `chat-bubble-primary`, `chat-bubble-secondary`, `chat-bubble-accent`, `chat-bubble-info`, `chat-bubble-success`, `chat-bubble-warning`, `chat-bubble-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |

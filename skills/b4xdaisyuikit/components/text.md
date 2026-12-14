@@ -13,7 +13,7 @@ DaisyUI `Text` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``link`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``link`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``link-hover`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `color` | ``link-neutral`, `link-primary`, `link-secondary`, `link-accent`, `link-success`, `link-info`, `link-warning`, `link-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 

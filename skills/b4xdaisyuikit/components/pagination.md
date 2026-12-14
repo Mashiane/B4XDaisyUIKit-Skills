@@ -13,7 +13,7 @@ DaisyUI `Pagination` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``join`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``join`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``join-item`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `direction` | ``join-vertical`, `join-horizontal`` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |
 

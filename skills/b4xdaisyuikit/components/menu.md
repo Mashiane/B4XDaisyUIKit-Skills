@@ -13,7 +13,7 @@ DaisyUI `Menu` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``menu`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``menu`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``menu-title`, `menu-dropdown`, `menu-dropdown-toggle`` | Method / Part | `AddSectionTitle(...)`, `AddItem(...)` | Populate menu sections and items via API |
 | `modifier` | ``menu-disabled`, `menu-active`, `menu-focus`, `menu-dropdown-show`, `menu-paged`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `size` | ``menu-xs`, `menu-sm`, `menu-md`, `menu-lg`, `menu-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |

@@ -11,12 +11,14 @@ DaisyUI `PocketBase` component for B4X (B4A Android).
 
 ## 2. Verified B4X Syntax & Recipe
 ```b4x
-' Initialize PocketBase client with base URL and collection name
 Dim pb As B4XDaisyPocketBase
 pb.Initialize(Me, "pb", "https://my-pocketbase.app", "posts")
 
-' Query records asynchronously
-pb.GetList(1, 20, "created DESC", "")
+' After configuring the collection schema, read its key list.
+Wait For (pb.ListKeys) Complete (keys As List)
+
+' Decode an already-issued PocketBase JWT when needed.
+Dim claims As Map = pb.GetJWTPayload("jwt-token")
 ```
 
 ## 3. Native Composition Rules & Gotchas
@@ -26,6 +28,8 @@ pb.GetList(1, 20, "created DESC", "")
 ### Preconditions & Gotchas
 - Not demonstrated in any demo page.
 - Verify source code and internal dependencies directly before production use.
+- Configure the collection schema before calling `ListKeys`.
+- The extracted public API does not expose `SetField`, `CREATE`, `SetRecord`, or a `Success` property; use a separately verified HTTP integration for CRUD.
 
 ### Discrepancies & API Nuances
 - Component `B4XDaisyPocketBase` exists in B4A source but has no corresponding demo usage in B4XPage*.bas / B4XMainPage.bas.

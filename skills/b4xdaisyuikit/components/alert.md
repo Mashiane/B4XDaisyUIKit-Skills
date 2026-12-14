@@ -13,7 +13,7 @@ DaisyUI `Alert` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``alert`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``alert`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``alert-outline`, `alert-dash`, `alert-soft`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `color` | ``alert-info`, `alert-success`, `alert-warning`, `alert-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `direction` | ``alert-vertical`, `alert-horizontal`` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |

@@ -13,7 +13,7 @@ DaisyUI `Dropdown` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``dropdown`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``dropdown`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``dropdown-content`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `placement` | ``dropdown-start`, `dropdown-center`, `dropdown-end`, `dropdown-top`, `dropdown-bottom`, `dropdown-left`, `dropdown-right`` | Member | `.SetPlacement(...)` | Native configuration |
 | `modifier` | ``dropdown-hover`, `dropdown-open`, `dropdown-close`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |

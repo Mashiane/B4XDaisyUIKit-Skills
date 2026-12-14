@@ -13,7 +13,7 @@ DaisyUI `Breadcrumbs` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``breadcrumbs`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``breadcrumbs`` | — | — | CSS concept only; no public SetComponent API. |
 
 ### Web DaisyUI HTML Syntax
 ```html

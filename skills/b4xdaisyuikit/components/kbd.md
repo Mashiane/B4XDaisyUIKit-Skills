@@ -13,7 +13,7 @@ DaisyUI `Kbd` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``kbd`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``kbd`` | — | — | CSS concept only; no public SetComponent API. |
 | `size` | ``kbd-xs`, `kbd-sm`, `kbd-md`, `kbd-lg`, `kbd-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 
 ### Web DaisyUI HTML Syntax

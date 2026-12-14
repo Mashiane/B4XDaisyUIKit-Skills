@@ -13,7 +13,7 @@ DaisyUI `Hero` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``hero`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``hero`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``hero-content`, `hero-overlay`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 
 ### Web DaisyUI HTML Syntax

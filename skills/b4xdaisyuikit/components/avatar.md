@@ -13,7 +13,7 @@ DaisyUI `Avatar` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``mask`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``mask`` | — | — | CSS concept only; no public SetComponent API. |
 | `style` | ``mask-squircle`, `mask-heart`, `mask-hexagon`, `mask-hexagon-2`, `mask-decagon`, `mask-pentagon`, `mask-diamond`, `mask-square`, `mask-circle`, `mask-star`, `mask-star-2`, `mask-triangle`, `mask-triangle-2`, `mask-triangle-3`, `mask-triangle-4`` | Property | `.Style = "outline"` (or soft, dash, ghost, etc.) | Visual fill and border style |
 | `modifier` | ``mask-half-1`, `mask-half-2`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 

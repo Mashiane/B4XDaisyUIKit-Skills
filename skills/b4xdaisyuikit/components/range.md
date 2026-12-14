@@ -13,7 +13,7 @@ DaisyUI `Range` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``range`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``range`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``range-neutral`, `range-primary`, `range-secondary`, `range-accent`, `range-success`, `range-warning`, `range-info`, `range-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `size` | ``range-xs`, `range-sm`, `range-md`, `range-lg`, `range-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 | `direction` | ``range-vertical` (vertical slider)` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |

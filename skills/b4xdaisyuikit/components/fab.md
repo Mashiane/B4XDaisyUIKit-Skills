@@ -13,7 +13,7 @@ DaisyUI `Fab` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``fab`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``fab`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``fab-close`, `fab-main-action`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `modifier` | ``fab-flower`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 

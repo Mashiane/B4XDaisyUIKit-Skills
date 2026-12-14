@@ -13,7 +13,7 @@ DaisyUI `OTP` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``otp`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``otp`` | — | — | CSS concept only; no public SetComponent API. |
 | `size` | ``otp-xs`, `otp-sm`, `otp-md`, `otp-lg`, `otp-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 | `modifier` | ``otp-joined`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `color` | ``otp-neutral`, `otp-primary`, `otp-secondary`, `otp-accent`, `otp-info`, `otp-success`, `otp-warning`, `otp-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |

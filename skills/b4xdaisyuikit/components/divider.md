@@ -13,7 +13,7 @@ DaisyUI `Divider` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``divider`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``divider`` | — | — | CSS concept only; no public SetComponent API. |
 | `color` | ``divider-neutral`, `divider-primary`, `divider-secondary`, `divider-accent`, `divider-success`, `divider-warning`, `divider-info`, `divider-error`` | Property | `.Variant = "primary"` (or secondary, accent, etc.) | Available on all interactive and display views |
 | `direction` | ``divider-vertical`, `divider-horizontal`` | Property | `.Direction = "vertical"` / `.Orientation = "vertical"` | Flow orientation |
 | `placement` | ``divider-start`, `divider-end`` | Member | `.SetPlacement(...)` | Native configuration |

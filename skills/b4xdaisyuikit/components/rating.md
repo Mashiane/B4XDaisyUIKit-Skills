@@ -13,7 +13,7 @@ DaisyUI `Rating` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``rating`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``rating`` | — | — | CSS concept only; no public SetComponent API. |
 | `modifier` | ``rating-half`, `rating-hidden`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `size` | ``rating-xs`, `rating-sm`, `rating-md`, `rating-lg`, `rating-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |
 

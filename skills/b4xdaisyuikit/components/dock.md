@@ -13,7 +13,7 @@ DaisyUI `Dock` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``dock`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``dock`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``dock-label`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `modifier` | ``dock-active`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
 | `size` | ``dock-xs`, `dock-sm`, `dock-md`, `dock-lg`, `dock-xl`` | Property | `.Size = "sm"` (or xs, md, lg, xl) | Preset dimension scaling |

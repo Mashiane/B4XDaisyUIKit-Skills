@@ -13,7 +13,7 @@ DaisyUI `Drawer` component for B4X (B4A Android).
 
 | DaisyUI Category | Web CSS Class Name(s) | Native B4X Member | B4X Property / Method Expression | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| `component` | ``drawer`` | Member | `.SetComponent(...)` | Native configuration |
+| `component` | ``drawer`` | — | — | CSS concept only; no public SetComponent API. |
 | `part` | ``drawer-toggle`, `drawer-content`, `drawer-side`, `drawer-overlay`, `drawer-button`` | Method / Part | `AddItem(...)` / `GetContentPanel` | Sub-element container |
 | `placement` | ``drawer-end`` | Member | `.SetPlacement(...)` | Native configuration |
 | `modifier` | ``drawer-open`` | Property | `.LayoutMode` / `.Style` / `.Shape` | Custom component layout modifier |
