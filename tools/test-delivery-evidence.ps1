@@ -61,13 +61,62 @@ try {
     $tests.Add('path escaping app folder is rejected')
     if ($r3.ExitCode -ne 1 -or $r3.Output -notmatch 'escapes') { $failures.Add("escape check failed: $($r3.Output)") }
 
-    # Restore valid G6 then mutate .bas -> STALE
+    # 4. Restore valid G6 then mutate .bas -> STALE
     Update-DeliveryGate -EvidencePath $evPath -Id 'G6' -Status 'PASS' -Script 'test' -ExitCode 0 -Evidence @('ux-review/UX-REVIEW-20261214.md')
     Complete-Delivery -EvidencePath $evPath -Digest (Get-SourceDigest -AppPath $tempRoot) | Out-Null
     Write-Utf8 (Join-Path $tempRoot 'B4XMainPage.bas') "B4A=true`nSub Class_Globals`n    Private changed As Int`nEnd Sub`n"
     $r4 = Run-Check $tempRoot
     $tests.Add('post-run .bas edit invalidates digest as STALE')
     if ($r4.ExitCode -ne 1 -or $r4.Output -notmatch 'STALE') { $failures.Add("stale digest check failed: $($r4.Output)") }
+
+    # 5. Visual evidence receipt verifier (G6 SHA-256 integrity)
+    $verifyVisualPy = Join-Path $root 'skills\b4x-verify\references\verify_visual_evidence.py'
+    $shotPath = Join-Path $tempRoot 'ux-review\screens\main.png'
+    $shotDir = Split-Path -Parent $shotPath
+    if (-not (Test-Path -LiteralPath $shotDir)) { New-Item -ItemType Directory -Path $shotDir -Force | Out-Null }
+    [System.IO.File]::WriteAllBytes($shotPath, [byte[]](137, 80, 78, 71, 13, 10, 26, 10))
+    $basHash = (Get-FileHash (Join-Path $tempRoot 'B4XMainPage.bas') -Algorithm SHA256).Hash.ToLowerInvariant()
+    $shotHash = (Get-FileHash $shotPath -Algorithm SHA256).Hash.ToLowerInvariant()
+    $vePath = Join-Path $tempRoot 'ux-review\visual-evidence.json'
+    $veValid = @{
+        schemaVersion = 'sithaso.visual-evidence.v1'
+        scope = 'screen:main'
+        platform = 'android'
+        comparison = 'existing-system'
+        sources = @(@{ path = '../B4XMainPage.bas'; sha256 = $basHash })
+        requiredChecks = @(@{ id = 'main-render' })
+        checks = @(
+            @{
+                id = 'main-render'
+                status = 'pass'
+                state = 'loaded'
+                kind = 'interaction'
+                steps = @('launch')
+                environment = @{ width = 1080; height = 2400 }
+                artifacts = @(@{ path = 'screens/main.png'; kind = 'image'; sha256 = $shotHash })
+            }
+        )
+        unresolved = @()
+    } | ConvertTo-Json -Depth 10
+    Write-Utf8 $vePath $veValid
+    $veOut = & python $verifyVisualPy $vePath 2>&1
+    $tests.Add('G6 visual evidence accepts hash-matched PNG + source')
+    if ($LASTEXITCODE -ne 0) { $failures.Add("valid visual evidence failed ($LASTEXITCODE): $($veOut | Out-String)") }
+
+    # 6. Stale PNG bytes fail visual evidence verification with EXIT_INTEGRITY (3)
+    [System.IO.File]::WriteAllBytes($shotPath, [byte[]](1, 2, 3, 4))
+    $veBadOut = & python $verifyVisualPy $vePath 2>&1
+    $tests.Add('G6 visual evidence rejects stale PNG hash')
+    if ($LASTEXITCODE -ne 3 -or ($veBadOut | Out-String) -notmatch 'stale sha256') {
+        $failures.Add("stale visual evidence failed ($LASTEXITCODE): $($veBadOut | Out-String)")
+    }
+
+    # 7. Missing G7 regression file fails delivery check
+    Update-DeliveryGate -EvidencePath $evPath -Id 'G7' -Status 'PASS' -Script 'test' -ExitCode 0 -Evidence @('.agent/MISSING-REGRESSION.md')
+    Complete-Delivery -EvidencePath $evPath -Digest (Get-SourceDigest -AppPath $tempRoot) | Out-Null
+    $r7 = Run-Check $tempRoot
+    $tests.Add('G7 missing regression evidence file fails delivery')
+    if ($r7.ExitCode -ne 1 -or $r7.Output -notmatch 'missing') { $failures.Add("missing G7 evidence failed: $($r7.Output)") }
 
     Write-Output "delivery-evidence tests: $($tests.Count) case(s), $($failures.Count) failure(s)"
     foreach ($f in $failures) { Write-Output "FAIL: $f" }

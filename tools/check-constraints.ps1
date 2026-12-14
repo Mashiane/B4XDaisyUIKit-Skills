@@ -193,11 +193,31 @@ if (Test-Path $validatorScript) {
 
 $discoveryScript = Join-Path $Root "tools\check-discovery.ps1"
 if (Test-Path $discoveryScript) {
-    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $discoveryScript 2>&1
+    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $discoveryScript -RequireGolden 2>&1
     if ($LASTEXITCODE -ne 0) {
         Add-Fail "check-discovery.ps1 failed with exit code $LASTEXITCODE"
     } else {
-        Add-Pass "check-discovery.ps1 passed with 0 errors"
+        Add-Pass "check-discovery.ps1 (-RequireGolden) passed with 0 errors"
+    }
+}
+
+$docStructScript = Join-Path $Root "tools\validate-doc-structure.ps1"
+if (Test-Path $docStructScript) {
+    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $docStructScript -Root $Root 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        Add-Fail "validate-doc-structure.ps1 failed with exit code $LASTEXITCODE"
+    } else {
+        Add-Pass "validate-doc-structure.ps1 passed with 0 errors"
+    }
+}
+
+$contractScript = Join-Path $Root "tools\check-contract.ps1"
+if (Test-Path $contractScript) {
+    $null = & powershell -NoProfile -ExecutionPolicy Bypass -File $contractScript -Root $Root 2>&1
+    if ($LASTEXITCODE -ne 0) {
+        Add-Fail "check-contract.ps1 failed with exit code $LASTEXITCODE"
+    } else {
+        Add-Pass "check-contract.ps1 passed (107 API classes <-> 111 component docs)"
     }
 }
 

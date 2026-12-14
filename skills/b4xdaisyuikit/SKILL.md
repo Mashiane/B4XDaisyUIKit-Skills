@@ -249,7 +249,7 @@ The feature → component → demo lookup table now lives in **[pattern-index.md
 ## DaisyUI Translation Rules
 
 - Translate a web request into native semantic intent first: hierarchy, actions, fields, feedback, navigation, visual style.
-- Select native B4XDaisy components with demonstrated APIs. Consult [daisyui-native-compatibility.md](references/daisyui-native-compatibility.md) for the full mapping table.
+- Select native B4XDaisy components with demonstrated APIs. Consult [daisyui-native-compatibility.md](references/daisyui-native-compatibility.md) and [daisyui-parity-benchmark.md](references/daisyui-parity-benchmark.md) for the full mapping table and 100.0% parity benchmark.
 - Never emit HTML tags, CSS class names, Tailwind utility classes, `class=` strings, browser events, or JavaScript.
 - Do not assume a DaisyUI modifier has a native equivalent. Report a partial mapping instead of fabricating one.
 - Treat touch behavior, B4XPages lifecycle, `dip` sizing, scrolling, and Android input as native B4X concerns.

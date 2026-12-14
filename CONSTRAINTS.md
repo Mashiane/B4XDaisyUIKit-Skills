@@ -36,12 +36,14 @@ The skill corpus and test suites must never ratchet backward. Metrics must meet 
 
 | Metric | Minimum Floor | Current Value | Verification Source |
 | :--- | :---: | :---: | :--- |
-| **Documented Components** | $\ge 108$ | 111 | `components/*.md` count |
+| **Documented Components** | $\ge 108$ | 111 (`107` API classes; 4 intentional variant docs: `mask`, `skeleton`, `textarea`, `link`) | `tools/check-contract.ps1` |
+| **Production Skills** | $\ge 10$ | 10 (`skills-registry.json`, incl. `b4x-chart`) | `tools/validate-skills.ps1` |
 | **Reference Guides** | $\ge 20$ | 28 | `references/*.md` count |
 | **Domain Cookbooks** | $\ge 9$ | 10 | `chapters/*.md` count |
 | **Formalized Negative Rules** | $\ge 50$ | 50 | `references/negative-knowledge.md` (`NEG-*`) |
 | **daisyUI v5 Parity Coverage** | $\ge 95\%$ | 100.0% mapped (53/68 exact 1:1, 15/68 composition) | `daisyui-parity-benchmark.md` |
-| **Skill Validation Errors** | 0 | 0 | `tools/validate-skills.ps1` exit code |
+| **Skill Validation & Doc Structure Errors** | 0 | 0 (`5` golden tasks) | `validate-skills.ps1`, `validate-doc-structure.ps1`, `check-discovery.ps1 -RequireGolden` |
+| **Distribution & Evidence Tests** | 100% pass | PASS | `verify-dist.ps1`, `test-verify-conformance.ps1`, `test-delivery-evidence.ps1` |
 | **Interactive Touch Target Minimum** | $\ge 48\text{dip}$ | $48\text{dip}$ ($44\text{dip}$ floor) | Fitts's Law / WCAG 2.5.5 |
 | **Navigation Dock Items Maximum** | $\le 5$ | $\le 5$ | Hick's Law / Mobile UX |
 

@@ -4,7 +4,7 @@
 
 [![B4X Forum Thread](https://img.shields.io/badge/B4X_Forum-Thread_#171762-007ACC?style=flat&logo=android)](https://www.b4x.com/android/forum/threads/ai-skills-b4xdaisyuikit-skills-supercharge-claude-to-code-b4xdaisyuikit-instantly-beta.171762/)
 [![GitHub Release](https://img.shields.io/badge/Release-v15.00-blue.svg)](https://github.com/Mashiane/B4XDaisyUIKit-Skills/releases)
-[![Skills Suite](https://img.shields.io/badge/Skills-9_Modules-purple.svg)](#-skill-suite-architecture--capability-matrix)
+[![Skills Suite](https://img.shields.io/badge/Skills-10_Modules-purple.svg)](#-skill-suite-architecture--capability-matrix)
 [![API Catalog](https://img.shields.io/badge/API_Catalog-107_Entries-brightgreen.svg)](skills/b4xdaisyuikit/references/component-api.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -15,6 +15,21 @@
 **`B4XDaisyUIKit-Skills`** is an AI agent skill suite for **[B4XDaisyUIKit](https://github.com/Mashiane/Sithaso-B4XDaisy-UIKit---Native-Android-Components-inspired-by-DaisyUI)**. It guides agents through planning, scaffolding, native UI composition, source verification, builds, runtime review, and regression work for B4A applications. Component APIs are grounded in extracted library declarations and linked demo references; a reference alone does not mean an app has compiled or run.
 
 The suite provides reusable workflows, component references, and verification gates. It helps agents avoid unsupported APIs and report what they checked. Build and runtime success are established only when those checks are actually run.
+
+### Compatibility Matrix
+
+| AI Tool / Platform | How It Works | Quick Setup Summary |
+| :--- | :--- | :--- |
+| **Claude Code** | Official CLI Plugin Marketplace | Run `/plugin marketplace add Mashiane/B4XDaisyUIKit-Skills` -> `/plugin install b4xdaisyuikit-skills` |
+| **GitHub Copilot** | VS Code / JetBrains / Visual Studio | Copy `.github/copilot-instructions.md` and `skills/` into your project folder |
+| **OpenCode** | Local Terminal Agent (`opencode`) | Copy `skills/` into your project root; OpenCode auto-detects it |
+| **Google Antigravity IDE** | AI Pair Programming IDE | Copy `skills/` into `.agents/skills/` in your workspace root |
+| **Cursor** | AI Code Editor | Add `.cursorrules` pointing to `.github/copilot-instructions.md`; copy `skills/` |
+| **Windsurf** | Codeium Cascade Agent | Add `.windsurfrules` pointing to `.github/copilot-instructions.md`; copy `skills/` |
+| **Aider** | CLI Terminal Pair Programmer | Start with `aider --read .github/copilot-instructions.md` |
+| **Cline & Roo Code** | Autonomous VS Code Agent Extension | Create `.clinerules` with contents of `.github/copilot-instructions.md` |
+| **Continue.dev** | Open-Source IDE Extension | Add instructions to `systemMessage` in Continue Settings |
+| **OpenAI / ChatGPT Web** | Custom GPT / ChatGPT Projects | Paste `.github/copilot-instructions.md` into Project Instructions; upload reference files from `skills/b4xdaisyuikit/` |
 
 ## 📝 Changelog
 
@@ -141,7 +156,7 @@ AI agents and developers can route directly to the appropriate starting skill ba
 | **plan app, feature planning, requirements, architecture** | b4x-application-planner (+ orchestrator for full build) | contract set before code; no contract = no gen | b4x-feature-engineer (no contract yet), bootstrap (plan before shell) |
 | **implement feature, vertical slice, connect screen** | b4x-feature-engineer, b4xdaisyuikit, b4x-verify | slice needs domain + gate | bootstrap (not greenfield), orchestrator (single feature, not release) |
 | **compose UI, screen, form, dashboard, navbar, modal, DaisyUI native** | b4xdaisyuikit, b4x-verify | domain generation + conformance gate | generic styling skill (platform mismatch; authority 6 loses to 2) |
-| **chart, charts, charting, line/bar/pie/donut chart, data visualization** | SithasoMPACharts + SithasoMPACharts-Skills + b4xdaisyuikit; b4x-verify when implementing | SithasoMPACharts provides chart implementation; its skills own setup and API usage; B4XDaisyUIKit composes the surrounding native screen | inventing a B4XDaisy chart API or approximating analytical charts with summary widgets |
+| **chart, charts, charting, line/bar/pie/donut chart, data visualization** | b4x-chart + SithasoMPACharts + SithasoMPACharts-Skills + b4xdaisyuikit; b4x-verify when implementing | `b4x-chart` routes charting to `SithasoMPACharts` + its skills while `b4xdaisyuikit` composes surrounding native cards | inventing a B4XDaisy chart API or approximating analytical charts with summary widgets |
 | **screenshot to app, recreate screenshot, wireframe to B4A, add screen from screenshot** | b4x-screenshot-engineer + b4x-application-planner + b4xdaisyuikit + b4x-verify; add b4x-project-bootstrap for a new app and b4x-regression for an existing app | visual evidence → canonical screen contract → verified native mapping → appropriate app gates | image-to-code workflow (skips contracts, API truth, or existing-app impact) |
 | **adapt another app's screenshot, use screenshot as inspiration** | b4x-screenshot-engineer + b4x-application-planner + b4xdaisyuikit + b4x-verify when implementing | extract structure and hierarchy while preserving the destination app's approved design system | faithful brand copy when the user asked for adaptation |
 | **compare current app screenshot with target** | b4x-screenshot-engineer + b4x-regression + b4xdaisyuikit + b4x-verify when changing the app; b4x-verify for review only | classify current-state evidence, protect existing behavior, and review the rendered result against the target | treating the current screenshot as the target without user intent |
@@ -154,12 +169,13 @@ AI agents and developers can route directly to the appropriate starting skill ba
 
 ## 🗺️ Skill Suite Architecture & Capability Matrix
 
-The suite includes 9 production skills (plus 1 authoring skill, `sd5-book-to-skill`, in the source repo) with strict authority tiers (mirroring `ENGINEERING-CONSTITUTION.md` Art I):
+The suite includes 10 production skills (plus 1 authoring skill, `sd5-book-to-skill`, in the source repo) with strict authority tiers (mirroring `ENGINEERING-CONSTITUTION.md` Art I):
 
 <!-- AUTOGEN_SKILLS_START -->
 | Skill | Authority | Category | When to Use (Triggers) | Core Objective & Output |
 | :--- | :---: | :---: | :--- | :--- |
 | **b4x-application-planner** | L4 | planning | build app, create application, mobile app, b4a app, feature planning... | Plan a complete B4A application or substantial feature before implementation. Produces traceable application, feature, domain, data, navigation, screen, and acceptance contracts without inventing B4XDaisyUIKit or backend APIs. Enforces engineering constitution gates G0-G8 per GATE-STATE-MACHINE.md. |
+| **b4x-chart** | L2 | domain | chart, charts, charting, line chart, bar chart... | Thin routing skill for native Android charting in B4A/B4XPages. Routes chart rendering to SithasoMPACharts while keeping surrounding native cards, legends, and theme integration grounded in B4XDaisyUIKit and b4x-verify. |
 | **b4x-code-smells** | L4 | quality | code-smell, quality, refactoring, validation, clean-code... | Detect and remediate code smells from codesmells.org catalog across B4XDaisyUIKit skills and generated B4A code |
 | **b4x-feature-engineer** | L4 | implementation | implement feature, add feature, build feature, b4x feature, CRUD feature... | Implement a B4A application feature as a traceable vertical slice from contract through domain, data, state, native UI, navigation, errors, acceptance tests, and verification. |
 | **b4x-orchestrator** | L4 | orchestration | orchestrate, release gate, first-time-right, ship app, build full app... | Thin orchestration layer for First-Time-Right delivery. Enforces contract → generate → pre-scan → verify-conformance → build → build-watch → capture → ux-review → remediation loop with hard exit codes. Use when building a complete app, releasing a screen, or needing a release-blocking gate instead of advisory checks. |
@@ -167,7 +183,7 @@ The suite includes 9 production skills (plus 1 authoring skill, `sd5-book-to-ski
 | **b4x-regression** | L4 | quality | regression, modify existing app, refactor, bug fix, verify change... | Safely change an existing B4A application by establishing a baseline, analyzing impact, running targeted and critical-journey regression checks, and producing release evidence. |
 | **b4x-screenshot-engineer** | L3 | visual-analysis | screenshot to UI, screenshot to app, recreate mobile screen, build from screenshot, add screen from screenshot... | Reconstruct mobile app screenshots or wireframes as contract-ready visual evidence for native B4A screens built with B4XDaisyUIKit. Use when screenshots are supplied as design references; use b4x-verify for post-build review of rendered screens. |
 | **b4x-verify** | L4 | verification | verify app, conformance check, invented api, module wiring, NumberOfModules... | Use when validating a generated B4XDaisyUIKit user interface app before build (conformance / compile-readiness / static layout gate), inspecting or navigating a built app on an Android device, OR when running a post-build visual UX review of rendered screens against supplied screenshot references, approved visual direction, Nielsen heuristics, Material Design, and WCAG 2.2 AA. |
-| **b4xdaisyuikit** | L2 | domain | b4xdaisy, b4x page, b4a screen, compose ui, daisyui native... | Native Android UI/UX composition from B4XDaisyUIKit (111 component guidance files, 10 chapters, 25 references). |
+| **b4xdaisyuikit** | L2 | domain | b4xdaisy, b4x page, b4a screen, compose ui, daisyui native... | Native Android UI/UX composition from B4XDaisyUIKit (111 component guidance files, 10 chapters, 28 references). |
 <!-- AUTOGEN_SKILLS_END -->
 
 ---

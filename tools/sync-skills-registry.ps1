@@ -230,6 +230,6 @@ $finalRegistry = [ordered]@{
 }
 
 $jsonText = ConvertTo-Json -InputObject $finalRegistry -Depth 10 -Compress
-Set-Content -LiteralPath $regPath -Value $jsonText -Encoding UTF8 -NoNewline
+[System.IO.File]::WriteAllText($regPath, $jsonText, [System.Text.UTF8Encoding]::new($false))
 
 Write-Host "==> Successfully synchronized $regPath ($($updatedSkills.Count) skills)" -ForegroundColor Green

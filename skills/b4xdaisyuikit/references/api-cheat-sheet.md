@@ -2,7 +2,7 @@
 
 This document lists all available custom views, their event hooks, designer properties, and public methods. Use this reference when building user interfaces dynamically.
 
-Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC. Do not edit by hand — regenerate with sd5-book-to-skill/scripts.
+Auto-generated from `component-api.json`, `component-events.json`, and `component-properties.json` across **107 library modules** on 2026-12-14 18:27 UTC. Do not edit by hand — regenerate with `python tools/generate_api_cheat_sheet.py`.
 
 ## Table of Contents
 
@@ -73,9 +73,9 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - [B4XDaisyNavbar](#b4xdaisynavbar)
 - [B4XDaisyOTP](#b4xdaisyotp)
 - [B4XDaisyOverlay](#b4xdaisyoverlay)
+- [B4XDaisyPDFView](#b4xdaisypdfview)
 - [B4XDaisyPageScroll](#b4xdaisypagescroll)
 - [B4XDaisyPagination](#b4xdaisypagination)
-- [B4XDaisyPDFView](#b4xdaisypdfview)
 - [B4XDaisyPicker](#b4xdaisypicker)
 - [B4XDaisyPiecePlaceManager](#b4xdaisypieceplacemanager)
 - [B4XDaisyPocketBase](#b4xdaisypocketbase)
@@ -122,18 +122,18 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `OpenOnlyOne` | Boolean | `True` | If True, only one collapse can be open at a time. |
-| `IconPosition` | String | `right` | Default icon position for all children. |
-| `Icon` | String | `arrow` | Expansion indicator icon for all children. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `SpaceY` | Int | `2, MinRange: 0, MaxRange: 32` | Vertical gap (in dip) between collapse items. |
-| `Shadow` | String | `none` | Elevation level applied to all children. |
-| `Rounded` | String | `theme` | Radius mode applied to all children. |
-| `GroupName` | String | `` | Explicit group name shared by all child collapses (used for single-open enforcement). Leave empty to auto-generate from component tag. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `OpenOnlyOne` | `Boolean` | `True` | If True, only one collapse can be open at a time. |
+| `IconPosition` | `String` | `right` | Default icon position for all children. |
+| `Icon` | `String` | `arrow` | Expansion indicator icon for all children. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `SpaceY` | `Int` | `2, MinRange: 0, MaxRange: 32` | Vertical gap (in dip) between collapse items. |
+| `Shadow` | `String` | `none` | Elevation level applied to all children. |
+| `Rounded` | `String` | `theme` | Radius mode applied to all children. |
+| `GroupName` | `String` | `-` | Explicit group name shared by all child collapses (used for single-open enforcement). Leave empty to auto-generate from component tag. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -185,13 +185,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyActionSheet
-
-### Types
-
-- `ActionSheetButton (Id As String, Text As String, Role As String, Icon As String, Data As Object, Disabled As Boolean, Variant As String, IconVariant As String)`
 
 ### Events
 
@@ -203,25 +197,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Header` | String | `` | Title for the action sheet. |
-| `SubHeader` | String | `` | Subtitle for the action sheet. |
-| `Animated` | Boolean | `True` | If true, the action sheet will animate. |
-| `BackdropDismiss` | Boolean | `True` | Dismiss when the backdrop is clicked. |
-| `KeyboardClose` | Boolean | `True` | Automatically dismiss keyboard when presented. |
-| `Translucent` | Boolean | `False` | Enable translucent glass effects (iOS mode). |
-| `Mode` | String | `md` | Platform rendering mode. |
-| `ButtonSize` | String | `md` | Tailwind size token applied to every action button. |
-| `TextAlignment` | String | `left` | Horizontal text alignment applied to each action button (left for md, center for ios). |
-| `BackgroundColor` | String | `base-100` | Surface color of the action sheet group (accepts DaisyUI variant colors). |
-| `BackdropOpacity` | String | `0.4` | Backdrop dimming as a float string (e.g. 0.4 or 40%). |
-| `ButtonsColor` | String | `default` | DaisyUI variant color applied to all action buttons. |
-| `TextColor` | String | `base-content` | Header / SubHeader text color (accepts DaisyUI variant colors). |
-| `HeaderBold` | Boolean | `False` | If true, the header is rendered in bold. |
-| `ButtonGhosted` | Boolean | `True` | If true, action buttons use the ghost style; if false they render solid. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Header` | `String` | `-` | Title for the action sheet. |
+| `SubHeader` | `String` | `-` | Subtitle for the action sheet. |
+| `Animated` | `Boolean` | `True` | If true, the action sheet will animate. |
+| `BackdropDismiss` | `Boolean` | `True` | Dismiss when the backdrop is clicked. |
+| `KeyboardClose` | `Boolean` | `True` | Automatically dismiss keyboard when presented. |
+| `Translucent` | `Boolean` | `False` | Enable translucent glass effects (iOS mode). |
+| `Mode` | `String` | `md` | Platform rendering mode. |
+| `ButtonSize` | `String` | `md` | Tailwind size token applied to every action button. |
+| `TextAlignment` | `String` | `left` | Horizontal text alignment applied to each action button (left for md, center for ios). |
+| `BackgroundColor` | `String` | `base-100` | Surface color of the action sheet group (accepts DaisyUI variant colors). |
+| `BackdropOpacity` | `String` | `0.4` | Backdrop dimming as a float string (e.g. 0.4 or 40%). |
+| `ButtonsColor` | `String` | `default` | DaisyUI variant color applied to all action buttons. |
+| `TextColor` | `String` | `base-content` | Header / SubHeader text color (accepts DaisyUI variant colors). |
+| `HeaderBold` | `Boolean` | `False` | If true, the header is rendered in bold. |
+| `ButtonGhosted` | `Boolean` | `True` | If true, action buttons use the ghost style; if false they render solid. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `AddButton(Id As String, Text As String, Role As String, Icon As String)`
@@ -287,8 +281,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyAlert
 
 ### Events
@@ -298,31 +290,31 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
-| `Height` | String | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 5rem) |
-| `Variant` | String | `none` | Daisy variant used for alert colors |
-| `AlertStyle` | String | `solid` | Alert visual style |
-| `Direction` | String | `horizontal` | Horizontal or vertical layout |
-| `Title` | String | `` | Optional title text |
-| `Text` | String | `12 unread messages. Tap to see.` | Main alert message |
-| `Description` | String | `` | Optional secondary description |
-| `IconAsset` | String | `` | SVG file name from assets (empty uses variant default icon) |
-| `IconSize` | String | `6` | Tailwind size token or CSS size for icon |
-| `Rounded` | String | `rounded-box` | Corner radius token. |
-| `BorderWidth` | Int | `1` | Border width in dip |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `ActionSpacing` | Int | `6` | Spacing in dip between action views |
-| `AutoResize` | Boolean | `True` | Automatically resize height to fit content. |
-| `AutoHeight` | Boolean | `True` | Automatically resize height to fit multi-line content. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override label text color. |
-| `IconColor` | Color | `0x00FFFFFF` | Override icon color. |
-| `IconVisible` | Boolean | `True` | Set icon visibility. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
+| `Height` | `String` | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 5rem) |
+| `Variant` | `String` | `none` | Daisy variant used for alert colors |
+| `AlertStyle` | `String` | `solid` | Alert visual style |
+| `Direction` | `String` | `horizontal` | Horizontal or vertical layout |
+| `Title` | `String` | `-` | Optional title text |
+| `Text` | `String` | `12 unread messages. Tap to see.` | Main alert message |
+| `Description` | `String` | `-` | Optional secondary description |
+| `IconAsset` | `String` | `-` | SVG file name from assets (empty uses variant default icon) |
+| `IconSize` | `String` | `6` | Tailwind size token or CSS size for icon |
+| `Rounded` | `String` | `rounded-box` | Corner radius token. |
+| `BorderWidth` | `Int` | `1` | Border width in dip |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `ActionSpacing` | `Int` | `6` | Spacing in dip between action views |
+| `AutoResize` | `Boolean` | `True` | Automatically resize height to fit content. |
+| `AutoHeight` | `Boolean` | `True` | Automatically resize height to fit multi-line content. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override label text color. |
+| `IconColor` | `Color` | `0x00FFFFFF` | Override icon color. |
+| `IconVisible` | `Boolean` | `True` | Set icon visibility. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -410,11 +402,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyAnimation
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize`
 - `SetNativeAlpha(View As B4XView, AlphaValue As Float)`
@@ -495,36 +493,44 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `AnimateFlipDirectional(View As B4XView, Mode As String, Axis As String, DurationMs As Int)`
 - `EvaluateEasing(EaseName As String, Time As Float, StartValue As Float, ChangeInValue As Float, Duration As Int) As Float`
 
----
-
 ## B4XDaisyApp
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `ClearSvgTextCache`
 - `GetCachedSvgBitmap(Key As String) As B4XBitmap`
 - `PutCachedSvgBitmap(Key As String, bmpBmp As B4XBitmap)`
 - `GetCachedSvgText(Path As String, DefaultText As String) As String`
 
----
-
 ## B4XDaisyAura
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Style` | String | `default` | Aura color scheme. |
-| `Size` | String | `md` | Ring thickness / inset token. |
-| `Color` | Color | `0x00FFFFFF` | Optional single-color override (default/dual/glow only). Transparent = use style palette. |
-| `TextColor` | Color | `0x00FFFFFF` | Alias for Color (Tailwind text-* light beam color). |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Optional container background color override. |
-| `Rounded` | String | `theme` | Ring corner radius token. |
-| `Duration` | Int | `3000, MinRange: 100` | Rotation period in milliseconds. Glow ignores this. |
-| `Visible` | Boolean | `True` | Show or hide the aura. |
-| `AutoStart` | Boolean | `True` | Start the rotating ring automatically once the aura is attached to the screen. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Style` | `String` | `default` | Aura color scheme. |
+| `Size` | `String` | `md` | Ring thickness / inset token. |
+| `Color` | `Color` | `0x00FFFFFF` | Optional single-color override (default/dual/glow only). Transparent = use style palette. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Alias for Color (Tailwind text-* light beam color). |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Optional container background color override. |
+| `Rounded` | `String` | `theme` | Ring corner radius token. |
+| `Duration` | `Int` | `3000, MinRange: 100` | Rotation period in milliseconds. Glow ignores this. |
+| `Visible` | `Boolean` | `True` | Show or hide the aura. |
+| `AutoStart` | `Boolean` | `True` | Start the rotating ring automatically once the aura is attached to the screen. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -576,8 +582,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setHeight(Value As Int)`
 - `getHeight As Int`
 
----
-
 ## B4XDaisyAvatar
 
 ### Events
@@ -586,38 +590,38 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Image` | String | `mashymain.jpg` | Full image path on device |
-| `Mask` | String | `circle` | Avatar mask shape |
-| `Rounded` | String | `rounded-full` | Corner radius token. |
-| `Shadow` | String | `none` | Elevation shadow level (Tailwind/Daisy scale) |
-| `Variant` | String | `none` | Variant used for placeholder and status colors |
-| `Width` | String | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
-| `Height` | String | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
-| `AvatarType` | String | `image` | Content type rendered inside avatar |
-| `PlaceHolder` | String | `` | Placeholder text for text type (and image/svg fallback) |
-| `TextSize` | String | `text-sm` | Placeholder text size token (eg text-sm, text-lg). Empty = auto-fit |
-| `TextColor` | Color | `0x00000000` | Placeholder text color (0 = theme base-content) |
-| `BackgroundColor` | Color | `0x00000000` | Placeholder background color (0 = variant/theme fallback) |
-| `Padding` | String | `` | Padding utility/value for avatar drawing area (eg p-2, px-1, 2) |
-| `Margin` | String | `` | Margin utility/value for avatar host insets (eg m-2, mx-1.5, 1) |
-| `CenterOnParent` | Boolean | `True` | Center avatar inside parent bounds |
-| `ChatImage` | Boolean | `False` | Apply chat-image rendering defaults (shared with chat bubble usage) |
-| `Status` | String | `none` | Online indicator status |
-| `ShowOnline` | Boolean | `False` | Show online/offline indicator dot |
-| `UseVariantStatusColors` | Boolean | `False` | Derive online/offline colors from current variant (default keeps success green / gray) |
-| `OnlineColor` | Color | `0x00000000` | Override online color (0 means auto) |
-| `OfflineColor` | Color | `0x00000000` | Override offline color (0 means auto) |
-| `RingColor` | Color | `0x00000000` | Ring color override (0 means auto by variant) |
-| `RingWidth` | Int | `0` | Ring stroke width in dip |
-| `RingOffset` | Int | `0` | Space between image and ring in dip |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `ResizeMode` | String | `FILL_NO_DISTORTIONS` | Aspect scaling mode (similar to B4XImageView ResizeMode) |
-| `BlurRadius` | Int | `0` | Image blur level (0 = disabled, 1 to 25 = scale-down blur factor) |
-| `Glass` | Boolean | `False` | Enable translucent glass shine and highlight borders |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Image` | `String` | `mashymain.jpg` | Full image path on device |
+| `Mask` | `String` | `circle` | Avatar mask shape |
+| `Rounded` | `String` | `rounded-full` | Corner radius token. |
+| `Shadow` | `String` | `none` | Elevation shadow level (Tailwind/Daisy scale) |
+| `Variant` | `String` | `none` | Variant used for placeholder and status colors |
+| `Width` | `String` | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
+| `Height` | `String` | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
+| `AvatarType` | `String` | `image` | Content type rendered inside avatar |
+| `PlaceHolder` | `String` | `-` | Placeholder text for text type (and image/svg fallback) |
+| `TextSize` | `String` | `text-sm` | Placeholder text size token (eg text-sm, text-lg). Empty = auto-fit |
+| `TextColor` | `Color` | `0x00000000` | Placeholder text color (0 = theme base-content) |
+| `BackgroundColor` | `Color` | `0x00000000` | Placeholder background color (0 = variant/theme fallback) |
+| `Padding` | `String` | `-` | Padding utility/value for avatar drawing area (eg p-2, px-1, 2) |
+| `Margin` | `String` | `-` | Margin utility/value for avatar host insets (eg m-2, mx-1.5, 1) |
+| `CenterOnParent` | `Boolean` | `True` | Center avatar inside parent bounds |
+| `ChatImage` | `Boolean` | `False` | Apply chat-image rendering defaults (shared with chat bubble usage) |
+| `Status` | `String` | `none` | Online indicator status |
+| `ShowOnline` | `Boolean` | `False` | Show online/offline indicator dot |
+| `UseVariantStatusColors` | `Boolean` | `False` | Derive online/offline colors from current variant (default keeps success green / gray) |
+| `OnlineColor` | `Color` | `0x00000000` | Override online color (0 means auto) |
+| `OfflineColor` | `Color` | `0x00000000` | Override offline color (0 means auto) |
+| `RingColor` | `Color` | `0x00000000` | Ring color override (0 means auto by variant) |
+| `RingWidth` | `Int` | `0` | Ring stroke width in dip |
+| `RingOffset` | `Int` | `0` | Space between image and ring in dip |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `ResizeMode` | `String` | `FILL_NO_DISTORTIONS` | Aspect scaling mode (similar to B4XImageView ResizeMode) |
+| `BlurRadius` | `Int` | `0` | Image blur level (0 = disabled, 1 to 25 = scale-down blur factor) |
+| `Glass` | `Boolean` | `False` | Enable translucent glass shine and highlight borders |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -738,23 +742,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getVisible As Boolean`
 - `Release`
 
----
-
 ## B4XDaisyAvatarGroup
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
-| `Height` | String | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 5rem) |
-| `Padding` | String | `` | Padding utility/value for group content (eg p-2, px-3, 2) |
-| `Margin` | String | `` | Margin utility/value for group host insets (eg m-2, mx-1.5, 1) |
-| `Spacing` | String | `-space-x-6` | Overlap or gap utility (eg -space-x-6, space-x-4) |
-| `AvatarSize` | String | `12` | Tailwind size for avatars (e.g. 12, 16, 24) |
-| `LimitTo` | Int | `5` | Max avatars shown before overflow placeholder (+N) |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
+| `Height` | `String` | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 5rem) |
+| `Padding` | `String` | `-` | Padding utility/value for group content (eg p-2, px-3, 2) |
+| `Margin` | `String` | `-` | Margin utility/value for group host insets (eg m-2, mx-1.5, 1) |
+| `Spacing` | `String` | `-space-x-6` | Overlap or gap utility (eg -space-x-6, space-x-4) |
+| `AvatarSize` | `String` | `12` | Tailwind size for avatars (e.g. 12, 16, 24) |
+| `LimitTo` | `Int` | `5` | Max avatars shown before overflow placeholder (+N) |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -799,8 +805,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyBadge
 
 ### Events
@@ -811,39 +815,39 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `fit-content` | Tailwind size token, CSS size, or fit-content |
-| `Height` | String | `h-6` | Tailwind size token or CSS size (eg h-6, 24px, 1.5rem) |
-| `Size` | String | `md` | Badge size token |
-| `Variant` | String | `none` | Daisy variant used for colors |
-| `BadgeStyle` | String | `solid` | Badge visual style |
-| `Text` | String | `Badge` | Text displayed inside badge |
-| `Padding` | String | `` | Tailwind spacing utilities (eg px-2, py-1, p-1.5) |
-| `Margin` | String | `` | Tailwind spacing utilities (eg m-1, mx-2) |
-| `Visible` | Boolean | `True` | Show or hide badge view |
-| `AvatarVisible` | Boolean | `False` | Show avatar inside badge |
-| `AvatarImage` | String | `mashymain.jpg` | Avatar image path from assets or full path |
-| `AvatarText` | String | `` | Avatar placeholder text when image is empty |
-| `AvatarPosition` | String | `left` | Avatar placement relative to text |
-| `IconAsset` | String | `` | SVG asset used for left icon |
-| `Toggle` | Boolean | `False` | Enables checked/unchecked toggle behavior |
-| `Checked` | Boolean | `False` | Current checked state (effective when Toggle is true) |
-| `CheckedColor` | Color | `0x00000000` | Background color used when checked (0 uses variant fallback) |
-| `CheckedTextColor` | Color | `0x00000000` | Text/icon color used when checked (0 uses variant fallback) |
-| `Id` | String | `` | Optional chip identifier returned in checked event |
-| `Closable` | Boolean | `False` | Show close icon on the right side |
-| `CloseIconAsset` | String | `xmark-solid.svg` | SVG asset used for close icon |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `CapValue` | Int | `99` | Numeric cap - values above this display as cap+ (0 disables capping) |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override text color. |
-| `TextCentered` | Boolean | `True` | Center text inside badge. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `fit-content` | Tailwind size token, CSS size, or fit-content |
+| `Height` | `String` | `h-6` | Tailwind size token or CSS size (eg h-6, 24px, 1.5rem) |
+| `Size` | `String` | `md` | Badge size token |
+| `Variant` | `String` | `none` | Daisy variant used for colors |
+| `BadgeStyle` | `String` | `solid` | Badge visual style |
+| `Text` | `String` | `Badge` | Text displayed inside badge |
+| `Padding` | `String` | `-` | Tailwind spacing utilities (eg px-2, py-1, p-1.5) |
+| `Margin` | `String` | `-` | Tailwind spacing utilities (eg m-1, mx-2) |
+| `Visible` | `Boolean` | `True` | Show or hide badge view |
+| `AvatarVisible` | `Boolean` | `False` | Show avatar inside badge |
+| `AvatarImage` | `String` | `mashymain.jpg` | Avatar image path from assets or full path |
+| `AvatarText` | `String` | `-` | Avatar placeholder text when image is empty |
+| `AvatarPosition` | `String` | `left` | Avatar placement relative to text |
+| `IconAsset` | `String` | `-` | SVG asset used for left icon |
+| `Toggle` | `Boolean` | `False` | Enables checked/unchecked toggle behavior |
+| `Checked` | `Boolean` | `False` | Current checked state (effective when Toggle is true) |
+| `CheckedColor` | `Color` | `0x00000000` | Background color used when checked (0 uses variant fallback) |
+| `CheckedTextColor` | `Color` | `0x00000000` | Text/icon color used when checked (0 uses variant fallback) |
+| `Id` | `String` | `-` | Optional chip identifier returned in checked event |
+| `Closable` | `Boolean` | `False` | Show close icon on the right side |
+| `CloseIconAsset` | `String` | `xmark-solid.svg` | SVG asset used for close icon |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `CapValue` | `Int` | `99` | Numeric cap - values above this display as cap+ (0 disables capping) |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override text color. |
+| `TextCentered` | `Boolean` | `True` | Center text inside badge. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -939,8 +943,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyBadgeGroupSelect
 
 ### Events
@@ -951,36 +953,36 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Select options` | Fieldset legend text |
-| `LegendSize` | String | `text-sm` | Tailwind-like text size token for legend |
-| `LegendBold` | Boolean | `False` | Render the fieldset legend caption in bold |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip (p-4) |
-| `AutoHeight` | Boolean | `True` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `Required` | Boolean | `False` | Whether at least one badge must be selected. |
-| `HintText` | String | `` | Helper text displayed below the group. |
-| `ErrorText` | String | `` | Error text displayed below the group when validation fails. |
-| `BadgeSelectionMode` | String | `multi` | Single allows one checked badge, multi allows many |
-| `BadgeSize` | String | `md` | Badge size token |
-| `BadgeHeight` | String | `8` | Badge height token (tailwind/css size) |
-| `BadgeColor` | String | `neutral` | Default (unchecked) badge color variant |
-| `BadgeCheckedColor` | Color | `0x00000000` | Checked badge background color (0 uses success) |
-| `BadgeCheckedTextColor` | Color | `0x00000000` | Checked badge text color (0 uses success text/white fallback) |
-| `Gap` | Int | `8` | Horizontal gap between badges in dip |
-| `RowGap` | Int | `8` | Vertical gap between badge rows in dip |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Select options` | Fieldset legend text |
+| `LegendSize` | `String` | `text-sm` | Tailwind-like text size token for legend |
+| `LegendBold` | `Boolean` | `False` | Render the fieldset legend caption in bold |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip (p-4) |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `Required` | `Boolean` | `False` | Whether at least one badge must be selected. |
+| `HintText` | `String` | `-` | Helper text displayed below the group. |
+| `ErrorText` | `String` | `-` | Error text displayed below the group when validation fails. |
+| `BadgeSelectionMode` | `String` | `multi` | Single allows one checked badge, multi allows many |
+| `BadgeSize` | `String` | `md` | Badge size token |
+| `BadgeHeight` | `String` | `8` | Badge height token (tailwind/css size) |
+| `BadgeColor` | `String` | `neutral` | Default (unchecked) badge color variant |
+| `BadgeCheckedColor` | `Color` | `0x00000000` | Checked badge background color (0 uses success) |
+| `BadgeCheckedTextColor` | `Color` | `0x00000000` | Checked badge text color (0 uses success text/white fallback) |
+| `Gap` | `Int` | `8` | Horizontal gap between badges in dip |
+| `RowGap` | `Int` | `8` | Vertical gap between badge rows in dip |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1090,8 +1092,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyBoomMenu
 
 ### Events
@@ -1105,49 +1105,49 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enable or disable the BoomMenu. |
-| `Visible` | Boolean | `True` | Show or hide the BoomMenu. |
-| `ButtonType` | String | `SimpleCircle` | Type of boom buttons. |
-| `PiecePlace` | String | `DOT_9_1` | Layout of piece (placeholder) dots. All 35 DOT sub-variants are supported. |
-| `ButtonPlace` | String | `SC_9_1` | Layout of boom buttons. All 35 SC sub-variants plus HORIZONTAL/VERTICAL/HAM_1..6. |
-| `BoomType` | String | `H_THROW_2` | Animation path type. Default H_THROW_2 matches the original BoomMenu. |
-| `EaseType` | String | `EaseOutBack` | Easing function for the show (boom) animation. |
-| `HideEaseType` | String | `EaseInBack` | Easing function for the hide (reboom) animation. Default EaseInBack matches the original. |
-| `OrderType` | String | `RANDOM` | Animation order. Default RANDOM matches the original BoomMenu. |
-| `Duration` | Int | `300, MinRange: 0, MaxRange: 2000` | Animation duration in milliseconds. |
-| `PieceColor` | Color | `0xFF794DFF` | Color of the piece placeholders. |
-| `ButtonColor` | Color | `0xFF794DFF` | Color of the boom buttons. |
-| `ShadowLevel` | String | `md` | Shadow elevation for pieces/buttons. |
-| `BackdropEnabled` | Boolean | `True` | Show backdrop when open. |
-| `BackdropColor` | Color | `0x55000000` | Backdrop color (with alpha). Default 0x55 matches the original dimColor. |
-| `AutoBoom` | Boolean | `False` | Automatically boom on show. |
-| `BoomDelay` | Int | `0, MinRange: 0` | Delay before auto boom. |
-| `ReboomDelay` | Int | `0, MinRange: 0` | Delay before auto reboom. |
-| `RotateTrigger` | Boolean | `True` | Rotate trigger button when booming. |
-| `RotateButtons` | Boolean | `True` | Rotate boom buttons during the boom/reboom animation (original rotateDegree). |
-| `RotateDegree` | Int | `720, MinRange: 0, MaxRange: 3600` | Degrees boom buttons rotate during a boom (and unrotate during reboom). Original default 720. |
-| `AutoCloseOnActionClick` | Boolean | `True` | Close after a regular action click. |
-| `AutoCloseOnBackgroundClick` | Boolean | `True` | Close when the backdrop is clicked (the original cancelable toggle). |
-| `TriggerIconName` | String | `` | Trigger button icon asset name. |
-| `TriggerText` | String | `` | Trigger button text. |
-| `TriggerSizeDip` | Int | `56, MinRange: 0` | Trigger button size in dip. |
-| `ButtonSizeDip` | Int | `48, MinRange: 0` | Boom button size in dip. |
-| `ButtonGapDip` | Int | `12, MinRange: 0` | Gap between buttons. |
-| `PieceSizeDip` | Int | `6, MinRange: 0` | Piece placeholder (dot) diameter in dip. Original default 2*dotRadius = 6dp. |
-| `PieceCornerRadiusDip` | Int | `3, MinRange: 0` | Piece corner radius in dip. Equals half the piece size for a circular dot (original pieceCornerRadius -1 = circle). |
-| `PieceHMarginDip` | Float | `2.5, MinRange: 0` | Horizontal margin between piece dots (original pieceHorizontalMargin 2.5dp). |
-| `PieceVMarginDip` | Float | `2.5, MinRange: 0` | Vertical margin between piece dots (original pieceVerticalMargin 2.5dp). |
-| `PieceIMarginDip` | Float | `3.5355, MinRange: 0` | Inclined margin between piece dots for 45deg layouts (original pieceInclinedMargin 3.5355dp = 5/sqrt2). |
-| `ButtonCornerRadiusDip` | Int | `24, MinRange: 0` | Button corner radius in dip. |
-| `HamButtonWidthDip` | Int | `300, MinRange: 0` | Ham (rectangle) button width in dip. Original default 300dp. |
-| `HamButtonHeightDip` | Int | `60, MinRange: 0` | Ham (rectangle) button height in dip. Original default 60dp. |
-| `HamImageSizeDip` | Int | `40, MinRange: 0` | Ham button image size in dip (image sits left of the title/subtitle). |
-| `HamTitleSize` | Int | `14, MinRange: 0` | Ham button title text size (points). |
-| `HamSubSize` | Int | `10, MinRange: 0` | Ham button subtitle text size (points). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enable or disable the BoomMenu. |
+| `Visible` | `Boolean` | `True` | Show or hide the BoomMenu. |
+| `ButtonType` | `String` | `SimpleCircle` | Type of boom buttons. |
+| `PiecePlace` | `String` | `DOT_9_1` | Layout of piece (placeholder) dots. All 35 DOT sub-variants are supported. |
+| `ButtonPlace` | `String` | `SC_9_1` | Layout of boom buttons. All 35 SC sub-variants plus HORIZONTAL/VERTICAL/HAM_1..6. |
+| `BoomType` | `String` | `H_THROW_2` | Animation path type. Default H_THROW_2 matches the original BoomMenu. |
+| `EaseType` | `String` | `EaseOutBack` | Easing function for the show (boom) animation. |
+| `HideEaseType` | `String` | `EaseInBack` | Easing function for the hide (reboom) animation. Default EaseInBack matches the original. |
+| `OrderType` | `String` | `RANDOM` | Animation order. Default RANDOM matches the original BoomMenu. |
+| `Duration` | `Int` | `300, MinRange: 0, MaxRange: 2000` | Animation duration in milliseconds. |
+| `PieceColor` | `Color` | `0xFF794DFF` | Color of the piece placeholders. |
+| `ButtonColor` | `Color` | `0xFF794DFF` | Color of the boom buttons. |
+| `ShadowLevel` | `String` | `md` | Shadow elevation for pieces/buttons. |
+| `BackdropEnabled` | `Boolean` | `True` | Show backdrop when open. |
+| `BackdropColor` | `Color` | `0x55000000` | Backdrop color (with alpha). Default 0x55 matches the original dimColor. |
+| `AutoBoom` | `Boolean` | `False` | Automatically boom on show. |
+| `BoomDelay` | `Int` | `0, MinRange: 0` | Delay before auto boom. |
+| `ReboomDelay` | `Int` | `0, MinRange: 0` | Delay before auto reboom. |
+| `RotateTrigger` | `Boolean` | `True` | Rotate trigger button when booming. |
+| `RotateButtons` | `Boolean` | `True` | Rotate boom buttons during the boom/reboom animation (original rotateDegree). |
+| `RotateDegree` | `Int` | `720, MinRange: 0, MaxRange: 3600` | Degrees boom buttons rotate during a boom (and unrotate during reboom). Original default 720. |
+| `AutoCloseOnActionClick` | `Boolean` | `True` | Close after a regular action click. |
+| `AutoCloseOnBackgroundClick` | `Boolean` | `True` | Close when the backdrop is clicked (the original cancelable toggle). |
+| `TriggerIconName` | `String` | `-` | Trigger button icon asset name. |
+| `TriggerText` | `String` | `-` | Trigger button text. |
+| `TriggerSizeDip` | `Int` | `56, MinRange: 0` | Trigger button size in dip. |
+| `ButtonSizeDip` | `Int` | `48, MinRange: 0` | Boom button size in dip. |
+| `ButtonGapDip` | `Int` | `12, MinRange: 0` | Gap between buttons. |
+| `PieceSizeDip` | `Int` | `6, MinRange: 0` | Piece placeholder (dot) diameter in dip. Original default 2*dotRadius = 6dp. |
+| `PieceCornerRadiusDip` | `Int` | `3, MinRange: 0` | Piece corner radius in dip. Equals half the piece size for a circular dot (original pieceCornerRadius -1 = circle). |
+| `PieceHMarginDip` | `Float` | `2.5, MinRange: 0` | Horizontal margin between piece dots (original pieceHorizontalMargin 2.5dp). |
+| `PieceVMarginDip` | `Float` | `2.5, MinRange: 0` | Vertical margin between piece dots (original pieceVerticalMargin 2.5dp). |
+| `PieceIMarginDip` | `Float` | `3.5355, MinRange: 0` | Inclined margin between piece dots for 45deg layouts (original pieceInclinedMargin 3.5355dp = 5/sqrt2). |
+| `ButtonCornerRadiusDip` | `Int` | `24, MinRange: 0` | Button corner radius in dip. |
+| `HamButtonWidthDip` | `Int` | `300, MinRange: 0` | Ham (rectangle) button width in dip. Original default 300dp. |
+| `HamButtonHeightDip` | `Int` | `60, MinRange: 0` | Ham (rectangle) button height in dip. Original default 60dp. |
+| `HamImageSizeDip` | `Int` | `40, MinRange: 0` | Ham button image size in dip (image sits left of the title/subtitle). |
+| `HamTitleSize` | `Int` | `14, MinRange: 0` | Ham button title text size (points). |
+| `HamSubSize` | `Int` | `10, MinRange: 0` | Ham button subtitle text size (points). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1276,19 +1276,31 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyBoomPathManager
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize`
 
----
-
 ## B4XDaisyBoxModel
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `GetDefaultSpacingScale As Map`
 - `TailwindSpacingToDip(Value As Object, DefaultDip As Float) As Float`
@@ -1309,8 +1321,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `ExpandContentHeight(ContentHeight As Float, Model As Map) As Float`
 - `ToLocalRect(rcAbsoluteRect As B4XRect, rcOriginRect As B4XRect) As B4XRect`
 
----
-
 ## B4XDaisyBreadcrumbs
 
 ### Events
@@ -1319,15 +1329,15 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables breadcrumb interaction. |
-| `Visible` | Boolean | `True` | Shows or hides the component. |
-| `TextSize` | String | `text-sm` | Tailwind text size token used by all crumbs. |
-| `CurrentIndex` | Int | `-1` | Active breadcrumb index. -1 uses the last item. |
-| `RTL` | Boolean | `False` | Flips chevron direction for RTL languages. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables breadcrumb interaction. |
+| `Visible` | `Boolean` | `True` | Shows or hides the component. |
+| `TextSize` | `String` | `text-sm` | Tailwind text size token used by all crumbs. |
+| `CurrentIndex` | `Int` | `-1` | Active breadcrumb index. -1 uses the last item. |
+| `RTL` | `Boolean` | `False` | Flips chevron direction for RTL languages. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -1368,8 +1378,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getRTL As Boolean`
 - `setRTL(Value As Boolean)`
 
----
-
 ## B4XDaisyButton
 
 ### Events
@@ -1378,36 +1386,36 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Text` | String | `Button` | Button label. |
-| `Variant` | String | `default` | Semantic color variant. |
-| `Style` | String | `solid` | Daisy button style. |
-| `Size` | String | `md` | Daisy button size token. |
-| `Rounded` | String | `theme` | Border radius token. |
-| `Padding` | String | `` | Tailwind padding utility tokens (For example: px-3 py-1). |
-| `Margin` | String | `` | Tailwind margin utility tokens. |
-| `Width` | String | `auto` | Tailwind/CSS width token (For example: auto, 40px, w-40, [12rem]). |
-| `Height` | String | `auto` | Tailwind/CSS height token (For example: auto, 40px, h-10, [3rem]). |
-| `IconName` | String | `` | SVG icon asset file name. |
-| `IconColor` | Color | `0x00FFFFFF` | Optional icon color override. |
-| `Wide` | Boolean | `False` | Applies btn-wide behavior. |
-| `Block` | Boolean | `False` | Applies btn-block behavior. |
-| `Square` | Boolean | `False` | Applies btn-square behavior. |
-| `Circle` | Boolean | `False` | Applies btn-circle behavior. |
-| `Active` | Boolean | `False` | Applies btn-active behavior. |
-| `Disabled` | Boolean | `False` | Applies disabled behavior. |
-| `Loading` | Boolean | `False` | Shows loading indicator. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override text color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `Visible` | Boolean | `True` | Show Or hide component. |
-| `TextAlignment` | String | `CENTER` | Horizontal alignment of button text. |
-| `Glass` | Boolean | `False` | Enable translucent glass background effect. |
-| `ButtonSizeDip` | Int | `0, MinRange: 0` | Explicit button extent in dip (circle/square/content height). 0 = auto from Size token. |
-| `IconSize` | Int | `0, MinRange: 0` | Explicit icon size in dip. 0 = auto from Size token. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Text` | `String` | `Button` | Button label. |
+| `Variant` | `String` | `default` | Semantic color variant. |
+| `Style` | `String` | `solid` | Daisy button style. |
+| `Size` | `String` | `md` | Daisy button size token. |
+| `Rounded` | `String` | `theme` | Border radius token. |
+| `Padding` | `String` | `-` | Tailwind padding utility tokens (For example: px-3 py-1). |
+| `Margin` | `String` | `-` | Tailwind margin utility tokens. |
+| `Width` | `String` | `auto` | Tailwind/CSS width token (For example: auto, 40px, w-40, [12rem]). |
+| `Height` | `String` | `auto` | Tailwind/CSS height token (For example: auto, 40px, h-10, [3rem]). |
+| `IconName` | `String` | `-` | SVG icon asset file name. |
+| `IconColor` | `Color` | `0x00FFFFFF` | Optional icon color override. |
+| `Wide` | `Boolean` | `False` | Applies btn-wide behavior. |
+| `Block` | `Boolean` | `False` | Applies btn-block behavior. |
+| `Square` | `Boolean` | `False` | Applies btn-square behavior. |
+| `Circle` | `Boolean` | `False` | Applies btn-circle behavior. |
+| `Active` | `Boolean` | `False` | Applies btn-active behavior. |
+| `Disabled` | `Boolean` | `False` | Applies disabled behavior. |
+| `Loading` | `Boolean` | `False` | Shows loading indicator. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override text color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `Visible` | `Boolean` | `True` | Show Or hide component. |
+| `TextAlignment` | `String` | `CENTER` | Horizontal alignment of button text. |
+| `Glass` | `Boolean` | `False` | Enable translucent glass background effect. |
+| `ButtonSizeDip` | `Int` | `0, MinRange: 0` | Explicit button extent in dip (circle/square/content height). 0 = auto from Size token. |
+| `IconSize` | `Int` | `0, MinRange: 0` | Explicit icon size in dip. 0 = auto from Size token. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1494,32 +1502,40 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `SendToBack`
 - `Release`
 
----
-
 ## B4XDaisyButtonPlaceManager
 
-### Public Methods
+### Events
 
-- `Initialize`
-
----
-
-## B4XDaisyCanvasSpinner
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Size` | String | `100dip` | Width/height of the spinner (px, %, dip, etc). |
-| `Color1` | Color | `0xFF3FC3EE` | First ring color. |
-| `Color2` | Color | `0xFFF27474` | Second ring color. |
-| `Color3` | Color | `0xFFF8BB86` | Third ring color. |
-| `StrokeWidth` | String | `4dip` | Ring border thickness. |
-| `OverlayColor` | Color | `0xFFFFFFFF` | Backdrop color when overlay is shown. |
-| `OverlayOpacity` | Float | `0.0` | Backdrop opacity from 0.0 (transparent) to 1.0 (opaque). |
-| `Visible` | Boolean | `True` | Shows or hides the spinner. |
+_None declared._
 
-### Public Methods
+### Public Methods & Properties
+
+- `Initialize`
+
+## B4XDaisyCanvasSpinner
+
+### Events
+
+_None declared._
+
+### Designer Properties
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Size` | `String` | `100dip` | Width/height of the spinner (px, %, dip, etc). |
+| `Color1` | `Color` | `0xFF3FC3EE` | First ring color. |
+| `Color2` | `Color` | `0xFFF27474` | Second ring color. |
+| `Color3` | `Color` | `0xFFF8BB86` | Third ring color. |
+| `StrokeWidth` | `String` | `4dip` | Ring border thickness. |
+| `OverlayColor` | `Color` | `0xFFFFFFFF` | Backdrop color when overlay is shown. |
+| `OverlayOpacity` | `Float` | `0.0` | Backdrop opacity from 0.0 (transparent) to 1.0 (opaque). |
+| `Visible` | `Boolean` | `True` | Shows or hides the spinner. |
+
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1561,8 +1577,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCard
 
 ### Events
@@ -1571,27 +1585,27 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-full` | Card width token. |
-| `Height` | String | `auto` | Card height token (auto, h-64, h-[500px], etc). |
-| `Title` | String | `Card Title` | Title text. |
-| `ImagePath` | String | `` | Asset Or full path. |
-| `ImageWidth` | String | `w-full` | Image width token. |
-| `ImageHeight` | String | `h-full` | Image height token. |
-| `ImageClasses` | String | `` | Extra image utility classes. |
-| `Size` | String | `md` | Size token. |
-| `Style` | String | `none` | Border style. |
-| `Variant` | String | `none` | Semantic variant For full-card background/text colors. |
-| `LayoutMode` | String | `top` | Figure placement. |
-| `BackgroundColor` | Color | `0x00000000` | Explicit card background color override (0 uses theme token). |
-| `TextColor` | Color | `0x00000000` | Explicit text color override For all content inside card body (0 uses theme token). |
-| `PlaceItemsCenter` | Boolean | `False` | Centers title/actions content similar To place-items-center. |
-| `Rounded` | String | `theme` | Radius mode. |
-| `Shadow` | String | `sm` | Elevation level. |
-| `Visible` | Boolean | `True` | Show Or hide card. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-full` | Card width token. |
+| `Height` | `String` | `auto` | Card height token (auto, h-64, h-[500px], etc). |
+| `Title` | `String` | `Card Title` | Title text. |
+| `ImagePath` | `String` | `-` | Asset Or full path. |
+| `ImageWidth` | `String` | `w-full` | Image width token. |
+| `ImageHeight` | `String` | `h-full` | Image height token. |
+| `ImageClasses` | `String` | `-` | Extra image utility classes. |
+| `Size` | `String` | `md` | Size token. |
+| `Style` | `String` | `none` | Border style. |
+| `Variant` | `String` | `none` | Semantic variant For full-card background/text colors. |
+| `LayoutMode` | `String` | `top` | Figure placement. |
+| `BackgroundColor` | `Color` | `0x00000000` | Explicit card background color override (0 uses theme token). |
+| `TextColor` | `Color` | `0x00000000` | Explicit text color override For all content inside card body (0 uses theme token). |
+| `PlaceItemsCenter` | `Boolean` | `False` | Centers title/actions content similar To place-items-center. |
+| `Rounded` | `String` | `theme` | Radius mode. |
+| `Shadow` | `String` | `sm` | Elevation level. |
+| `Visible` | `Boolean` | `True` | Show Or hide card. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1665,20 +1679,22 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCardActions
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `GapDip` | Int | `8` | Gap between action items. |
-| `Wrap` | Boolean | `True` | Wrap action items when row is full. |
-| `Justify` | String | `start` | Horizontal row alignment. |
-| `Visible` | Boolean | `True` | Show Or hide actions. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `GapDip` | `Int` | `8` | Gap between action items. |
+| `Wrap` | `Boolean` | `True` | Wrap action items when row is full. |
+| `Justify` | `String` | `start` | Horizontal row alignment. |
+| `Visible` | `Boolean` | `True` | Show Or hide actions. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1712,19 +1728,21 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCardBody
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Size` | String | `md` | Body size token. |
-| `Height` | String | `auto` | Body height token (auto, h-32, h-[120px], etc). |
-| `Visible` | Boolean | `True` | Show or hide body container. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Size` | `String` | `md` | Body size token. |
+| `Height` | `String` | `auto` | Body height token (auto, h-32, h-[120px], etc). |
+| `Visible` | `Boolean` | `True` | Show or hide body container. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1756,25 +1774,27 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCardTitle
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Text` | String | `Card Title` | Title text. |
-| `Size` | String | `md` | Title size token. |
-| `Centered` | Boolean | `False` | Center align title text. |
-| `Gap` | Int | `8` | Horizontal gap between title text and extra components. |
-| `SingleLine` | Boolean | `False` | Prevent text wrapping. |
-| `Ellipsize` | String | `none` | Truncate with ellipsis when text overflows. |
-| `Visible` | Boolean | `True` | Show or hide title. |
-| `AutoResize` | Boolean | `True` | Automatically resize height to fit text and extra components. |
-| `TextColor` | Color | `0x00FFFFFF` | Override text color. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Text` | `String` | `Card Title` | Title text. |
+| `Size` | `String` | `md` | Title size token. |
+| `Centered` | `Boolean` | `False` | Center align title text. |
+| `Gap` | `Int` | `8` | Horizontal gap between title text and extra components. |
+| `SingleLine` | `Boolean` | `False` | Prevent text wrapping. |
+| `Ellipsize` | `String` | `none` | Truncate with ellipsis when text overflows. |
+| `Visible` | `Boolean` | `True` | Show or hide title. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize height to fit text and extra components. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override text color. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1823,8 +1843,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyCarousel
 
 ### Events
@@ -1834,33 +1852,33 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Orientation` | String | `horizontal` | Carousel scroll orientation. |
-| `Snap` | String | `start` | Carousel snapping behavior. |
-| `Rounded` | String | `theme` | Corner radius variant. |
-| `Shadow` | String | `none` | Box shadow elevation level. |
-| `NavigationButtons` | Boolean | `False` | Show prev/next navigation buttons overlaid on the carousel. |
-| `IndicatorButtons` | Boolean | `False` | Show indicator dot buttons overlaid at the bottom of the carousel. |
-| `AutoPlay` | Boolean | `False` | Automatically advance slides on a timed interval. |
-| `AutoPlayInterval` | Int | `3000` | Milliseconds between auto-advance steps when AutoPlay is enabled. |
-| `ItemGap` | Int | `0` | Gap in pixels between carousel items (space-x-N / space-y-N equivalent). |
-| `Gap` | String | `` | Space between items as a Tailwind/DaisyUI spacing token: space-x-4, gap-2, 16px etc. Overrides Item Gap when non-empty. |
-| `ContentPadding` | Int | `0` | Inner padding in pixels of the scroll area inside the carousel container (p-N equivalent). |
-| `Padding` | String | `` | Inner content padding as a Tailwind/DaisyUI spacing token: p-4, p-2, 8px etc. Overrides Content Padding when non-empty. |
-| `Width` | String | `w-full` | Width as a Tailwind class: w-full, w-64, w-1/2, w-[300px] etc. |
-| `Height` | String | `h-[300px]` | Height as a Tailwind class: h-[300px], h-48, h-full, h-[200px], h-auto (auto-fits tallest item) etc. |
-| `BackgroundColor` | String | `` | Background color as a DaisyUI/Tailwind token: neutral, base-200, primary, transparent etc. |
-| `IndicatorBackgroundColor` | Color | `0x50000000` | Color of the indicator strip background. |
-| `IndicatorActiveColor` | Color | `0xFFFFFFFF` | Color of the active indicator dot. |
-| `IndicatorInactiveColor` | Color | `0x78FFFFFF` | Color of the inactive indicator dots. |
-| `IndicatorDotSize` | Int | `10` | Size of the indicator dots. |
-| `IndicatorDotGap` | Int | `6` | Spacing between indicator dots. |
-| `IndicatorOffset` | Int | `0` | Distance to offset the indicator dots strip from its default edge. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Enabled` | Boolean | `True` | Enabled state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Orientation` | `String` | `horizontal` | Carousel scroll orientation. |
+| `Snap` | `String` | `start` | Carousel snapping behavior. |
+| `Rounded` | `String` | `theme` | Corner radius variant. |
+| `Shadow` | `String` | `none` | Box shadow elevation level. |
+| `NavigationButtons` | `Boolean` | `False` | Show prev/next navigation buttons overlaid on the carousel. |
+| `IndicatorButtons` | `Boolean` | `False` | Show indicator dot buttons overlaid at the bottom of the carousel. |
+| `AutoPlay` | `Boolean` | `False` | Automatically advance slides on a timed interval. |
+| `AutoPlayInterval` | `Int` | `3000` | Milliseconds between auto-advance steps when AutoPlay is enabled. |
+| `ItemGap` | `Int` | `0` | Gap in pixels between carousel items (space-x-N / space-y-N equivalent). |
+| `Gap` | `String` | `-` | Space between items as a Tailwind/DaisyUI spacing token: space-x-4, gap-2, 16px etc. Overrides Item Gap when non-empty. |
+| `ContentPadding` | `Int` | `0` | Inner padding in pixels of the scroll area inside the carousel container (p-N equivalent). |
+| `Padding` | `String` | `-` | Inner content padding as a Tailwind/DaisyUI spacing token: p-4, p-2, 8px etc. Overrides Content Padding when non-empty. |
+| `Width` | `String` | `w-full` | Width as a Tailwind class: w-full, w-64, w-1/2, w-[300px] etc. |
+| `Height` | `String` | `h-[300px]` | Height as a Tailwind class: h-[300px], h-48, h-full, h-[200px], h-auto (auto-fits tallest item) etc. |
+| `BackgroundColor` | `String` | `-` | Background color as a DaisyUI/Tailwind token: neutral, base-200, primary, transparent etc. |
+| `IndicatorBackgroundColor` | `Color` | `0x50000000` | Color of the indicator strip background. |
+| `IndicatorActiveColor` | `Color` | `0xFFFFFFFF` | Color of the active indicator dot. |
+| `IndicatorInactiveColor` | `Color` | `0x78FFFFFF` | Color of the inactive indicator dots. |
+| `IndicatorDotSize` | `Int` | `10` | Size of the indicator dots. |
+| `IndicatorDotGap` | `Int` | `6` | Spacing between indicator dots. |
+| `IndicatorOffset` | `Int` | `0` | Distance to offset the indicator dots strip from its default edge. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -1940,8 +1958,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCarouselItem
 
 ### Events
@@ -1950,21 +1966,21 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `ItemType` | String | `image` | Type of content to display. |
-| `Source` | String | `` | Image file or SVG content/asset. |
-| `Snap` | String | `start` | Carousel snapping position. |
-| `Rounded` | String | `rounded-none` | Corner radius variant. |
-| `Width` | String | `w-full` | Item width as a Tailwind class: w-full, w-1/2, w-64, w-[150px] etc. |
-| `Height` | String | `h-full` | Item height as a Tailwind class: h-full, h-48, h-[200px] etc. |
-| `ImageWidth` | String | `w-full` | Width of the image/content inside the item frame. w-full = 100% of item width. |
-| `ImageHeight` | String | `h-full` | Height of the image/content inside the item frame. h-full = 100% of item height. |
-| `ImageResizeMode` | String | `FILL_NO_DISTORTIONS` | How to scale the image within the carousel item frame. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Enabled` | Boolean | `True` | Enabled state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `ItemType` | `String` | `image` | Type of content to display. |
+| `Source` | `String` | `-` | Image file or SVG content/asset. |
+| `Snap` | `String` | `start` | Carousel snapping position. |
+| `Rounded` | `String` | `rounded-none` | Corner radius variant. |
+| `Width` | `String` | `w-full` | Item width as a Tailwind class: w-full, w-1/2, w-64, w-[150px] etc. |
+| `Height` | `String` | `h-full` | Item height as a Tailwind class: h-full, h-48, h-[200px] etc. |
+| `ImageWidth` | `String` | `w-full` | Width of the image/content inside the item frame. w-full = 100% of item width. |
+| `ImageHeight` | `String` | `h-full` | Height of the image/content inside the item frame. h-full = 100% of item height. |
+| `ImageResizeMode` | `String` | `FILL_NO_DISTORTIONS` | How to scale the image within the carousel item frame. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2010,8 +2026,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyChat
 
 ### Events
@@ -2020,26 +2034,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `AvatarMask` | String | `squircle` | Mask shape used for message avatars |
-| `AvatarSize` | Int | `40` | Avatar size in dip for each message row |
-| `FromBackgroundColor` | Color | `0xFF4338CA` | Background color for outgoing (from) bubbles |
-| `FromTextColor` | Color | `0xFFFFFFFF` | Text color for outgoing (from) bubbles |
-| `ToBackgroundColor` | Color | `0xFF0EA5E9` | Background color for incoming (to) bubbles |
-| `ToTextColor` | Color | `0xFF082F49` | Text color for incoming (to) bubbles |
-| `UseFromToColors` | Boolean | `True` | Use explicit from/to colors instead of theme defaults |
-| `Theme` | String | `light` | Theme preset used for default chat colors |
-| `DateTimeFormat` | String | `D, j M Y H:i` | Accepts Java DateFormat or flatpickr tokens (eg H:i, Y-m-d H:i) |
-| `UseTimeAgo` | Boolean | `False` | Show relative timestamps (for example, 5m ago) |
-| `ShowTimeAgoForToday` | Boolean | `True` | When enabled and UseTimeAgo is true, today's times show as time-ago while older dates use DateTimeFormat |
-| `VerticalGap` | Int | `8` | Vertical spacing in dip between message rows |
-| `Width` | Int | `0` | Explicit chat width in dip (0 uses base width) |
-| `Height` | Int | `0` | Explicit chat height in dip (0 uses base height) |
-| `Padding` | String | `` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
-| `Margin` | String | `` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `AvatarMask` | `String` | `squircle` | Mask shape used for message avatars |
+| `AvatarSize` | `Int` | `40` | Avatar size in dip for each message row |
+| `FromBackgroundColor` | `Color` | `0xFF4338CA` | Background color for outgoing (from) bubbles |
+| `FromTextColor` | `Color` | `0xFFFFFFFF` | Text color for outgoing (from) bubbles |
+| `ToBackgroundColor` | `Color` | `0xFF0EA5E9` | Background color for incoming (to) bubbles |
+| `ToTextColor` | `Color` | `0xFF082F49` | Text color for incoming (to) bubbles |
+| `UseFromToColors` | `Boolean` | `True` | Use explicit from/to colors instead of theme defaults |
+| `Theme` | `String` | `light` | Theme preset used for default chat colors |
+| `DateTimeFormat` | `String` | `D, j M Y H:i` | Accepts Java DateFormat or flatpickr tokens (eg H:i, Y-m-d H:i) |
+| `UseTimeAgo` | `Boolean` | `False` | Show relative timestamps (for example, 5m ago) |
+| `ShowTimeAgoForToday` | `Boolean` | `True` | When enabled and UseTimeAgo is true, today's times show as time-ago while older dates use DateTimeFormat |
+| `VerticalGap` | `Int` | `8` | Vertical spacing in dip between message rows |
+| `Width` | `Int` | `0` | Explicit chat width in dip (0 uses base width) |
+| `Height` | `Int` | `0` | Explicit chat height in dip (0 uses base height) |
+| `Padding` | `String` | `-` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
+| `Margin` | `String` | `-` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -2137,8 +2151,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyChatBubble
 
 ### Events
@@ -2148,26 +2160,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `AvatarMask` | String | `squircle` | Mask shape used for the bubble avatar |
-| `AvatarSize` | Int | `40` | Avatar size in dip |
-| `Id` | String | `` | Message author id |
-| `FromId` | String | `` | Current user id used to resolve outgoing side |
-| `Variant` | String | `neutral` | Daisy variant for bubble colors |
-| `Side` | String | `start` | Bubble alignment when id-based side is not used |
-| `BubbleStyle` | String | `rounded` | Bubble visual style |
-| `MaxWidthPercent` | Int | `90` | Maximum bubble width as a percent of row width |
-| `UseFromToColors` | Boolean | `False` | Use explicit from/to colors instead of variant defaults |
-| `FromBackgroundColor` | Color | `0xFFE5E7EB` | Background color for outgoing (from) bubbles |
-| `FromTextColor` | Color | `0xFF111827` | Text color for outgoing (from) bubbles |
-| `ToBackgroundColor` | Color | `0xFFDBEAFE` | Background color for incoming (to) bubbles |
-| `ToTextColor` | Color | `0xFF1E3A8A` | Text color for incoming (to) bubbles |
-| `ShowOnline` | Boolean | `True` | Show avatar online/offline indicator |
-| `Padding` | String | `` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
-| `Margin` | String | `` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `AvatarMask` | `String` | `squircle` | Mask shape used for the bubble avatar |
+| `AvatarSize` | `Int` | `40` | Avatar size in dip |
+| `Id` | `String` | `-` | Message author id |
+| `FromId` | `String` | `-` | Current user id used to resolve outgoing side |
+| `Variant` | `String` | `neutral` | Daisy variant for bubble colors |
+| `Side` | `String` | `start` | Bubble alignment when id-based side is not used |
+| `BubbleStyle` | `String` | `rounded` | Bubble visual style |
+| `MaxWidthPercent` | `Int` | `90` | Maximum bubble width as a percent of row width |
+| `UseFromToColors` | `Boolean` | `False` | Use explicit from/to colors instead of variant defaults |
+| `FromBackgroundColor` | `Color` | `0xFFE5E7EB` | Background color for outgoing (from) bubbles |
+| `FromTextColor` | `Color` | `0xFF111827` | Text color for outgoing (from) bubbles |
+| `ToBackgroundColor` | `Color` | `0xFFDBEAFE` | Background color for incoming (to) bubbles |
+| `ToTextColor` | `Color` | `0xFF1E3A8A` | Text color for incoming (to) bubbles |
+| `ShowOnline` | `Boolean` | `True` | Show avatar online/offline indicator |
+| `Padding` | `String` | `-` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
+| `Margin` | `String` | `-` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -2267,8 +2279,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyCheckbox
 
 ### Events
@@ -2279,32 +2289,32 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `GroupName` | String | `` | Checkbox group name. |
-| `Checked` | Boolean | `False` | Checked state. |
-| `Indeterminate` | Boolean | `False` | Indeterminate state. |
-| `Value` | String | `` | Value assigned to the checkbox. |
-| `Text` | String | `` | Label text. |
-| `Variant` | String | `none` | Color variant. |
-| `Size` | String | `md` | Size variant. |
-| `Position` | String | `start` | Position alignment. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override label text color. |
-| `CheckedBackgroundColor` | Color | `0x00FFFFFF` | Override checked background color. |
-| `CheckedBorderColor` | Color | `0x00FFFFFF` | Override checked border color. |
-| `CheckedTextColor` | Color | `0x00FFFFFF` | Override checked checkmark/text color. |
-| `Multiline` | Boolean | `False` | Enable multi-line label text wrapping. |
-| `LineSpacing` | Int | `0` | Extra space added between lines in pixels. |
-| `LineSpacingMult` | Float | `1.0` | Line spacing multiplier. |
-| `Required` | Boolean | `False` | Set field as required. |
-| `ErrorText` | String | `` | Message displayed when field validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `GroupName` | `String` | `-` | Checkbox group name. |
+| `Checked` | `Boolean` | `False` | Checked state. |
+| `Indeterminate` | `Boolean` | `False` | Indeterminate state. |
+| `Value` | `String` | `-` | Value assigned to the checkbox. |
+| `Text` | `String` | `-` | Label text. |
+| `Variant` | `String` | `none` | Color variant. |
+| `Size` | `String` | `md` | Size variant. |
+| `Position` | `String` | `start` | Position alignment. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override label text color. |
+| `CheckedBackgroundColor` | `Color` | `0x00FFFFFF` | Override checked background color. |
+| `CheckedBorderColor` | `Color` | `0x00FFFFFF` | Override checked border color. |
+| `CheckedTextColor` | `Color` | `0x00FFFFFF` | Override checked checkmark/text color. |
+| `Multiline` | `Boolean` | `False` | Enable multi-line label text wrapping. |
+| `LineSpacing` | `Int` | `0` | Extra space added between lines in pixels. |
+| `LineSpacingMult` | `Float` | `1.0` | Line spacing multiplier. |
+| `Required` | `Boolean` | `False` | Set field as required. |
+| `ErrorText` | `String` | `-` | Message displayed when field validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2386,8 +2396,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyCheckboxGroup
 
 ### Events
@@ -2398,34 +2406,34 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Select options` | Fieldset legend text |
-| `LegendSize` | String | `theme` | Legend text size token |
-| `LegendBold` | Boolean | `False` | Render the fieldset legend caption in bold |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip |
-| `AutoHeight` | Boolean | `True` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `Direction` | String | `vertical` | Items layout direction |
-| `Alignment` | String | `start` | Checkbox element check position |
-| `CheckboxColor` | String | `neutral` | Default checkbox color variant |
-| `CheckboxSize` | String | `md` | Checkbox size token |
-| `Gap` | Int | `8` | Gap between elements in dip |
-| `RowGap` | Int | `8` | Row gap for wrapped flow mode in dip |
-| `Required` | Boolean | `False` | Whether at least one option must be selected. |
-| `HintText` | String | `` | Helper text displayed below the group. |
-| `ErrorText` | String | `` | Error text displayed below the group when validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Select options` | Fieldset legend text |
+| `LegendSize` | `String` | `theme` | Legend text size token |
+| `LegendBold` | `Boolean` | `False` | Render the fieldset legend caption in bold |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `Direction` | `String` | `vertical` | Items layout direction |
+| `Alignment` | `String` | `start` | Checkbox element check position |
+| `CheckboxColor` | `String` | `neutral` | Default checkbox color variant |
+| `CheckboxSize` | `String` | `md` | Checkbox size token |
+| `Gap` | `Int` | `8` | Gap between elements in dip |
+| `RowGap` | `Int` | `8` | Row gap for wrapped flow mode in dip |
+| `Required` | `Boolean` | `False` | Whether at least one option must be selected. |
+| `HintText` | `String` | `-` | Helper text displayed below the group. |
+| `ErrorText` | `String` | `-` | Error text displayed below the group when validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2524,8 +2532,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyCollapse
 
 ### Events
@@ -2535,28 +2541,28 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Opened` | Boolean | `False` | Initial expanded state. |
-| `Icon` | String | `none` | Expansion indicator icon. |
-| `Variant` | String | `none` | Semantic variant. |
-| `Rounded` | String | `theme` | Radius mode. |
-| `Shadow` | String | `none` | Elevation level. |
-| `Visible` | Boolean | `True` | Show or hide component. |
-| `TitleText` | String | `Click to expand` | Text shown in the collapse title bar. |
-| `TitleVariant` | String | `none` | Semantic color variant applied to the title background. |
-| `TitleSize` | String | `text-sm` | Font size token for title text. |
-| `TitleIconName` | String | `` | SVG asset filename shown on the left of the title text (e.g. home-solid.svg). |
-| `TitleColor` | Color | `0x00000000` | Override title text color (wins over variant and TitleTextColor; 0 = unset). |
-| `TitleIconColor` | Color | `0x00000000` | Override title icon color independently (0 = follow text color). |
-| `Width` | String | `w-full` | Component width as Tailwind fraction of parent (w-full = fill parent). |
-| `BorderWidth` | String | `border` | Tailwind border width utility (e.g. border, border-2, border-0) |
-| `BorderStyle` | String | `solid` | The style of the border. |
-| `BorderColor` | String | `border-base-300` | Tailwind border color utility (e.g. border-primary, border-base-300) |
-| `IconPosition` | String | `right` | Position of the expansion indicator (arrow/plus). |
-| `GroupName` | String | `` | Join multiple collapses into an accordion group. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Opened` | `Boolean` | `False` | Initial expanded state. |
+| `Icon` | `String` | `none` | Expansion indicator icon. |
+| `Variant` | `String` | `none` | Semantic variant. |
+| `Rounded` | `String` | `theme` | Radius mode. |
+| `Shadow` | `String` | `none` | Elevation level. |
+| `Visible` | `Boolean` | `True` | Show or hide component. |
+| `TitleText` | `String` | `Click to expand` | Text shown in the collapse title bar. |
+| `TitleVariant` | `String` | `none` | Semantic color variant applied to the title background. |
+| `TitleSize` | `String` | `text-sm` | Font size token for title text. |
+| `TitleIconName` | `String` | `-` | SVG asset filename shown on the left of the title text (e.g. home-solid.svg). |
+| `TitleColor` | `Color` | `0x00000000` | Override title text color (wins over variant and TitleTextColor; 0 = unset). |
+| `TitleIconColor` | `Color` | `0x00000000` | Override title icon color independently (0 = follow text color). |
+| `Width` | `String` | `w-full` | Component width as Tailwind fraction of parent (w-full = fill parent). |
+| `BorderWidth` | `String` | `border` | Tailwind border width utility (e.g. border, border-2, border-0) |
+| `BorderStyle` | `String` | `solid` | The style of the border. |
+| `BorderColor` | `String` | `border-base-300` | Tailwind border color utility (e.g. border-primary, border-base-300) |
+| `IconPosition` | `String` | `right` | Position of the expansion indicator (arrow/plus). |
+| `GroupName` | `String` | `-` | Join multiple collapses into an accordion group. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2628,20 +2634,22 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCollapseContent
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `BackgroundColor` | Color | `0x00000000` | Explicit background color override (0 uses parent/theme). |
-| `TextColor` | Color | `0x00000000` | Explicit text color override for child labels (0 uses theme token). |
-| `Visible` | Boolean | `True` | Show or hide content. |
-| `AutoResize` | Boolean | `True` | Automatically resize height to fit child views. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `BackgroundColor` | `Color` | `0x00000000` | Explicit background color override (0 uses parent/theme). |
+| `TextColor` | `Color` | `0x00000000` | Explicit text color override for child labels (0 uses theme token). |
+| `Visible` | `Boolean` | `True` | Show or hide content. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize height to fit child views. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2673,24 +2681,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyCollapseTitle
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Text` | String | `Collapse Title` | Title text. |
-| `Size` | String | `md` | Title size token. |
-| `BackgroundColor` | Color | `0x00000000` | Explicit background color override (0 uses parent/theme). |
-| `TextColor` | Color | `0x00000000` | Explicit text color override (0 uses theme token). |
-| `IconName` | String | `` | SVG asset filename shown on the left (e.g. home-solid.svg). |
-| `Variant` | String | `none` | Semantic color variant - overrides background and text colors. |
-| `IconColor` | Color | `0x00000000` | Override icon color independently (0 = follow text color). |
-| `Visible` | Boolean | `True` | Show or hide title. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Text` | `String` | `Collapse Title` | Title text. |
+| `Size` | `String` | `md` | Title size token. |
+| `BackgroundColor` | `Color` | `0x00000000` | Explicit background color override (0 uses parent/theme). |
+| `TextColor` | `Color` | `0x00000000` | Explicit text color override (0 uses theme token). |
+| `IconName` | `String` | `-` | SVG asset filename shown on the left (e.g. home-solid.svg). |
+| `Variant` | `String` | `none` | Semantic color variant - overrides background and text colors. |
+| `IconColor` | `Color` | `0x00000000` | Override icon color independently (0 = follow text color). |
+| `Visible` | `Boolean` | `True` | Show or hide title. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2728,8 +2738,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyColorWheel
 
 ### Events
@@ -2738,18 +2746,18 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `InitialColor` | Color | `0xFFEF4444` | The starting color of the wheel. |
-| `WheelThickness` | Int | `24` | Thickness of the Hue ring in dip. |
-| `HandleSize` | Int | `24` | The diameter of the draggable knobs in dip. |
-| `Shadow` | String | `md` | Shadow elevation for handles. |
-| `WheelReflectsSaturation` | Boolean | `False` | If true, the hue ring colors reflect the selected saturation. |
-| `ShowColorIndicator` | Boolean | `True` | Shows internal selected color indicator block at the bottom. |
-| `CenterOnParent` | Boolean | `False` | If true, centers the color wheel inside its parent layout. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `InitialColor` | `Color` | `0xFFEF4444` | The starting color of the wheel. |
+| `WheelThickness` | `Int` | `24` | Thickness of the Hue ring in dip. |
+| `HandleSize` | `Int` | `24` | The diameter of the draggable knobs in dip. |
+| `Shadow` | `String` | `md` | Shadow elevation for handles. |
+| `WheelReflectsSaturation` | `Boolean` | `False` | If true, the hue ring colors reflect the selected saturation. |
+| `ShowColorIndicator` | `Boolean` | `True` | Shows internal selected color indicator block at the bottom. |
+| `CenterOnParent` | `Boolean` | `False` | If true, centers the color wheel inside its parent layout. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -2801,8 +2809,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `Release`
 
----
-
 ## B4XDaisyColumn
 
 ### Events
@@ -2812,18 +2818,18 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Spacing` | Int | `12` | Vertical spacing between child elements in dip. |
-| `PaddingLeft` | Int | `0` | Left padding in dip. |
-| `PaddingTop` | Int | `0` | Top padding in dip. |
-| `PaddingRight` | Int | `0` | Right padding in dip. |
-| `PaddingBottom` | Int | `0` | Bottom padding in dip. |
-| `HorizontalAlignment` | String | `Start` | Horizontal gravity alignment. |
-| `VerticalAlignment` | String | `Top` | Vertical gravity alignment. |
-| `BackgroundColor` | Color | `0x00000000` | Background color. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Spacing` | `Int` | `12` | Vertical spacing between child elements in dip. |
+| `PaddingLeft` | `Int` | `0` | Left padding in dip. |
+| `PaddingTop` | `Int` | `0` | Top padding in dip. |
+| `PaddingRight` | `Int` | `0` | Right padding in dip. |
+| `PaddingBottom` | `Int` | `0` | Bottom padding in dip. |
+| `HorizontalAlignment` | `String` | `Start` | Horizontal gravity alignment. |
+| `VerticalAlignment` | `String` | `Top` | Vertical gravity alignment. |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblText As Label, Props As Map)`
@@ -2854,34 +2860,36 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getNativeLayout As JavaObject`
 - `getChildCount As Int`
 
----
-
 ## B4XDaisyCountdown
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Orientation` | String | `horizontal` | Layout orientation for the segments. |
-| `Gap` | String | `gap-2` | Spacing between segments. |
-| `AutoWidth` | Boolean | `True` | If true, all countdown elements will have the same width matching the longest item. |
-| `BackgroundColor` | String | `transparent` | Background color for the container. |
-| `Border` | Boolean | `False` | Show a border around the container (standard base-300 border). |
-| `Rounded` | String | `rounded-md` | Corner radius token applied to the container and child items. |
-| `Shadow` | String | `shadow-md` | Shadow effect applied to child items. |
-| `Padding` | String | `p-0` | Inner padding for the container. |
-| `CountDownType` | String | `default` | 'default' = items added manually with AddItem; 'auto' = items auto-generated from Format tokens. |
-| `Format` | String | `` | Display format with tokens like {d}:{h}:{m}:{s} (d=days, h=hours, m=minutes, s=seconds). Used when CountDownType=auto. |
-| `TargetDate` | String | `2026-12-31` | Target date/time as a date string (e.g. "2026-12-31" or "2026-12-31 23:59:59") or ticks (Long). |
-| `AutoStart` | Boolean | `True` | Start the countdown timer automatically when the view is created. |
-| `Labels` | String | `` | Pipe-delimited labels for auto mode (e.g. "days|hours|minutes|seconds"). |
-| `LabelPosition` | String | `none` | Where to place labels relative to the number. 'none' hides labels. |
-| `TextSize` | String | `md` | Typography size token for all child items. |
-| `Variant` | String | `none` | DaisyUI semantic color variant for all child items. |
-| `Outline` | Boolean | `False` | If true, child items will have an outline. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Orientation` | `String` | `horizontal` | Layout orientation for the segments. |
+| `Gap` | `String` | `gap-2` | Spacing between segments. |
+| `AutoWidth` | `Boolean` | `True` | If true, all countdown elements will have the same width matching the longest item. |
+| `BackgroundColor` | `String` | `transparent` | Background color for the container. |
+| `Border` | `Boolean` | `False` | Show a border around the container (standard base-300 border). |
+| `Rounded` | `String` | `rounded-md` | Corner radius token applied to the container and child items. |
+| `Shadow` | `String` | `shadow-md` | Shadow effect applied to child items. |
+| `Padding` | `String` | `p-0` | Inner padding for the container. |
+| `CountDownType` | `String` | `default` | 'default' = items added manually with AddItem; 'auto' = items auto-generated from Format tokens. |
+| `Format` | `String` | `-` | Display format with tokens like {d}:{h}:{m}:{s} (d=days, h=hours, m=minutes, s=seconds). Used when CountDownType=auto. |
+| `TargetDate` | `String` | `2026-12-31` | Target date/time as a date string (e.g. "2026-12-31" or "2026-12-31 23:59:59") or ticks (Long). |
+| `AutoStart` | `Boolean` | `True` | Start the countdown timer automatically when the view is created. |
+| `Labels` | `String` | `-` | Pipe-delimited labels for auto mode (e.g. "days\|hours\|minutes\|seconds"). |
+| `LabelPosition` | `String` | `none` | Where to place labels relative to the number. 'none' hides labels. |
+| `TextSize` | `String` | `md` | Typography size token for all child items. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant for all child items. |
+| `Outline` | `Boolean` | `False` | If true, child items will have an outline. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -2953,24 +2961,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyCountdownItem
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Value` | Int | `0` | Current numeric value (0-999). |
-| `Digits` | Int | `1` | Minimum number of digits to display. |
-| `Label` | String | `` | Text label for this segment (e.g. days, hours). |
-| `LabelPosition` | String | `none` | Where to place the label relative to the number. 'none' hides labels. |
-| `TextSize` | String | `md` | Typography size token. |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `Outline` | Boolean | `False` | If true, the item will have an outline. |
-| `Duration` | Int | `350` | Animation duration in milliseconds (0 = instant). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Value` | `Int` | `0` | Current numeric value (0-999). |
+| `Digits` | `Int` | `1` | Minimum number of digits to display. |
+| `Label` | `String` | `-` | Text label for this segment (e.g. days, hours). |
+| `LabelPosition` | `String` | `none` | Where to place the label relative to the number. 'none' hides labels. |
+| `TextSize` | `String` | `md` | Typography size token. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `Outline` | `Boolean` | `False` | If true, the item will have an outline. |
+| `Duration` | `Int` | `350` | Animation duration in milliseconds (0 = instant). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3027,8 +3037,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyDashboard
 
 ### Events
@@ -3038,25 +3046,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `RowsPerPage` | Int | `6` | Number of grid rows per page. |
-| `ColumnsPerPage` | Int | `4` | Number of grid columns per page when Auto Grid is False. |
-| `AutoGrid` | Boolean | `False` | Automatically calculate rows and columns from available size. |
-| `MinCellWidth` | Int | `72` | Minimum tile width in dip used by Auto Grid. |
-| `MinCellHeight` | Int | `96` | Minimum tile height in dip used by Auto Grid. |
-| `PagePadding` | Int | `12` | Outer page padding in dip. |
-| `CellSpacing` | Int | `6` | Spacing between grid cells horizontally in dip. |
-| `CellSpacingY` | Int | `0` | Spacing between grid cells vertically in dip. |
-| `ActiveIndicatorColor` | Color | `0xFF3B82F6` | Active page indicator color. |
-| `InactiveIndicatorColor` | Color | `0x553B82F6` | Inactive page indicator color. |
-| `BackgroundImage` | String | `` | Full image path or asset file name used as dashboard wallpaper. |
-| `TextColor` | Color | `0xFFFFFFFF` | Text color for all button labels. |
-| `GridTopOffset` | Int | `12` | Extra top offset in dip applied before the first dashboard row. |
-| `Width` | String | `100%` | Dashboard width relative to parent. Examples: 100%, 320dip, 300. |
-| `Height` | String | `100%` | Dashboard height relative to parent. Examples: 100%, 600dip, 300. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `RowsPerPage` | `Int` | `6` | Number of grid rows per page. |
+| `ColumnsPerPage` | `Int` | `4` | Number of grid columns per page when Auto Grid is False. |
+| `AutoGrid` | `Boolean` | `False` | Automatically calculate rows and columns from available size. |
+| `MinCellWidth` | `Int` | `72` | Minimum tile width in dip used by Auto Grid. |
+| `MinCellHeight` | `Int` | `96` | Minimum tile height in dip used by Auto Grid. |
+| `PagePadding` | `Int` | `12` | Outer page padding in dip. |
+| `CellSpacing` | `Int` | `6` | Spacing between grid cells horizontally in dip. |
+| `CellSpacingY` | `Int` | `0` | Spacing between grid cells vertically in dip. |
+| `ActiveIndicatorColor` | `Color` | `0xFF3B82F6` | Active page indicator color. |
+| `InactiveIndicatorColor` | `Color` | `0x553B82F6` | Inactive page indicator color. |
+| `BackgroundImage` | `String` | `-` | Full image path or asset file name used as dashboard wallpaper. |
+| `TextColor` | `Color` | `0xFFFFFFFF` | Text color for all button labels. |
+| `GridTopOffset` | `Int` | `12` | Extra top offset in dip applied before the first dashboard row. |
+| `Width` | `String` | `100%` | Dashboard width relative to parent. Examples: 100%, 320dip, 300. |
+| `Height` | `String` | `100%` | Dashboard height relative to parent. Examples: 100%, 600dip, 300. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -3132,32 +3140,34 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getVisible As Boolean`
 - `View As B4XView`
 
----
-
 ## B4XDaisyDiff
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-full` | Width token or CSS size (for example w-full, 80%, 320px). |
-| `Height` | String | `h-[300px]` | Height token or CSS size (for example h-[300px], 200px, 50%). |
-| `Rounded` | String | `rounded-xl` | Radius mode. |
-| `Shadow` | String | `none` | Elevation level. |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `DiffType` | String | `auto` | Rendering mode for diff content. |
-| `Position` | String | `0.5` | Split position from 0 to 1. |
-| `Image1` | String | `photo-1560717789-0ac7c58ac90a.webp` | Asset file name for first image slot. |
-| `Image2` | String | `photo-1560717789-0ac7c58ac90a-blur.webp` | Asset file name for second image slot. |
-| `Text1` | String | `DAISY` | Text shown on the first side when DiffType is text. |
-| `Text2` | String | `DAISY` | Text shown on the second side when DiffType is text. |
-| `TextSize` | String | `text-4xl` | Tailwind text-size token for text mode. |
-| `Text1Color` | String | `primary` | Daisy variant applied to text-side 1 (background + text color). |
-| `Text2Color` | String | `success` | Daisy variant applied to text-side 2 (background + text color). |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Enabled` | Boolean | `True` | Enabled state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-full` | Width token or CSS size (for example w-full, 80%, 320px). |
+| `Height` | `String` | `h-[300px]` | Height token or CSS size (for example h-[300px], 200px, 50%). |
+| `Rounded` | `String` | `rounded-xl` | Radius mode. |
+| `Shadow` | `String` | `none` | Elevation level. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `DiffType` | `String` | `auto` | Rendering mode for diff content. |
+| `Position` | `String` | `0.5` | Split position from 0 to 1. |
+| `Image1` | `String` | `photo-1560717789-0ac7c58ac90a.webp` | Asset file name for first image slot. |
+| `Image2` | `String` | `photo-1560717789-0ac7c58ac90a-blur.webp` | Asset file name for second image slot. |
+| `Text1` | `String` | `DAISY` | Text shown on the first side when DiffType is text. |
+| `Text2` | `String` | `DAISY` | Text shown on the second side when DiffType is text. |
+| `TextSize` | `String` | `text-4xl` | Tailwind text-size token for text mode. |
+| `Text1Color` | `String` | `primary` | Daisy variant applied to text-side 1 (background + text color). |
+| `Text2Color` | `String` | `success` | Daisy variant applied to text-side 2 (background + text color). |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3216,8 +3226,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyDivider
 
 ### Events
@@ -3226,25 +3234,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `` | Optional width token (Tailwind/CSS). Leave empty for direction-based auto sizing. |
-| `Height` | String | `` | Optional height token (Tailwind/CSS). Leave empty for direction-based auto sizing. |
-| `Direction` | String | `vertical` | vertical = classic divider line; horizontal = side divider. |
-| `Placement` | String | `default` | Push text to start / center / end. |
-| `Text` | String | `` | Optional divider label. |
-| `TextSize` | String | `text-sm` | Tailwind text size token (for example: text-sm, text-lg, text-2xl). |
-| `Gap` | String | `4` | Gap between text and lines (Tailwind spacing token or size). |
-| `LineThickness` | String | `0.5` | Divider stroke thickness (Tailwind spacing token or size). |
-| `Variant` | String | `none` | Daisy semantic divider color variant. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override divider line color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override divider text color. |
-| `Padding` | String | `` | Optional padding utility token(s). |
-| `Margin` | String | `` | Optional margin utility token(s). Empty uses direction defaults: my-4 (vertical), mx-4 (horizontal). |
-| `DebugBorders` | Boolean | `False` | Draw red debug borders around divider parts and text. |
-| `Visible` | Boolean | `True` | Show or hide divider. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `-` | Optional width token (Tailwind/CSS). Leave empty for direction-based auto sizing. |
+| `Height` | `String` | `-` | Optional height token (Tailwind/CSS). Leave empty for direction-based auto sizing. |
+| `Direction` | `String` | `vertical` | vertical = classic divider line; horizontal = side divider. |
+| `Placement` | `String` | `default` | Push text to start / center / end. |
+| `Text` | `String` | `-` | Optional divider label. |
+| `TextSize` | `String` | `text-sm` | Tailwind text size token (for example: text-sm, text-lg, text-2xl). |
+| `Gap` | `String` | `4` | Gap between text and lines (Tailwind spacing token or size). |
+| `LineThickness` | `String` | `0.5` | Divider stroke thickness (Tailwind spacing token or size). |
+| `Variant` | `String` | `none` | Daisy semantic divider color variant. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override divider line color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override divider text color. |
+| `Padding` | `String` | `-` | Optional padding utility token(s). |
+| `Margin` | `String` | `-` | Optional margin utility token(s). Empty uses direction defaults: my-4 (vertical), mx-4 (horizontal). |
+| `DebugBorders` | `Boolean` | `False` | Draw red debug borders around divider parts and text. |
+| `Visible` | `Boolean` | `True` | Show or hide divider. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3299,8 +3307,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyDivision
 
 ### Events
@@ -3309,29 +3315,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
-| `Height` | String | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
-| `Padding` | String | `` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
-| `Margin` | String | `` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Background color of the container. |
-| `TextColor` | Color | `0xFF000000` | Color of the text content. |
-| `TextSize` | String | `text-sm` | Number in dip or Tailwind token (eg 12, text-sm, text-lg). |
-| `Text` | String | `` | Text to display in the container. |
-| `Rounded` | String | `none` | Border radius utility. |
-| `Shadow` | String | `none` | Shadow depth (elevation). |
-| `PlaceContentCenter` | Boolean | `False` | Center content horizontally and vertically. |
-| `BorderWidth` | Int | `0` | Border width in dips. |
-| `BorderColor` | Color | `0xFF000000` | Border color. |
-| `BorderStyle` | String | `solid` | HTML-like border style token. |
-| `BorderReliefStrength` | Int | `55` | 0-100 strength for groove/ridge/inset/outset shading. |
-| `AutoReliefByStyle` | Boolean | `True` | Use built-in per-style relief presets for groove/ridge/inset/outset. |
-| `IsSkeleton` | Boolean | `False` | Show skeleton loading state. |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `AutoResize` | Boolean | `False` | Automatically resize height to fit content. Text-only divisions grow like a paragraph (height:auto). Divisions with child views fit the bottom-most child. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
+| `Height` | `String` | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
+| `Padding` | `String` | `-` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
+| `Margin` | `String` | `-` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Background color of the container. |
+| `TextColor` | `Color` | `0xFF000000` | Color of the text content. |
+| `TextSize` | `String` | `text-sm` | Number in dip or Tailwind token (eg 12, text-sm, text-lg). |
+| `Text` | `String` | `-` | Text to display in the container. |
+| `Rounded` | `String` | `none` | Border radius utility. |
+| `Shadow` | `String` | `none` | Shadow depth (elevation). |
+| `PlaceContentCenter` | `Boolean` | `False` | Center content horizontally and vertically. |
+| `BorderWidth` | `Int` | `0` | Border width in dips. |
+| `BorderColor` | `Color` | `0xFF000000` | Border color. |
+| `BorderStyle` | `String` | `solid` | HTML-like border style token. |
+| `BorderReliefStrength` | `Int` | `55` | 0-100 strength for groove/ridge/inset/outset shading. |
+| `AutoReliefByStyle` | `Boolean` | `True` | Use built-in per-style relief presets for groove/ridge/inset/outset. |
+| `IsSkeleton` | `Boolean` | `False` | Show skeleton loading state. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `AutoResize` | `Boolean` | `False` | Automatically resize height to fit content. Text-only divisions grow like a paragraph (height:auto). Divisions with child views fit the bottom-most child. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -3401,13 +3407,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyDock
-
-### Types
-
-- `TDockItem (Id As String, Text As String, SvgAsset As String, Variant As String, Enabled As Boolean, Tag As Object, BadgeValue As String, BadgeVariant As String)`
 
 ### Events
 
@@ -3415,23 +3415,23 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Size` | String | `md` | Daisy dock size token. |
-| `BadgeSize` | String | `auto` | Badge circle size. 'auto' follows the dock Size token; otherwise use an explicit badge size. |
-| `ActiveIndex` | Int | `1` | Zero-based active item index. Use -1 for no active item. |
-| `ActivePosition` | String | `bottom` | Active indicator position (bottom or top). |
-| `Glass` | Boolean | `False` | Enable translucent glass background. |
-| `BackgroundColor` | Color | `0x00000000` | Dock background color (0 = theme base-100). |
-| `TextColor` | Color | `0x00000000` | Dock text/icon color (0 = theme base-content). |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `Rounded` | String | `none` | Corner radius style. |
-| `Width` | String | `w-full` | Tailwind size token or CSS size string. |
-| `Height` | String | `auto` | Tailwind size token or CSS size string. auto follows the dock size token. |
-| `Enabled` | Boolean | `True` | Enable or disable dock interactions. |
-| `Visible` | Boolean | `True` | Show or hide the dock. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Size` | `String` | `md` | Daisy dock size token. |
+| `BadgeSize` | `String` | `auto` | Badge circle size. 'auto' follows the dock Size token; otherwise use an explicit badge size. |
+| `ActiveIndex` | `Int` | `1` | Zero-based active item index. Use -1 for no active item. |
+| `ActivePosition` | `String` | `bottom` | Active indicator position (bottom or top). |
+| `Glass` | `Boolean` | `False` | Enable translucent glass background. |
+| `BackgroundColor` | `Color` | `0x00000000` | Dock background color (0 = theme base-100). |
+| `TextColor` | `Color` | `0x00000000` | Dock text/icon color (0 = theme base-content). |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `Rounded` | `String` | `none` | Corner radius style. |
+| `Width` | `String` | `w-full` | Tailwind size token or CSS size string. |
+| `Height` | `String` | `auto` | Tailwind size token or CSS size string. auto follows the dock size token. |
+| `Enabled` | `Boolean` | `True` | Enable or disable dock interactions. |
+| `Visible` | `Boolean` | `True` | Show or hide the dock. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -3494,8 +3494,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyDrawer
 
 ### Events
@@ -3507,33 +3505,33 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables or disables user interaction. |
-| `Visible` | Boolean | `True` | Shows or hides the drawer container. |
-| `Opened` | Boolean | `False` | Initial open state of the primary drawer sidebar. |
-| `AlwaysOpen` | Boolean | `False` | Forces sidebar to remain permanently open alongside content (drawer-open). |
-| `Side` | String | `left` | Position of the drawer sidebar (left, right, or dual/both). |
-| `LeftSideWidth` | String | `300dip` | Custom width for left drawer sidebar. |
-| `RightSideWidth` | String | `300dip` | Custom width for right drawer sidebar. |
-| `CollapseWidth` | String | `60dip` | Custom width for sidebar in collapsed rail mode (e.g. 60dip, w-14, 3.5rem). |
-| `NormalWidth` | String | `300dip` | Custom width for sidebar in expanded/normal mode. |
-| `IsCollapsed` | Boolean | `False` | When True, the drawer left side width is set to CollapseWidth; otherwise NormalWidth. |
-| `RailWidth` | String | `60dip` | Custom width for sidebar in collapsed rail mode (e.g. 60dip, w-14, 3.5rem). |
-| `RailMode` | Boolean | `False` | Collapses drawer sidebar into compact navigation rail mode. |
-| `GestureEnabled` | Boolean | `True` | Enables swipe gesture detection from edges. |
-| `LeftSideBackgroundColor` | String | `base-200` | Background color variant of the left sidebar panel. |
-| `RightSideBackgroundColor` | String | `base-200` | Background color variant of the right sidebar panel. |
-| `ContentBackgroundColor` | String | `none` | Background color variant of the content panel. |
-| `OverlayColor` | Color | `0xFF000000` | Base RGB color of the backdrop overlay surface. Alpha channel is adjusted by OverlayOpacity. |
-| `OverlayOpacity` | Int | `40, MinRange: 0, MaxRange: 100` | Opacity percentage for the backdrop overlay. |
-| `Rounded` | String | `rounded-box` | Corner radius token for the sidebar. |
-| `Shadow` | String | `lg` | Elevation shadow applied to the sidebar. |
-| `Padding` | String | `p-4` | Padding token for the sidebar content. |
-| `Animated` | Boolean | `True` | Enables smooth slide and fade transitions. |
-| `Duration` | Int | `300, MinRange: 0, MaxRange: 2000` | Animation duration in milliseconds. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables or disables user interaction. |
+| `Visible` | `Boolean` | `True` | Shows or hides the drawer container. |
+| `Opened` | `Boolean` | `False` | Initial open state of the primary drawer sidebar. |
+| `AlwaysOpen` | `Boolean` | `False` | Forces sidebar to remain permanently open alongside content (drawer-open). |
+| `Side` | `String` | `left` | Position of the drawer sidebar (left, right, or dual/both). |
+| `LeftSideWidth` | `String` | `300dip` | Custom width for left drawer sidebar. |
+| `RightSideWidth` | `String` | `300dip` | Custom width for right drawer sidebar. |
+| `CollapseWidth` | `String` | `60dip` | Custom width for sidebar in collapsed rail mode (e.g. 60dip, w-14, 3.5rem). |
+| `NormalWidth` | `String` | `300dip` | Custom width for sidebar in expanded/normal mode. |
+| `IsCollapsed` | `Boolean` | `False` | When True, the drawer left side width is set to CollapseWidth; otherwise NormalWidth. |
+| `RailWidth` | `String` | `60dip` | Custom width for sidebar in collapsed rail mode (e.g. 60dip, w-14, 3.5rem). |
+| `RailMode` | `Boolean` | `False` | Collapses drawer sidebar into compact navigation rail mode. |
+| `GestureEnabled` | `Boolean` | `True` | Enables swipe gesture detection from edges. |
+| `LeftSideBackgroundColor` | `String` | `base-200` | Background color variant of the left sidebar panel. |
+| `RightSideBackgroundColor` | `String` | `base-200` | Background color variant of the right sidebar panel. |
+| `ContentBackgroundColor` | `String` | `none` | Background color variant of the content panel. |
+| `OverlayColor` | `Color` | `0xFF000000` | Base RGB color of the backdrop overlay surface. Alpha channel is adjusted by OverlayOpacity. |
+| `OverlayOpacity` | `Int` | `40, MinRange: 0, MaxRange: 100` | Opacity percentage for the backdrop overlay. |
+| `Rounded` | `String` | `rounded-box` | Corner radius token for the sidebar. |
+| `Shadow` | `String` | `lg` | Elevation shadow applied to the sidebar. |
+| `Padding` | `String` | `p-4` | Padding token for the sidebar content. |
+| `Animated` | `Boolean` | `True` | Enables smooth slide and fade transitions. |
+| `Duration` | `Int` | `300, MinRange: 0, MaxRange: 2000` | Animation duration in milliseconds. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3640,8 +3638,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setOpened(Value As Boolean)`
 - `getOpened As Boolean`
 
----
-
 ## B4XDaisyDropdown
 
 ### Events
@@ -3654,25 +3650,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables dropdown interactions. |
-| `Visible` | Boolean | `True` | Shows or hides the dropdown. |
-| `Opened` | Boolean | `False` | Initial open state. |
-| `Placement` | String | `start` | Alignment of the popup relative to the trigger. Default start keeps the popup left edge aligned with the target for top/bottom dropdowns. |
-| `Direction` | String | `bottom` | Direction used when opening the dropdown. Together with Placement=start, the default behavior is bottom-left on the target unless changed. |
-| `HoverOpen` | Boolean | `False` | Hover-style mode. On B4A this falls back to click behavior. |
-| `ForceOpen` | Boolean | `False` | Forces the popup to stay open. |
-| `ForceClose` | Boolean | `False` | Forces the popup to stay closed. |
-| `MenuWidth` | String | `w-52` | Tailwind or CSS width token used for the popup menu. |
-| `MenuPadding` | String | `p-2` | Tailwind padding applied to the popup menu. |
-| `MenuRounded` | String | `theme` | Rounded token applied to the popup menu. |
-| `MenuShadow` | String | `sm` | Shadow level applied to the popup menu. |
-| `BringToFront` | Boolean | `True` | Brings the trigger and popup to the front when opened. |
-| `MenuBackgroundColor` | Color | `0x00000000` | Optional popup menu background override. |
-| `MenuTextColor` | Color | `0x00000000` | Optional popup menu text color override. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables dropdown interactions. |
+| `Visible` | `Boolean` | `True` | Shows or hides the dropdown. |
+| `Opened` | `Boolean` | `False` | Initial open state. |
+| `Placement` | `String` | `start` | Alignment of the popup relative to the trigger. Default start keeps the popup left edge aligned with the target for top/bottom dropdowns. |
+| `Direction` | `String` | `bottom` | Direction used when opening the dropdown. Together with Placement=start, the default behavior is bottom-left on the target unless changed. |
+| `HoverOpen` | `Boolean` | `False` | Hover-style mode. On B4A this falls back to click behavior. |
+| `ForceOpen` | `Boolean` | `False` | Forces the popup to stay open. |
+| `ForceClose` | `Boolean` | `False` | Forces the popup to stay closed. |
+| `MenuWidth` | `String` | `w-52` | Tailwind or CSS width token used for the popup menu. |
+| `MenuPadding` | `String` | `p-2` | Tailwind padding applied to the popup menu. |
+| `MenuRounded` | `String` | `theme` | Rounded token applied to the popup menu. |
+| `MenuShadow` | `String` | `sm` | Shadow level applied to the popup menu. |
+| `BringToFront` | `Boolean` | `True` | Brings the trigger and popup to the front when opened. |
+| `MenuBackgroundColor` | `Color` | `0x00000000` | Optional popup menu background override. |
+| `MenuTextColor` | `Color` | `0x00000000` | Optional popup menu text color override. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3757,8 +3753,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getHeight As Int`
 - `SendToBack`
 
----
-
 ## B4XDaisyDualRange
 
 ### Events
@@ -3768,41 +3762,41 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `MinValue` | Int | `0` | Minimum slider value. |
-| `MaxValue` | Int | `100` | Maximum slider value. |
-| `LowerValue` | Int | `20` | Lower handle current value. |
-| `UpperValue` | Int | `80` | Upper handle current value. |
-| `StepValue` | Int | `1` | Step increment (0 for continuous). |
-| `MinDistance` | Int | `0` | Minimum distance between lower and upper handles. |
-| `Size` | String | `md` | Size variant. |
-| `Variant` | String | `none` | Color variant. |
-| `TrackColor` | Color | `0` | Custom track background color. |
-| `ProgressColor` | Color | `0` | Custom progress fill color. |
-| `ThumbColor` | Color | `0` | Custom thumb knob color. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `ShowFill` | Boolean | `True` | Show progress fill between lower and upper thumb positions. |
-| `RTL` | Boolean | `False` | Right-to-left progress direction. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `DisallowParentIntercept` | Boolean | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
-| `Required` | Boolean | `False` | Whether the range values must be selected. |
-| `LabelAbove` | String | `` | Label text displayed above the range slider. |
-| `LabelVisible` | Boolean | `False` | Whether the label above is visible. |
-| `HintText` | String | `` | Helper text displayed below the range slider. |
-| `ErrorText` | String | `` | Text displayed below the range slider when in the error validation state. |
-| `ShowValue` | Boolean | `True` | Show a right-aligned live value readout above the slider. |
-| `ValuePrefix` | String | `` | Text shown before values (e.g. $). |
-| `ValueSuffix` | String | `` | Text shown after values (e.g. %, px, s). |
-| `ValueSeparator` | String | `" - "` | Separator string between lower and upper values in readout. |
-| `IconLeft` | String | `` | Left-side SVG icon asset name. |
-| `IconRight` | String | `` | Right-side SVG icon asset name. |
-| `IconSize` | Int | `0` | Icon size in dip. 0 = auto-scale based on Size. |
-| `ShowTooltip` | Boolean | `False` | Show tooltips with current values above the thumbs. |
-| `TooltipPosition` | String | `top` | Tooltip position relative to the thumbs. |
-| `TooltipOpen` | Boolean | `False` | When True, tooltips stay permanently visible. When False, tooltips show transiently during drag. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `MinValue` | `Int` | `0` | Minimum slider value. |
+| `MaxValue` | `Int` | `100` | Maximum slider value. |
+| `LowerValue` | `Int` | `20` | Lower handle current value. |
+| `UpperValue` | `Int` | `80` | Upper handle current value. |
+| `StepValue` | `Int` | `1` | Step increment (0 for continuous). |
+| `MinDistance` | `Int` | `0` | Minimum distance between lower and upper handles. |
+| `Size` | `String` | `md` | Size variant. |
+| `Variant` | `String` | `none` | Color variant. |
+| `TrackColor` | `Color` | `0` | Custom track background color. |
+| `ProgressColor` | `Color` | `0` | Custom progress fill color. |
+| `ThumbColor` | `Color` | `0` | Custom thumb knob color. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `ShowFill` | `Boolean` | `True` | Show progress fill between lower and upper thumb positions. |
+| `RTL` | `Boolean` | `False` | Right-to-left progress direction. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `DisallowParentIntercept` | `Boolean` | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
+| `Required` | `Boolean` | `False` | Whether the range values must be selected. |
+| `LabelAbove` | `String` | `-` | Label text displayed above the range slider. |
+| `LabelVisible` | `Boolean` | `False` | Whether the label above is visible. |
+| `HintText` | `String` | `-` | Helper text displayed below the range slider. |
+| `ErrorText` | `String` | `-` | Text displayed below the range slider when in the error validation state. |
+| `ShowValue` | `Boolean` | `True` | Show a right-aligned live value readout above the slider. |
+| `ValuePrefix` | `String` | `-` | Text shown before values (e.g. $). |
+| `ValueSuffix` | `String` | `-` | Text shown after values (e.g. %, px, s). |
+| `ValueSeparator` | `String` | `" - "` | Separator string between lower and upper values in readout. |
+| `IconLeft` | `String` | `-` | Left-side SVG icon asset name. |
+| `IconRight` | `String` | `-` | Right-side SVG icon asset name. |
+| `IconSize` | `Int` | `0` | Icon size in dip. 0 = auto-scale based on Size. |
+| `ShowTooltip` | `Boolean` | `False` | Show tooltips with current values above the thumbs. |
+| `TooltipPosition` | `String` | `top` | Tooltip position relative to the thumbs. |
+| `TooltipOpen` | `Boolean` | `False` | When True, tooltips stay permanently visible. When False, tooltips show transiently during drag. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -3904,15 +3898,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyEnjoyHint
 
-### Types
+### Events
 
-- `EnjoyHintStep (TargetView As B4XView, Message As String, Shape As String, Margin As Int, TimeoutMs As Int, ShowNext As Boolean, ShowSkip As Boolean, ShowPrev As Boolean, CloseOnOverlay As Boolean, ExplicitLeft As Int, ExplicitTop As Int, ExplicitRight As Int, ExplicitBottom As Int, PositionMode As String, ShadowColor As Int, Opacity As Float, ArrowPosition As String)`
+_None declared._
 
-### Public Methods
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String, Root As B4XView)`
 - `AddStep(Target As B4XView, Message As String, Shape As String, Margin As Int, TimeoutMs As Int, ArrowPosition As String)`
@@ -3920,8 +3916,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `RunWithResume`
 - `EndTour`
 - `Recalc`
-
----
 
 ## B4XDaisyFab
 
@@ -3936,42 +3930,42 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enable or disable the FAB. |
-| `Visible` | Boolean | `True` | Show or hide the FAB. |
-| `Opened` | Boolean | `False` | Initial open state. |
-| `PlacementMode` | String | `fixed` | How the FAB is positioned. |
-| `Placement` | String | `bottom-end` | Fixed placement preset. |
-| `AnchorAlignment` | String | `start` | Horizontal alignment used with anchored placement. |
-| `OnEdge` | Boolean | `False` | Overlap the active edge by half the trigger size. |
-| `OpenMode` | String | `click` | Interaction mode used to open the FAB. |
-| `LayoutMode` | String | `vertical` | Layout used when the FAB opens. |
-| `Direction` | String | `top` | Expansion direction. |
-| `BackdropEnabled` | Boolean | `True` | Show a backdrop and close on outside click. |
-| `AutoCloseOnActionClick` | Boolean | `True` | Close after a regular action click. |
-| `TriggerText` | String | `F` | Trigger button text. |
-| `TriggerVariant` | String | `primary` | Trigger variant. |
-| `TriggerStyle` | String | `solid` | Trigger style. |
-| `TriggerSize` | String | `lg` | Trigger size. |
-| `ChildActionSize` | String | `sm` | Child action button size. |
-| `TriggerIconName` | String | `` | Optional trigger icon asset file name. |
-| `TriggerCircle` | Boolean | `True` | Use circular trigger button. |
-| `UseMainAction` | Boolean | `False` | Replace the trigger with a main action when open. |
-| `MainActionText` | String | `M` | Main action button text. |
-| `MainActionVariant` | String | `secondary` | Main action variant. |
-| `MainActionIconName` | String | `` | Optional main action icon. |
-| `UseCloseAction` | Boolean | `False` | Replace the trigger with a close action when open. |
-| `CloseActionText` | String | `X` | Close action button text. |
-| `CloseActionVariant` | String | `error` | Close action variant. |
-| `CloseActionIconName` | String | `` | Optional close action icon. |
-| `TriggerSizeDip` | Int | `56, MinRange: 0` | Explicit trigger button extent in dip. 0 = use TriggerSize token. |
-| `TriggerIconSize` | Int | `24, MinRange: 0` | Explicit trigger icon size in dip. 0 = auto from size token. |
-| `ChildActionSizeDip` | Int | `40, MinRange: 0` | Explicit child action button extent in dip. 0 = use ChildActionSize token. |
-| `ChildActionIconSize` | Int | `20, MinRange: 0` | Explicit child action icon size in dip. 0 = auto from size token. |
-| `Duration` | Int | `300, MinRange: 0, MaxRange: 2000` | Duration in milliseconds for trigger and action button transition animations (0 = instant). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enable or disable the FAB. |
+| `Visible` | `Boolean` | `True` | Show or hide the FAB. |
+| `Opened` | `Boolean` | `False` | Initial open state. |
+| `PlacementMode` | `String` | `fixed` | How the FAB is positioned. |
+| `Placement` | `String` | `bottom-end` | Fixed placement preset. |
+| `AnchorAlignment` | `String` | `start` | Horizontal alignment used with anchored placement. |
+| `OnEdge` | `Boolean` | `False` | Overlap the active edge by half the trigger size. |
+| `OpenMode` | `String` | `click` | Interaction mode used to open the FAB. |
+| `LayoutMode` | `String` | `vertical` | Layout used when the FAB opens. |
+| `Direction` | `String` | `top` | Expansion direction. |
+| `BackdropEnabled` | `Boolean` | `True` | Show a backdrop and close on outside click. |
+| `AutoCloseOnActionClick` | `Boolean` | `True` | Close after a regular action click. |
+| `TriggerText` | `String` | `F` | Trigger button text. |
+| `TriggerVariant` | `String` | `primary` | Trigger variant. |
+| `TriggerStyle` | `String` | `solid` | Trigger style. |
+| `TriggerSize` | `String` | `lg` | Trigger size. |
+| `ChildActionSize` | `String` | `sm` | Child action button size. |
+| `TriggerIconName` | `String` | `-` | Optional trigger icon asset file name. |
+| `TriggerCircle` | `Boolean` | `True` | Use circular trigger button. |
+| `UseMainAction` | `Boolean` | `False` | Replace the trigger with a main action when open. |
+| `MainActionText` | `String` | `M` | Main action button text. |
+| `MainActionVariant` | `String` | `secondary` | Main action variant. |
+| `MainActionIconName` | `String` | `-` | Optional main action icon. |
+| `UseCloseAction` | `Boolean` | `False` | Replace the trigger with a close action when open. |
+| `CloseActionText` | `String` | `X` | Close action button text. |
+| `CloseActionVariant` | `String` | `error` | Close action variant. |
+| `CloseActionIconName` | `String` | `-` | Optional close action icon. |
+| `TriggerSizeDip` | `Int` | `56, MinRange: 0` | Explicit trigger button extent in dip. 0 = use TriggerSize token. |
+| `TriggerIconSize` | `Int` | `24, MinRange: 0` | Explicit trigger icon size in dip. 0 = auto from size token. |
+| `ChildActionSizeDip` | `Int` | `40, MinRange: 0` | Explicit child action button extent in dip. 0 = use ChildActionSize token. |
+| `ChildActionIconSize` | `Int` | `20, MinRange: 0` | Explicit child action icon size in dip. 0 = auto from size token. |
+| `Duration` | `Int` | `300, MinRange: 0, MaxRange: 2000` | Duration in milliseconds for trigger and action button transition animations (0 = instant). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4080,32 +4074,34 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyFieldset
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Legend Caption` | Caption text shown in the fieldset header |
-| `LegendSize` | String | `text-sm` | Tailwind-like text size token for legend |
-| `LegendBold` | Boolean | `False` | Render the legend caption in bold |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip (p-4) |
-| `AutoHeight` | Boolean | `False` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Required` | Boolean | `False` | Adds a red star * to the Legend/Label when LabelAbove = True |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Legend Caption` | Caption text shown in the fieldset header |
+| `LegendSize` | `String` | `text-sm` | Tailwind-like text size token for legend |
+| `LegendBold` | `Boolean` | `False` | Render the legend caption in bold |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip (p-4) |
+| `AutoHeight` | `Boolean` | `False` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Required` | `Boolean` | `False` | Adds a red star * to the Legend/Label when LabelAbove = True |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4174,15 +4170,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyFileHandler
 
-### Types
+### Events
 
-- `LoadResult (Success As Boolean, Dir As String, FileName As String, RealName As String, Size As Long, Modified As Long, MimeType As String, Image As B4XBitmap)`
+_None declared._
 
-### Public Methods
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize`
 - `DeleteTemporaryFiles`
@@ -4194,8 +4192,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `SaveAs(ParentPage As Object, AnchorView As Object, Text As String) As ResumableSub`
 - `Load(ParentPage As Object, AnchorView As Object) As ResumableSub`
 - `UrlToLoadResult(Url As String) As LoadResult`
-
----
 
 ## B4XDaisyFileInput
 
@@ -4209,37 +4205,37 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `ButtonText` | String | `Choose file` | Label shown on the file selector button (maps to CSS ::file-selector-button text). |
-| `Placeholder` | String | `No file chosen` | Text shown in the filename area when no file is selected. |
-| `FileName` | String | `` | Currently selected file name displayed in the input. |
-| `LabelAbove` | String | `` | Label text shown above the input (maps to fieldset-legend in docs fieldset example). |
-| `HintText` | String | `` | Helper text displayed below the input (maps to CSS .label standalone pattern, e.g. Max size 2MB). |
-| `ErrorText` | String | `` | Error text displayed below the input in the error color. When non-empty it replaces the hint and turns the border error-colored. |
-| `Required` | Boolean | `False` | Whether a file must be selected. |
-| `Variant` | String | `none` | DaisyUI color variant applied to the selector button and input border. |
-| `Size` | String | `md` | DaisyUI size variant controlling height and font-size (xs/sm intentionally omitted). |
-| `Style` | String | `default` | file-input-ghost style (transparent surface, no border). |
-| `Radius` | String | `theme` | Corner radius token. |
-| `Enabled` | Boolean | `True` | Whether the file input is enabled. |
-| `Visible` | Boolean | `True` | Controls view visibility. |
-| `BackgroundColor` | Color | `0x00000000` | Override input surface background color. |
-| `TextColor` | Color | `0x00000000` | Override filename text color. |
-| `PlaceholderColor` | Color | `0x00000000` | Override empty-state filename text color. |
-| `ButtonColor` | Color | `0x00000000` | Override selector button background color. |
-| `ButtonTextColor` | Color | `0x00000000` | Override selector button text color. |
-| `BorderColor` | Color | `0x00000000` | Override input border color. |
-| `Padding` | String | `` | Tailwind spacing utility for the filename padding-inline-end (e.g. pe-4, p-4). |
-| `Shadow` | String | `none` | Elevation shadow level applied to the input surface. |
-| `Typeface` | String | `DEFAULT` | Font family for the filename text. |
-| `Gravity` | String | `LEFT` | Horizontal alignment of the filename text. |
-| `Alpha` | Float | `1.0` | View opacity from 0 (invisible) to 1 (fully opaque). |
-| `Accept` | String | `` | File type filter for the content chooser (e.g. image/*, .pdf, .jpg,.png). Maps to HTML accept attribute. |
-| `MaxSize` | Int | `0` | Maximum file size allowed in megabytes. A value of 0 means no limit. |
-| `AppendIcon` | String | `` | SVG icon asset filename to display on the right end of the file input (e.g. x-solid-full.svg). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `ButtonText` | `String` | `Choose file` | Label shown on the file selector button (maps to CSS ::file-selector-button text). |
+| `Placeholder` | `String` | `No file chosen` | Text shown in the filename area when no file is selected. |
+| `FileName` | `String` | `-` | Currently selected file name displayed in the input. |
+| `LabelAbove` | `String` | `-` | Label text shown above the input (maps to fieldset-legend in docs fieldset example). |
+| `HintText` | `String` | `-` | Helper text displayed below the input (maps to CSS .label standalone pattern, e.g. Max size 2MB). |
+| `ErrorText` | `String` | `-` | Error text displayed below the input in the error color. When non-empty it replaces the hint and turns the border error-colored. |
+| `Required` | `Boolean` | `False` | Whether a file must be selected. |
+| `Variant` | `String` | `none` | DaisyUI color variant applied to the selector button and input border. |
+| `Size` | `String` | `md` | DaisyUI size variant controlling height and font-size (xs/sm intentionally omitted). |
+| `Style` | `String` | `default` | file-input-ghost style (transparent surface, no border). |
+| `Radius` | `String` | `theme` | Corner radius token. |
+| `Enabled` | `Boolean` | `True` | Whether the file input is enabled. |
+| `Visible` | `Boolean` | `True` | Controls view visibility. |
+| `BackgroundColor` | `Color` | `0x00000000` | Override input surface background color. |
+| `TextColor` | `Color` | `0x00000000` | Override filename text color. |
+| `PlaceholderColor` | `Color` | `0x00000000` | Override empty-state filename text color. |
+| `ButtonColor` | `Color` | `0x00000000` | Override selector button background color. |
+| `ButtonTextColor` | `Color` | `0x00000000` | Override selector button text color. |
+| `BorderColor` | `Color` | `0x00000000` | Override input border color. |
+| `Padding` | `String` | `-` | Tailwind spacing utility for the filename padding-inline-end (e.g. pe-4, p-4). |
+| `Shadow` | `String` | `none` | Elevation shadow level applied to the input surface. |
+| `Typeface` | `String` | `DEFAULT` | Font family for the filename text. |
+| `Gravity` | `String` | `LEFT` | Horizontal alignment of the filename text. |
+| `Alpha` | `Float` | `1.0` | View opacity from 0 (invisible) to 1 (fully opaque). |
+| `Accept` | `String` | `-` | File type filter for the content chooser (e.g. image/*, .pdf, .jpg,.png). Maps to HTML accept attribute. |
+| `MaxSize` | `Int` | `0` | Maximum file size allowed in megabytes. A value of 0 means no limit. |
+| `AppendIcon` | `String` | `-` | SVG icon asset filename to display on the right end of the file input (e.g. x-solid-full.svg). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4350,8 +4346,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyFilter
 
 ### Events
@@ -4362,30 +4356,30 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables or disables the component. |
-| `Visible` | Boolean | `True` | Shows or hides the component. |
-| `Options` | String | `svelte:Svelte, vue:Vue, react:React` | Comma-separated or pipe-separated key:value pairs. |
-| `ActiveKey` | String | `` | Key of the active option. |
-| `Rounded` | String | `theme` | Corner radius option. |
-| `Variant` | String | `none` | Daisy color variant. |
-| `FilterStyle` | String | `solid` | Styling of choices. |
-| `Size` | String | `md` | Sizing variant. |
-| `ResetPosition` | String | `left` | Position of the reset button. |
-| `ResetText` | String | `x` | Text for the reset button. |
-| `CloseType` | String | `icon` | Display mode for the close/reset button. |
-| `CloseIcon` | String | `close.svg` | SVG icon for the close/reset button when CloseType is icon. |
-| `MultiSelect` | Boolean | `False` | Allow multiple selection like checkboxes. |
-| `Orientation` | String | `horizontal` | Layout orientation. |
-| `Duration` | Int | `300` | Layout transition duration in milliseconds (0 to disable). |
-| `LabelAbove` | String | `` | Optional label text displayed above the filter. |
-| `Width` | String | `w-full` | Sizing width token. |
-| `Height` | String | `h-auto` | Sizing height token. |
-| `Padding` | String | `` | Spacing padding token. |
-| `Margin` | String | `` | Spacing margin token. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables or disables the component. |
+| `Visible` | `Boolean` | `True` | Shows or hides the component. |
+| `Options` | `String` | `svelte:Svelte, vue:Vue, react:React` | Comma-separated or pipe-separated key:value pairs. |
+| `ActiveKey` | `String` | `-` | Key of the active option. |
+| `Rounded` | `String` | `theme` | Corner radius option. |
+| `Variant` | `String` | `none` | Daisy color variant. |
+| `FilterStyle` | `String` | `solid` | Styling of choices. |
+| `Size` | `String` | `md` | Sizing variant. |
+| `ResetPosition` | `String` | `left` | Position of the reset button. |
+| `ResetText` | `String` | `x` | Text for the reset button. |
+| `CloseType` | `String` | `icon` | Display mode for the close/reset button. |
+| `CloseIcon` | `String` | `close.svg` | SVG icon for the close/reset button when CloseType is icon. |
+| `MultiSelect` | `Boolean` | `False` | Allow multiple selection like checkboxes. |
+| `Orientation` | `String` | `horizontal` | Layout orientation. |
+| `Duration` | `Int` | `300` | Layout transition duration in milliseconds (0 to disable). |
+| `LabelAbove` | `String` | `-` | Optional label text displayed above the filter. |
+| `Width` | `String` | `w-full` | Sizing width token. |
+| `Height` | `String` | `h-auto` | Sizing height token. |
+| `Padding` | `String` | `-` | Spacing padding token. |
+| `Margin` | `String` | `-` | Spacing margin token. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4461,11 +4455,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyFlexItem
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize(Owner As B4XDaisyFlexPanel, View As B4XView)`
 - `Reset As B4XDaisyFlexItem`
@@ -4496,11 +4496,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `ApplyEx(DoRelayout As Boolean) As B4XDaisyFlexItem`
 - `View As B4XView`
 
----
-
 ## B4XDaisyFlexLayout
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize(Container As B4XView)`
 - `SetContainer(Container As B4XView)`
@@ -4521,8 +4527,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `GetContentWidth As Int`
 - `GetContentHeight As Int`
 
----
-
 ## B4XDaisyFlexPanel
 
 ### Events
@@ -4531,24 +4535,24 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Direction` | String | `row` |  |
-| `WrapMode` | String | `wrap` |  |
-| `GapX` | Int | `8` |  |
-| `GapY` | Int | `8` |  |
-| `PaddingLeft` | Int | `8` |  |
-| `PaddingTop` | Int | `8` |  |
-| `PaddingRight` | Int | `8` |  |
-| `PaddingBottom` | Int | `8` |  |
-| `JustifyContent` | String | `start` |  |
-| `AlignItems` | String | `start` |  |
-| `AlignContent` | String | `start` |  |
-| `AnimateDuration` | Int | `0` |  |
-| `AllowShrinkWhenWrap` | Boolean | `False` |  |
-| `AutoRelayout` | Boolean | `True` |  |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Direction` | `String` | `row` | - |
+| `WrapMode` | `String` | `wrap` | - |
+| `GapX` | `Int` | `8` | - |
+| `GapY` | `Int` | `8` | - |
+| `PaddingLeft` | `Int` | `8` | - |
+| `PaddingTop` | `Int` | `8` | - |
+| `PaddingRight` | `Int` | `8` | - |
+| `PaddingBottom` | `Int` | `8` | - |
+| `JustifyContent` | `String` | `start` | - |
+| `AlignItems` | `String` | `start` | - |
+| `AlignContent` | `String` | `start` | - |
+| `AnimateDuration` | `Int` | `0` | - |
+| `AllowShrinkWhenWrap` | `Boolean` | `False` | - |
+| `AutoRelayout` | `Boolean` | `True` | - |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4635,18 +4639,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyGrid
-
-### Types
-
-- `GridResolvedConfig (Cols As Int, GapX As Float, GapY As Float, PadL As Float, PadT As Float, PadR As Float, PadB As Float, AutoRowsTemplate As String, AutoColsTemplate As String, TemplateRows As String, Dense As Boolean, GridFlow As String, JustifyItems As String, AlignItems As String)`
-- `GridItemResolved (ColSpan As Int, RowSpan As Int, ColStart As Int, RowStart As Int, ColEnd As Int, RowEnd As Int, Order As Int, Hidden As Boolean, JustifySelf As String, AlignSelf As String)`
-- `GridPlacement (Col As Int, Row As Int, ColSpan As Int, RowSpan As Int, X As Float, Y As Float, W As Float, H As Float)`
-- `GridItemSpec (Key As String, ClassText As String, Visible As Boolean, Order As Int)`
-- `GridDiagCollision (Key As String, RequestedCol As Int, RequestedRow As Int, RequestedColSpan As Int, RequestedRowSpan As Int, FallbackCol As Int, FallbackRow As Int, Reason As String)`
-- `GridTrackSize (IsFr As Boolean, Value As Float, fMin As Float, fMax As Float)`
 
 ### Events
 
@@ -4658,24 +4651,24 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `ClassName` | String | `grid grid-cols-1 gap-4` | Tailwind-like grid utility string |
-| `Cols` | Int | `1, MinRange: 1, MaxRange: 24` | Fallback columns when no class token is set |
-| `Gap` | String | `4` | Tailwind spacing token or CSS/dip value |
-| `GapX` | String | `` | Optional horizontal gap override |
-| `GapY` | String | `` | Optional vertical gap override |
-| `AutoRows` | String | `minmax(72dip, auto)` | Grid auto-rows template |
-| `TemplateRows` | String | `` | Explicit row template (e.g., "100dip 1fr 200dip") |
-| `Padding` | String | `0` | Padding shorthand |
-| `Dense` | Boolean | `False` | Enable dense packing algorithm |
-| `Debug` | Boolean | `False` | Enable debug logging |
-| `DebugOverlay` | Boolean | `False` | Draw grid lines and labels |
-| `AutoRegisterChildrenFromTag` | Boolean | `False` | Register child views using Tag metadata |
-| `EmitLayoutDiff` | Boolean | `False` | Raise LayoutDiff event with changed items |
-| `DefaultAnimMs` | Int | `0, MinRange: 0, MaxRange: 2000` | Default placement animation in ms |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `ClassName` | `String` | `grid grid-cols-1 gap-4` | Tailwind-like grid utility string |
+| `Cols` | `Int` | `1, MinRange: 1, MaxRange: 24` | Fallback columns when no class token is set |
+| `Gap` | `String` | `4` | Tailwind spacing token or CSS/dip value |
+| `GapX` | `String` | `-` | Optional horizontal gap override |
+| `GapY` | `String` | `-` | Optional vertical gap override |
+| `AutoRows` | `String` | `minmax(72dip, auto)` | Grid auto-rows template |
+| `TemplateRows` | `String` | `-` | Explicit row template (e.g., "100dip 1fr 200dip") |
+| `Padding` | `String` | `0` | Padding shorthand |
+| `Dense` | `Boolean` | `False` | Enable dense packing algorithm |
+| `Debug` | `Boolean` | `False` | Enable debug logging |
+| `DebugOverlay` | `Boolean` | `False` | Draw grid lines and labels |
+| `AutoRegisterChildrenFromTag` | `Boolean` | `False` | Register child views using Tag metadata |
+| `EmitLayoutDiff` | `Boolean` | `False` | Raise LayoutDiff event with changed items |
+| `DefaultAnimMs` | `Int` | `0, MinRange: 0, MaxRange: 2000` | Default placement animation in ms |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
@@ -4764,8 +4757,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyHero
 
 ### Events
@@ -4774,26 +4765,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `BackgroundImage` | String | `` | Background image asset name. |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `BackgroundColor` | Color | `0xFFF3F4F6` | Hero background color (base-200). |
-| `TextColor` | Color | `0xFF000000` | Hero text color. |
-| `Rounded` | String | `rounded-none` | Corner radius mode. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `OverlayVisible` | Boolean | `False` | Show/Hide the hero overlay. |
-| `OverlayColor` | Color | `0x80000000` | Hero overlay color (with alpha). |
-| `Width` | String | `w-full` | Tailwind width class (eg 80, full, 500px). |
-| `Height` | String | `h-[320px]` | Tailwind height class (eg 80, screen, 500px). |
-| `Direction` | String | `vertical` | Layout direction. |
-| `ContentAlignment` | String | `center` | Content alignment. |
-| `Gap` | String | `4` | Tailwind gap token (eg 2, 4, 8). |
-| `Padding` | String | `4` | Tailwind padding token (eg 4, 8, 12). |
-| `Visible` | Boolean | `True` | Visible state. |
-| `AutoResize` | Boolean | `False` | Automatically resize height to fit child content. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `BackgroundImage` | `String` | `-` | Background image asset name. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `BackgroundColor` | `Color` | `0xFFF3F4F6` | Hero background color (base-200). |
+| `TextColor` | `Color` | `0xFF000000` | Hero text color. |
+| `Rounded` | `String` | `rounded-none` | Corner radius mode. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `OverlayVisible` | `Boolean` | `False` | Show/Hide the hero overlay. |
+| `OverlayColor` | `Color` | `0x80000000` | Hero overlay color (with alpha). |
+| `Width` | `String` | `w-full` | Tailwind width class (eg 80, full, 500px). |
+| `Height` | `String` | `h-[320px]` | Tailwind height class (eg 80, screen, 500px). |
+| `Direction` | `String` | `vertical` | Layout direction. |
+| `ContentAlignment` | `String` | `center` | Content alignment. |
+| `Gap` | `String` | `4` | Tailwind gap token (eg 2, 4, 8). |
+| `Padding` | `String` | `4` | Tailwind padding token (eg 4, 8, 12). |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `AutoResize` | `Boolean` | `False` | Automatically resize height to fit child content. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4855,8 +4846,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getPreferredHeight As Int`
 - `Reflow(AvailableWidth As Int) As Int`
 
----
-
 ## B4XDaisyHover3d
 
 ### Events
@@ -4865,31 +4854,31 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enable or disable pointer interaction. |
-| `Visible` | Boolean | `True` | Controls visibility. |
-| `MaxTilt` | Float | `10` | Maximum tilt angle in degrees for the hover surface. |
-| `ScaleOnHover` | Float | `1.05` | Surface scale applied while hovering. |
-| `ShineEffect` | Boolean | `True` | Shows a highlight sheen on hover. |
-| `Perspective` | Float | `1200` | 3D camera distance for the surface. |
-| `ResetDuration` | Int | `500` | Reset animation duration in milliseconds. |
-| `Variant` | String | `none` | Theme variant for the surface background. |
-| `Rounded` | String | `rounded-2xl` | Border radius token for the hover surface. |
-| `Shadow` | String | `none` | Hover shadow intensity. |
-| `Padding` | String | `p-0` | Tailwind-style padding utilities for hosted content. |
-| `Margin` | String | `` | Tailwind-style margin utilities for the outer host. |
-| `Width` | String | `w-full` | Tailwind size token or CSS size for the host width. |
-| `Height` | String | `h-content` | Tailwind size token or CSS size for the host height. Use h-content or h-auto to fit hosted content. |
-| `ContentType` | String | `custom` | Mutually exclusive content mode. Use image for internal image rendering or custom for hosted child content. |
-| `Image` | String | `` | Asset name or path used when Content Type is image. |
-| `ContentBackgroundColor` | Color | `0x00000000` | Optional background override for the custom content shell. |
-| `ContentRounded` | String | `none` | Border radius token for the custom content shell. |
-| `ContentPadding` | String | `` | Tailwind-style padding utilities for the custom content shell. |
-| `ContentShadow` | String | `none` | Shadow intensity for the custom content shell. |
-| `BackgroundColor` | Color | `0x00000000` | Optional explicit surface background override. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enable or disable pointer interaction. |
+| `Visible` | `Boolean` | `True` | Controls visibility. |
+| `MaxTilt` | `Float` | `10` | Maximum tilt angle in degrees for the hover surface. |
+| `ScaleOnHover` | `Float` | `1.05` | Surface scale applied while hovering. |
+| `ShineEffect` | `Boolean` | `True` | Shows a highlight sheen on hover. |
+| `Perspective` | `Float` | `1200` | 3D camera distance for the surface. |
+| `ResetDuration` | `Int` | `500` | Reset animation duration in milliseconds. |
+| `Variant` | `String` | `none` | Theme variant for the surface background. |
+| `Rounded` | `String` | `rounded-2xl` | Border radius token for the hover surface. |
+| `Shadow` | `String` | `none` | Hover shadow intensity. |
+| `Padding` | `String` | `p-0` | Tailwind-style padding utilities for hosted content. |
+| `Margin` | `String` | `-` | Tailwind-style margin utilities for the outer host. |
+| `Width` | `String` | `w-full` | Tailwind size token or CSS size for the host width. |
+| `Height` | `String` | `h-content` | Tailwind size token or CSS size for the host height. Use h-content or h-auto to fit hosted content. |
+| `ContentType` | `String` | `custom` | Mutually exclusive content mode. Use image for internal image rendering or custom for hosted child content. |
+| `Image` | `String` | `-` | Asset name or path used when Content Type is image. |
+| `ContentBackgroundColor` | `Color` | `0x00000000` | Optional background override for the custom content shell. |
+| `ContentRounded` | `String` | `none` | Border radius token for the custom content shell. |
+| `ContentPadding` | `String` | `-` | Tailwind-style padding utilities for the custom content shell. |
+| `ContentShadow` | `String` | `none` | Shadow intensity for the custom content shell. |
+| `BackgroundColor` | `Color` | `0x00000000` | Optional explicit surface background override. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -4959,8 +4948,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyIconButton
 
 ### Events
@@ -4969,27 +4956,27 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `IconAsset` | String | `` | SVG icon asset file name. |
-| `IconColor` | Color | `0x00FFFFFF` | Override icon color (0 = auto from variant). |
-| `Variant` | String | `default` | Semantic color variant. |
-| `Style` | String | `solid` | Daisy button style. |
-| `Size` | String | `md` | Daisy button size token. |
-| `CustomSize` | Int | `0` | Custom width/height in dip. When > 0, overrides the Size token. |
-| `Shape` | String | `square` | Icon button shape (square uses Rounded for corners; circle is always rounded-full). |
-| `Rounded` | String | `theme` | Border radius for square shape. Ignored when Shape=circle. |
-| `Padding` | String | `` | Tailwind padding utility tokens. |
-| `Margin` | String | `` | Tailwind margin utility tokens. |
-| `Loading` | Boolean | `False` | Shows loading spinner and disables button. |
-| `Disabled` | Boolean | `False` | Applies disabled behavior. |
-| `Active` | Boolean | `False` | Applies btn-active behavior. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `Visible` | Boolean | `True` | Show or hide component. |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `IconAsset` | `String` | `-` | SVG icon asset file name. |
+| `IconColor` | `Color` | `0x00FFFFFF` | Override icon color (0 = auto from variant). |
+| `Variant` | `String` | `default` | Semantic color variant. |
+| `Style` | `String` | `solid` | Daisy button style. |
+| `Size` | `String` | `md` | Daisy button size token. |
+| `CustomSize` | `Int` | `0` | Custom width/height in dip. When > 0, overrides the Size token. |
+| `Shape` | `String` | `square` | Icon button shape (square uses Rounded for corners; circle is always rounded-full). |
+| `Rounded` | `String` | `theme` | Border radius for square shape. Ignored when Shape=circle. |
+| `Padding` | `String` | `-` | Tailwind padding utility tokens. |
+| `Margin` | `String` | `-` | Tailwind margin utility tokens. |
+| `Loading` | `Boolean` | `False` | Shows loading spinner and disables button. |
+| `Disabled` | `Boolean` | `False` | Applies disabled behavior. |
+| `Active` | `Boolean` | `False` | Applies btn-active behavior. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `Visible` | `Boolean` | `True` | Show or hide component. |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5053,20 +5040,22 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyImage
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `ResizeMode` | String | `FIT` |  |
-| `Rounded` | Boolean | `False` |  |
-| `CornersRadius` | Int | `0` |  |
-| `BackgroundColor` | Color | `0xFFAAAAAA` |  |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `ResizeMode` | `String` | `FIT` | - |
+| `Rounded` | `Boolean` | `False` | - |
+| `CornersRadius` | `Int` | `0` | - |
+| `BackgroundColor` | `Color` | `0xFFAAAAAA` | - |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -5107,8 +5096,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyIndicator
 
 ### Events
@@ -5117,25 +5104,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `HorizontalPlacement` | String | `end` | Horizontal indicator placement. |
-| `VerticalPlacement` | String | `top` | Vertical indicator placement. |
-| `OffsetX` | String | `0` | Horizontal offset (Tailwind/CSS size token). |
-| `OffsetY` | String | `0` | Vertical offset (Tailwind/CSS size token). |
-| `Text` | String | `` | Indicator text content. |
-| `Counter` | Boolean | `False` | Counter mode: 0 hides, 1..99 shows number, >99 shows 99+. |
-| `CapValue` | Int | `99` | Numeric cap - values above this display as cap+ (0 disables capping). |
-| `Variant` | String | `none` | Badge variant for indicator content. |
-| `Size` | String | `sm` | Badge size token for indicator content. |
-| `IconAsset` | String | `` | Optional SVG icon asset. |
-| `Rounded` | String | `rounded` | Rounded mode for indicator content. |
-| `TextColor` | Color | `0x00000000` | Optional text color override (0 = auto). |
-| `BackgroundColor` | Color | `0x00000000` | Optional background color override (0 = auto). |
-| `Visible` | Boolean | `True` | Show or hide indicator. |
-| `Clickable` | Boolean | `False` | When True, the indicator handles clicks via the Click event. When False (default), touches pass through to the parent. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `HorizontalPlacement` | `String` | `end` | Horizontal indicator placement. |
+| `VerticalPlacement` | `String` | `top` | Vertical indicator placement. |
+| `OffsetX` | `String` | `0` | Horizontal offset (Tailwind/CSS size token). |
+| `OffsetY` | `String` | `0` | Vertical offset (Tailwind/CSS size token). |
+| `Text` | `String` | `-` | Indicator text content. |
+| `Counter` | `Boolean` | `False` | Counter mode: 0 hides, 1..99 shows number, >99 shows 99+. |
+| `CapValue` | `Int` | `99` | Numeric cap - values above this display as cap+ (0 disables capping). |
+| `Variant` | `String` | `none` | Badge variant for indicator content. |
+| `Size` | `String` | `sm` | Badge size token for indicator content. |
+| `IconAsset` | `String` | `-` | Optional SVG icon asset. |
+| `Rounded` | `String` | `rounded` | Rounded mode for indicator content. |
+| `TextColor` | `Color` | `0x00000000` | Optional text color override (0 = auto). |
+| `BackgroundColor` | `Color` | `0x00000000` | Optional background color override (0 = auto). |
+| `Visible` | `Boolean` | `True` | Show or hide indicator. |
+| `Clickable` | `Boolean` | `False` | When True, the indicator handles clicks via the Click event. When False (default), touches pass through to the parent. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5203,8 +5190,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyInfoCard
 
 ### Events
@@ -5213,32 +5198,32 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `InforType` | String | `1` | Info card layout type (infobox 1-5 / badge card 6). |
-| `Effect` | String | `none` | Press effect (hover-zoom / parity, mapped to touch press). |
-| `Icon` | String | `user-solid.svg` | SVG icon asset name (B4XDaisySvgIcon). |
-| `IconColor` | Color | `0` | Icon column / glyph color (0 = use Variant). |
-| `IconTextColor` | Color | `0` | Icon glyph color (0 = white). |
-| `Variant` | String | `none` | Theme color variant for the icon accent. |
-| `Title` | String | `Employees` | Title text. |
-| `Value` | String | `1000` | Numeric target value for the count-up. |
-| `StartFrom` | Float | `0` | Count-up start value. |
-| `Prefix` | String | `` | Text before the value (e.g. $). |
-| `Suffix` | String | `` | Text after the value (e.g. %, px). |
-| `Separator` | String | `,` | Thousands grouping separator (used when Use Grouping is on). |
-| `Decimal` | String | `.` | Decimal separator character. |
-| `DecimalPlaces` | Int | `0` | Number of decimal places. |
-| `UseGrouping` | Boolean | `True` | Enable thousands grouping separator. |
-| `Animated` | Boolean | `True` | Animate the value from Start From to Value. |
-| `Duration` | Int | `2` | Count-up duration in seconds. |
-| `BackgroundColor` | Color | `0` | Card background (0 = base-100). |
-| `TextColor` | Color | `0` | Title/value text color (0 = base-content). |
-| `Shadow` | String | `sm` | Elevation level. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `InforType` | `String` | `1` | Info card layout type (infobox 1-5 / badge card 6). |
+| `Effect` | `String` | `none` | Press effect (hover-zoom / parity, mapped to touch press). |
+| `Icon` | `String` | `user-solid.svg` | SVG icon asset name (B4XDaisySvgIcon). |
+| `IconColor` | `Color` | `0` | Icon column / glyph color (0 = use Variant). |
+| `IconTextColor` | `Color` | `0` | Icon glyph color (0 = white). |
+| `Variant` | `String` | `none` | Theme color variant for the icon accent. |
+| `Title` | `String` | `Employees` | Title text. |
+| `Value` | `String` | `1000` | Numeric target value for the count-up. |
+| `StartFrom` | `Float` | `0` | Count-up start value. |
+| `Prefix` | `String` | `-` | Text before the value (e.g. $). |
+| `Suffix` | `String` | `-` | Text after the value (e.g. %, px). |
+| `Separator` | `String` | `,` | Thousands grouping separator (used when Use Grouping is on). |
+| `Decimal` | `String` | `.` | Decimal separator character. |
+| `DecimalPlaces` | `Int` | `0` | Number of decimal places. |
+| `UseGrouping` | `Boolean` | `True` | Enable thousands grouping separator. |
+| `Animated` | `Boolean` | `True` | Animate the value from Start From to Value. |
+| `Duration` | `Int` | `2` | Count-up duration in seconds. |
+| `BackgroundColor` | `Color` | `0` | Card background (0 = base-100). |
+| `TextColor` | `Color` | `0` | Title/value text color (0 = base-content). |
+| `Shadow` | `String` | `sm` | Elevation level. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5312,8 +5297,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyInput
 
 ### Events
@@ -5330,62 +5313,62 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Variant` | String | `none` | DaisyUI color variant applied To border color. |
-| `Size` | String | `md` | DaisyUI size variant controlling height And font-size. |
-| `Text` | String | `` | Current input text value. |
-| `Placeholder` | String | `Type here` | Placeholder text shown inside the input when empty. |
-| `HintText` | String | `` | Helper text displayed below the input (maps To CSS .label standalone pattern). |
-| `ErrorText` | String | `` | Text displayed below the input when in the error validation state. |
-| `RequiredErrorText` | String | `` | Error text shown when the required field is empty. |
-| `MinLengthErrorText` | String | `` | Error text shown when the input is shorter than Min Length. |
-| `MaxLengthErrorText` | String | `` | Error text shown when the input exceeds Max Length. |
-| `PatternErrorText` | String | `` | Error text shown when the Validation Pattern does not match. |
-| `LabelAbove` | String | `` | Label text. When FloatingLabel=True this becomes the floating label; otherwise shown above the input. |
-| `InputType` | String | `text` | Keyboard input Type For the native EditText. |
-| `DateFormat` | String | `yyyy-MM-dd` | Date format string for date picker (e.g. yyyy-MM-dd, dd/MM/yyyy). |
-| `TimeFormat` | String | `HH:mm` | Time format string for time picker (e.g. HH:mm, hh:mm a). |
-| `Is24Hours` | Boolean | `True` | Use 24-hour format for time picker. |
-| `MinValue` | String | `0` | Minimum value for stepper input type. |
-| `MaxValue` | String | `100` | Maximum value for stepper input type. |
-| `StepValue` | String | `1` | Increment/decrement amount for stepper input type. |
-| `PasswordChar` | String | `*` | Character to use for password masking. Defaults to * (asterisk). |
-| `IconLeft` | String | `` | Left-side SVG icon asset filename. |
-| `IconRight` | String | `` | Right-side SVG icon asset filename. |
-| `LabelLeft` | String | `` | Left-side text label inside input. |
-| `LabelRight` | String | `` | Right-side text label inside input. |
-| `FloatingLabel` | Boolean | `False` | If True the label floats between placeholder and above-input positions. |
-| `Required` | Boolean | `False` | Whether this field is required. |
-| `ValidationPattern` | String | `` | Regular expression pattern For validation. |
-| `MinLength` | Int | `0` | Minimum character count. |
-| `MaxLength` | Int | `0` | Maximum character count. |
-| `Radius` | String | `theme` | Corner radius token. |
-| `Enabled` | Boolean | `True` | Whether the input is enabled. |
-| `SingleLine` | Boolean | `True` | Restrict input To a single line. |
-| `Visible` | Boolean | `True` | Controls view visibility. |
-| `BackgroundColor` | Color | `0x00000000` | Override background color. |
-| `TextColor` | Color | `0x00000000` | Override text color. |
-| `PlaceholderColor` | Color | `0x00000000` | Override placeholder color. |
-| `Padding` | String | `` | Tailwind spacing utility. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `ImeOptions` | String | `normal` | Keyboard action button (IME options) For the native EditText. |
-| `SearchIcon` | String | `magnifying-glass-solid.svg` | Leading search icon asset (used when InputType = search and IconLeft is empty). |
-| `ClearIcon` | String | `xmark-solid.svg` | Trailing clear button icon asset (used when InputType = search). |
-| `ShowClearButton` | String | `always` | When to show the search clear button (InputType = search). |
-| `Gravity` | String | `LEFT` | Horizontal text alignment within the input. |
-| `Typeface` | String | `DEFAULT` | Font family For the input text. |
-| `MaxLines` | Int | `1` | Maximum visible lines (set > 1 For multiline input). |
-| `MinLines` | Int | `1` | Minimum visible lines For multiline input. |
-| `AllCaps` | Boolean | `False` | Force all input text To uppercase. |
-| `ReadOnly` | Boolean | `False` | Makes the input read-only (selectable but Not editable). |
-| `CursorVisible` | Boolean | `True` | Whether the text cursor is visible. |
-| `LetterSpacing` | Float | `0` | Extra spacing between characters (em units, 0 = normal). |
-| `Alpha` | Float | `1.0` | View opacity from 0 (invisible) To 1 (fully opaque). |
-| `AutoHeight` | Boolean | `False` | Auto-grow height based on text lines (multiline only). |
-| `NoAutoFill` | Boolean | `True` | Prevent Android autofill service and yellow background highlight overlay. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Variant` | `String` | `none` | DaisyUI color variant applied To border color. |
+| `Size` | `String` | `md` | DaisyUI size variant controlling height And font-size. |
+| `Text` | `String` | `-` | Current input text value. |
+| `Placeholder` | `String` | `Type here` | Placeholder text shown inside the input when empty. |
+| `HintText` | `String` | `-` | Helper text displayed below the input (maps To CSS .label standalone pattern). |
+| `ErrorText` | `String` | `-` | Text displayed below the input when in the error validation state. |
+| `RequiredErrorText` | `String` | `-` | Error text shown when the required field is empty. |
+| `MinLengthErrorText` | `String` | `-` | Error text shown when the input is shorter than Min Length. |
+| `MaxLengthErrorText` | `String` | `-` | Error text shown when the input exceeds Max Length. |
+| `PatternErrorText` | `String` | `-` | Error text shown when the Validation Pattern does not match. |
+| `LabelAbove` | `String` | `-` | Label text. When FloatingLabel=True this becomes the floating label; otherwise shown above the input. |
+| `InputType` | `String` | `text` | Keyboard input Type For the native EditText. |
+| `DateFormat` | `String` | `yyyy-MM-dd` | Date format string for date picker (e.g. yyyy-MM-dd, dd/MM/yyyy). |
+| `TimeFormat` | `String` | `HH:mm` | Time format string for time picker (e.g. HH:mm, hh:mm a). |
+| `Is24Hours` | `Boolean` | `True` | Use 24-hour format for time picker. |
+| `MinValue` | `String` | `0` | Minimum value for stepper input type. |
+| `MaxValue` | `String` | `100` | Maximum value for stepper input type. |
+| `StepValue` | `String` | `1` | Increment/decrement amount for stepper input type. |
+| `PasswordChar` | `String` | `*` | Character to use for password masking. Defaults to * (asterisk). |
+| `IconLeft` | `String` | `-` | Left-side SVG icon asset filename. |
+| `IconRight` | `String` | `-` | Right-side SVG icon asset filename. |
+| `LabelLeft` | `String` | `-` | Left-side text label inside input. |
+| `LabelRight` | `String` | `-` | Right-side text label inside input. |
+| `FloatingLabel` | `Boolean` | `False` | If True the label floats between placeholder and above-input positions. |
+| `Required` | `Boolean` | `False` | Whether this field is required. |
+| `ValidationPattern` | `String` | `-` | Regular expression pattern For validation. |
+| `MinLength` | `Int` | `0` | Minimum character count. |
+| `MaxLength` | `Int` | `0` | Maximum character count. |
+| `Radius` | `String` | `theme` | Corner radius token. |
+| `Enabled` | `Boolean` | `True` | Whether the input is enabled. |
+| `SingleLine` | `Boolean` | `True` | Restrict input To a single line. |
+| `Visible` | `Boolean` | `True` | Controls view visibility. |
+| `BackgroundColor` | `Color` | `0x00000000` | Override background color. |
+| `TextColor` | `Color` | `0x00000000` | Override text color. |
+| `PlaceholderColor` | `Color` | `0x00000000` | Override placeholder color. |
+| `Padding` | `String` | `-` | Tailwind spacing utility. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `ImeOptions` | `String` | `normal` | Keyboard action button (IME options) For the native EditText. |
+| `SearchIcon` | `String` | `magnifying-glass-solid.svg` | Leading search icon asset (used when InputType = search and IconLeft is empty). |
+| `ClearIcon` | `String` | `xmark-solid.svg` | Trailing clear button icon asset (used when InputType = search). |
+| `ShowClearButton` | `String` | `always` | When to show the search clear button (InputType = search). |
+| `Gravity` | `String` | `LEFT` | Horizontal text alignment within the input. |
+| `Typeface` | `String` | `DEFAULT` | Font family For the input text. |
+| `MaxLines` | `Int` | `1` | Maximum visible lines (set > 1 For multiline input). |
+| `MinLines` | `Int` | `1` | Minimum visible lines For multiline input. |
+| `AllCaps` | `Boolean` | `False` | Force all input text To uppercase. |
+| `ReadOnly` | `Boolean` | `False` | Makes the input read-only (selectable but Not editable). |
+| `CursorVisible` | `Boolean` | `True` | Whether the text cursor is visible. |
+| `LetterSpacing` | `Float` | `0` | Extra spacing between characters (em units, 0 = normal). |
+| `Alpha` | `Float` | `1.0` | View opacity from 0 (invisible) To 1 (fully opaque). |
+| `AutoHeight` | `Boolean` | `False` | Auto-grow height based on text lines (multiline only). |
+| `NoAutoFill` | `Boolean` | `True` | Prevent Android autofill service and yellow background highlight overlay. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5551,8 +5534,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `ShowDatePicker`
 - `ShowTimePicker`
 
----
-
 ## B4XDaisyKbd
 
 ### Events
@@ -5561,19 +5542,19 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Text` | String | `K` | Kbd label text. |
-| `Size` | String | `md` | Daisy kbd size token. |
-| `Rounded` | String | `theme` | Border radius token. |
-| `Padding` | String | `` | Tailwind padding utility tokens (for example: px-2 py-1). |
-| `Margin` | String | `` | Tailwind margin utility tokens. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override text color. |
-| `Visible` | Boolean | `True` | Show or hide component. |
-| `AutoResize` | Boolean | `True` | Automatically resize width to fit text content. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Text` | `String` | `K` | Kbd label text. |
+| `Size` | `String` | `md` | Daisy kbd size token. |
+| `Rounded` | `String` | `theme` | Border radius token. |
+| `Padding` | `String` | `-` | Tailwind padding utility tokens (for example: px-2 py-1). |
+| `Margin` | `String` | `-` | Tailwind margin utility tokens. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override text color. |
+| `Visible` | `Boolean` | `True` | Show or hide component. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize width to fit text content. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5615,8 +5596,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyList
 
 ### Events
@@ -5629,23 +5608,23 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 80%) |
-| `Height` | String | `300` | Viewport height in dip |
-| `BackgroundColor` | String | `base-100` | DaisyUI background color token |
-| `TextColor` | String | `` | DaisyUI text color token |
-| `Rounded` | String | `rounded-box` | Border radius mode |
-| `Shadow` | String | `shadow-md` | DaisyUI shadow class |
-| `Padding` | String | `0` | Container padding in dip |
-| `RowPadding` | String | `4` | Gap around row content in dip |
-| `RowGap` | String | `4` | Gap between row items in dip |
-| `DividerColor` | String | `base-content/5` | Divider border color token |
-| `Divider` | Boolean | `True` | Show divider line between rows |
-| `RowHeight` | Int | `72` | Default row height in dip for recycling |
-| `AutoHeight` | Boolean | `False` | Automatically resize list height to fit all rows |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 80%) |
+| `Height` | `String` | `300` | Viewport height in dip |
+| `BackgroundColor` | `String` | `base-100` | DaisyUI background color token |
+| `TextColor` | `String` | `-` | DaisyUI text color token |
+| `Rounded` | `String` | `rounded-box` | Border radius mode |
+| `Shadow` | `String` | `shadow-md` | DaisyUI shadow class |
+| `Padding` | `String` | `0` | Container padding in dip |
+| `RowPadding` | `String` | `4` | Gap around row content in dip |
+| `RowGap` | `String` | `4` | Gap between row items in dip |
+| `DividerColor` | `String` | `base-content/5` | Divider border color token |
+| `Divider` | `Boolean` | `True` | Show divider line between rows |
+| `RowHeight` | `Int` | `72` | Default row height in dip for recycling |
+| `AutoHeight` | `Boolean` | `False` | Automatically resize list height to fit all rows |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5731,23 +5710,25 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyLoading
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Style` | String | `spinner` | The loading animation style. |
-| `Size` | String | `md` | Size of the loading indicator (xs, sm, md, lg, xl). |
-| `Speed` | Int | `100` | Animation speed percentage (100 = normal). |
-| `Visible` | Boolean | `True` | Visibility of the component. |
-| `Variant` | String | `none` | DaisyUI semantic color variant (sets spinner color). |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `Color` | Color | `0x00FFFFFF` | Override loading spinner color. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Style` | `String` | `spinner` | The loading animation style. |
+| `Size` | `String` | `md` | Size of the loading indicator (xs, sm, md, lg, xl). |
+| `Speed` | `Int` | `100` | Animation speed percentage (100 = normal). |
+| `Visible` | `Boolean` | `True` | Visibility of the component. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant (sets spinner color). |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `Color` | `Color` | `0x00FFFFFF` | Override loading spinner color. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -5788,8 +5769,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyMenu
 
 ### Events
@@ -5800,35 +5779,35 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables menu interactions. |
-| `Visible` | Boolean | `True` | Shows or hides the menu. |
-| `Width` | String | `w-full` | Tailwind size token or CSS size used as preferred width. |
-| `Height` | String | `h-auto` | Tailwind size token, CSS size, or h-auto. |
-| `Padding` | String | `p-2` | Tailwind padding utilities for the menu surface. |
-| `Margin` | String | `` | Tailwind margin utilities for the menu container. |
-| `Dividers` | Boolean | `True` | Adds automatic dividers between clickable menu items. |
-| `DividerGap` | String | `1` | Gap around automatic dividers using Tailwind spacing token or CSS size. |
-| `Size` | String | `md` | Daisy menu size token. |
-| `Orientation` | String | `vertical` | Top-level menu layout direction. |
-| `Rounded` | String | `theme` | Corner radius mode. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `BringToFront` | Boolean | `True` | Brings the full menu view above siblings after layout. |
-| `BackgroundColor` | Color | `0x00000000` | Optional surface background override. |
-| `TextColor` | Color | `0x00000000` | Optional menu text color override. |
-| `ActiveColor` | Color | `0x00000000` | Active menu color. Used as border or background based on ActiveBorder. |
-| `ActiveTextColor` | Color | `0x00000000` | Active item text color when ActiveBorder is False. |
-| `ActiveBorder` | Boolean | `False` | Shows a left border for the active item instead of filling the item background. |
-| `AutoResize` | Boolean | `True` | Automatically resize height to fit menu items. |
-| `BadgeSize` | String | `auto` | Badge size. 'auto' follows menu size. |
-| `BadgeVariant` | String | `neutral` | Default badge color variant. |
-| `BadgeStyle` | String | `solid` | Default badge style. |
-| `RailMode` | Boolean | `False` | Compact navigation rail mode that hides text and centers icons. |
-| `RightBorder` | Boolean | `False` | Shows a vertical border line on the right edge of the menu. |
-| `RightBorderColor` | Color | `0x00000000` | Custom color for the right border line. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables menu interactions. |
+| `Visible` | `Boolean` | `True` | Shows or hides the menu. |
+| `Width` | `String` | `w-full` | Tailwind size token or CSS size used as preferred width. |
+| `Height` | `String` | `h-auto` | Tailwind size token, CSS size, or h-auto. |
+| `Padding` | `String` | `p-2` | Tailwind padding utilities for the menu surface. |
+| `Margin` | `String` | `-` | Tailwind margin utilities for the menu container. |
+| `Dividers` | `Boolean` | `True` | Adds automatic dividers between clickable menu items. |
+| `DividerGap` | `String` | `1` | Gap around automatic dividers using Tailwind spacing token or CSS size. |
+| `Size` | `String` | `md` | Daisy menu size token. |
+| `Orientation` | `String` | `vertical` | Top-level menu layout direction. |
+| `Rounded` | `String` | `theme` | Corner radius mode. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `BringToFront` | `Boolean` | `True` | Brings the full menu view above siblings after layout. |
+| `BackgroundColor` | `Color` | `0x00000000` | Optional surface background override. |
+| `TextColor` | `Color` | `0x00000000` | Optional menu text color override. |
+| `ActiveColor` | `Color` | `0x00000000` | Active menu color. Used as border or background based on ActiveBorder. |
+| `ActiveTextColor` | `Color` | `0x00000000` | Active item text color when ActiveBorder is False. |
+| `ActiveBorder` | `Boolean` | `False` | Shows a left border for the active item instead of filling the item background. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize height to fit menu items. |
+| `BadgeSize` | `String` | `auto` | Badge size. 'auto' follows menu size. |
+| `BadgeVariant` | `String` | `neutral` | Default badge color variant. |
+| `BadgeStyle` | `String` | `solid` | Default badge style. |
+| `RailMode` | `Boolean` | `False` | Compact navigation rail mode that hides text and centers icons. |
+| `RightBorder` | `Boolean` | `False` | Shows a vertical border line on the right edge of the menu. |
+| `RightBorderColor` | `Color` | `0x00000000` | Custom color for the right border line. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -5958,8 +5937,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setRightBorderColor(Value As Int)`
 - `SendToBack`
 
----
-
 ## B4XDaisyModal
 
 ### Events
@@ -5976,44 +5953,44 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Auto-generated property for Enabled. |
-| `Visible` | Boolean | `True` | Auto-generated property for Visible. |
-| `ClickOutsideToClose` | Boolean | `True` |  |
-| `FullScreen` | Boolean | `False` |  |
-| `GlassSize` | String | `none` |  |
-| `Placement` | String | `middle` |  |
-| `Width` | String | `w-[91.6%]` |  |
-| `Height` | String | `h-auto` |  |
-| `Rounded` | String | `rounded-box` |  |
-| `BackgroundColor` | String | `base-100` |  |
-| `BackdropColor` | String | `black` |  |
-| `BackdropOpacity` | Int | `40, MinRange: 0, MaxRange: 100` |  |
-| `Title` | String | `Modal Title` |  |
-| `Padding` | String | `p-6` |  |
-| `ActionsJustify` | String | `end` | Horizontal alignment of action buttons in the footer. |
-| `ActionsVariant` | String | `primary` | Visual variant/style of action buttons. |
-| `ShowCloseButton` | Boolean | `False` |  |
-| `Sidebar` | Boolean | `False` | When True the modal slides in as a side panel, ignoring Placement. |
-| `SidebarSide` | String | `left` |  |
-| `Shadow` | String | `lg` | Elevation shadow on the modal content box. |
-| `Animated` | Boolean | `True` | Enables or disables modal open/close animations. |
-| `Duration` | Int | `300, MinRange: 0, MaxRange: 2000` | Duration of standard modal animations. |
-| `ActionType` | String | `none` | Preset action button configuration for the footer. |
-| `YesCaption` | String | `Yes` |  |
-| `YesVariant` | String | `success` |  |
-| `YesVisible` | Boolean | `True` |  |
-| `NoCaption` | String | `No` |  |
-| `NoVariant` | String | `error` |  |
-| `NoVisible` | Boolean | `True` |  |
-| `CancelCaption` | String | `Cancel` |  |
-| `CancelVariant` | String | `ghost` |  |
-| `CancelVisible` | Boolean | `True` |  |
-| `ButtonsWidth` | String | `auto` | Width for preset action buttons (e.g. auto, 80dip, 100%). |
-| `ButtonsSize` | String | `md` |  |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Auto-generated property for Enabled. |
+| `Visible` | `Boolean` | `True` | Auto-generated property for Visible. |
+| `ClickOutsideToClose` | `Boolean` | `True` | - |
+| `FullScreen` | `Boolean` | `False` | - |
+| `GlassSize` | `String` | `none` | - |
+| `Placement` | `String` | `middle` | - |
+| `Width` | `String` | `w-[91.6%]` | - |
+| `Height` | `String` | `h-auto` | - |
+| `Rounded` | `String` | `rounded-box` | - |
+| `BackgroundColor` | `String` | `base-100` | - |
+| `BackdropColor` | `String` | `black` | - |
+| `BackdropOpacity` | `Int` | `40, MinRange: 0, MaxRange: 100` | - |
+| `Title` | `String` | `Modal Title` | - |
+| `Padding` | `String` | `p-6` | - |
+| `ActionsJustify` | `String` | `end` | Horizontal alignment of action buttons in the footer. |
+| `ActionsVariant` | `String` | `primary` | Visual variant/style of action buttons. |
+| `ShowCloseButton` | `Boolean` | `False` | - |
+| `Sidebar` | `Boolean` | `False` | When True the modal slides in as a side panel, ignoring Placement. |
+| `SidebarSide` | `String` | `left` | - |
+| `Shadow` | `String` | `lg` | Elevation shadow on the modal content box. |
+| `Animated` | `Boolean` | `True` | Enables or disables modal open/close animations. |
+| `Duration` | `Int` | `300, MinRange: 0, MaxRange: 2000` | Duration of standard modal animations. |
+| `ActionType` | `String` | `none` | Preset action button configuration for the footer. |
+| `YesCaption` | `String` | `Yes` | - |
+| `YesVariant` | `String` | `success` | - |
+| `YesVisible` | `Boolean` | `True` | - |
+| `NoCaption` | `String` | `No` | - |
+| `NoVariant` | `String` | `error` | - |
+| `NoVisible` | `Boolean` | `True` | - |
+| `CancelCaption` | `String` | `Cancel` | - |
+| `CancelVariant` | `String` | `ghost` | - |
+| `CancelVisible` | `Boolean` | `True` | - |
+| `ButtonsWidth` | `String` | `auto` | Width for preset action buttons (e.g. auto, 80dip, 100%). |
+| `ButtonsSize` | `String` | `md` | - |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6125,8 +6102,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getNoButton As B4XDaisyButton`
 - `getCancelButton As B4XDaisyButton`
 
----
-
 ## B4XDaisyNavbar
 
 ### Events
@@ -6138,35 +6113,35 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Variant` | String | `none` | Daisy variant for coloring |
-| `BackgroundColor` | Color | `0x00000000` | Navbar background color (0 = theme base-100/variant) |
-| `TextColor` | Color | `0x00000000` | Navbar text color (0 = theme base-content/variant) |
-| `Shadow` | String | `sm` | Shadow level |
-| `Rounded` | String | `none` | Corner radius style |
-| `Glass` | Boolean | `False` | Enable glass effect |
-| `GlassSize` | String | `none` | Glass opacity scale; overrides Glass when not none |
-| `Padding` | Int | `8` | Internal padding in dip |
-| `Width` | String | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
-| `Height` | String | `h-64` | Tailwind size token or CSS size (eg h-64, 4rem, 80px) |
-| `Title` | String | `` | Navbar title text |
-| `TitlePosition` | String | `start` | Title position in navbar |
-| `TitleVisible` | Boolean | `True` | Show/hide the title |
-| `HamburgerVisible` | Boolean | `False` | Show hamburger menu button |
-| `HamburgerSize` | Int | `48` | Size of the hamburger menu button in dip |
-| `BackVisible` | Boolean | `False` | Show a back button in the start slot |
-| `BackSize` | Int | `48` | Size of the back button in dip |
-| `BackLabel` | String | `` | Label text on the back button; leave empty for icon-only |
-| `BackNudge` | Int | `10` | Left-offset in dip for the back button (nudges start slot left) |
-| `LogoImage` | String | `` | Path to the logo image |
-| `LogoWidth` | Int | `32` | Logo width in dip |
-| `LogoHeight` | Int | `32` | Logo height in dip |
-| `LogoMask` | String | `none` | Logo mask shape |
-| `LogoVisible` | Boolean | `True` | Show/hide the logo |
-| `LogoPosition` | String | `start` | Logo slot position |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Variant` | `String` | `none` | Daisy variant for coloring |
+| `BackgroundColor` | `Color` | `0x00000000` | Navbar background color (0 = theme base-100/variant) |
+| `TextColor` | `Color` | `0x00000000` | Navbar text color (0 = theme base-content/variant) |
+| `Shadow` | `String` | `sm` | Shadow level |
+| `Rounded` | `String` | `none` | Corner radius style |
+| `Glass` | `Boolean` | `False` | Enable glass effect |
+| `GlassSize` | `String` | `none` | Glass opacity scale; overrides Glass when not none |
+| `Padding` | `Int` | `8` | Internal padding in dip |
+| `Width` | `String` | `full` | Tailwind size token or CSS size (eg full, 72, 320px, 20rem) |
+| `Height` | `String` | `h-64` | Tailwind size token or CSS size (eg h-64, 4rem, 80px) |
+| `Title` | `String` | `-` | Navbar title text |
+| `TitlePosition` | `String` | `start` | Title position in navbar |
+| `TitleVisible` | `Boolean` | `True` | Show/hide the title |
+| `HamburgerVisible` | `Boolean` | `False` | Show hamburger menu button |
+| `HamburgerSize` | `Int` | `48` | Size of the hamburger menu button in dip |
+| `BackVisible` | `Boolean` | `False` | Show a back button in the start slot |
+| `BackSize` | `Int` | `48` | Size of the back button in dip |
+| `BackLabel` | `String` | `-` | Label text on the back button; leave empty for icon-only |
+| `BackNudge` | `Int` | `10` | Left-offset in dip for the back button (nudges start slot left) |
+| `LogoImage` | `String` | `-` | Path to the logo image |
+| `LogoWidth` | `Int` | `32` | Logo width in dip |
+| `LogoHeight` | `Int` | `32` | Logo height in dip |
+| `LogoMask` | `String` | `none` | Logo mask shape |
+| `LogoVisible` | `Boolean` | `True` | Show/hide the logo |
+| `LogoPosition` | `String` | `start` | Logo slot position |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6276,8 +6251,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyOTP
 
 ### Events
@@ -6291,30 +6264,30 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Length` | Int | `4, MinRange: 2, MaxRange: 10` | Number of input boxes. |
-| `InputType` | String | `number` | Input type format (enforces numeric or text keyboard). |
-| `Value` | String | `` | Pre-fills the OTP boxes. |
-| `Separators` | String | `` | Comma-separated indices (e.g., "1,3") or "all". |
-| `Pattern` | String | `` | Regex char-class for allowed characters. Defaults by Type. |
-| `Shape` | String | `round` | Border radius styling. |
-| `Fill` | String | `outline` | Input box background style. |
-| `Size` | String | `md` | Dimension token for the input boxes. |
-| `Gap` | Int | `-1, MinRange: -1, MaxRange: 48` | Gap between input boxes in dip. -1 = auto from Size. |
-| `Variant` | String | `none` |  |
-| `FocusVariant` | String | `primary` |  |
-| `Enabled` | Boolean | `True` |  |
-| `ReadOnly` | Boolean | `False` |  |
-| `Visible` | Boolean | `True` |  |
-| `Required` | Boolean | `False` |  |
-| `ValidationState` | String | `none` | Manual validation styling (maps to ion-valid/ion-invalid). |
-| `LabelAbove` | String | `` |  |
-| `Description` | String | `` | Slotted description text shown below the boxes (ionic slot equiv). |
-| `HintText` | String | `` |  |
-| `ErrorText` | String | `` |  |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Length` | `Int` | `4, MinRange: 2, MaxRange: 10` | Number of input boxes. |
+| `InputType` | `String` | `number` | Input type format (enforces numeric or text keyboard). |
+| `Value` | `String` | `-` | Pre-fills the OTP boxes. |
+| `Separators` | `String` | `-` | Comma-separated indices (e.g., "1,3") or "all". |
+| `Pattern` | `String` | `-` | Regex char-class for allowed characters. Defaults by Type. |
+| `Shape` | `String` | `round` | Border radius styling. |
+| `Fill` | `String` | `outline` | Input box background style. |
+| `Size` | `String` | `md` | Dimension token for the input boxes. |
+| `Gap` | `Int` | `-1, MinRange: -1, MaxRange: 48` | Gap between input boxes in dip. -1 = auto from Size. |
+| `Variant` | `String` | `none` | - |
+| `FocusVariant` | `String` | `primary` | - |
+| `Enabled` | `Boolean` | `True` | - |
+| `ReadOnly` | `Boolean` | `False` | - |
+| `Visible` | `Boolean` | `True` | - |
+| `Required` | `Boolean` | `False` | - |
+| `ValidationState` | `String` | `none` | Manual validation styling (maps to ion-valid/ion-invalid). |
+| `LabelAbove` | `String` | `-` | - |
+| `Description` | `String` | `-` | Slotted description text shown below the boxes (ionic slot equiv). |
+| `HintText` | `String` | `-` | - |
+| `ErrorText` | `String` | `-` | - |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6387,8 +6360,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyOverlay
 
 ### Events
@@ -6399,16 +6370,16 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `OverlayColor` | Color | `0xFF000000` | Base RGB color of the overlay surface. Alpha channel is overridden by Opacity. |
-| `Opacity` | Float | `0.4` | Surface opacity from 0.0 (fully transparent) to 1.0 (fully opaque). |
-| `Rounded` | String | `none` | Corner radius token applied to the overlay surface. |
-| `PassThrough` | Boolean | `False` | When True the overlay does not intercept touch events (Enabled = False). |
-| `Visible` | Boolean | `False` | Show or hide the overlay. |
-| `CloseOnClick` | Boolean | `False` | When True, clicking the overlay automatically closes it and fires the Closed event. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `OverlayColor` | `Color` | `0xFF000000` | Base RGB color of the overlay surface. Alpha channel is overridden by Opacity. |
+| `Opacity` | `Float` | `0.4` | Surface opacity from 0.0 (fully transparent) to 1.0 (fully opaque). |
+| `Rounded` | `String` | `none` | Corner radius token applied to the overlay surface. |
+| `PassThrough` | `Boolean` | `False` | When True the overlay does not intercept touch events (Enabled = False). |
+| `Visible` | `Boolean` | `False` | Show or hide the overlay. |
+| `CloseOnClick` | `Boolean` | `False` | When True, clicking the overlay automatically closes it and fires the Closed event. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6454,7 +6425,64 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
+## B4XDaisyPDFView
+
+### Events
+
+- `LoadComplete (Pages As Int)`
+- `PageChanged (Page As Int, TotalPages As Int)`
+- `OnTap (Target As Object)`
+- `InitiallyRendered (Page As Int)`
+- `PageNum (Page As Int)`
+- `Show`
+
+### Designer Properties
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `AutoSpacing` | `Boolean` | `True` | Automatically space PDF pages. |
+| `EnableSwipe` | `Boolean` | `True` | Allow swipe gestures to turn pages. |
+| `PageSnap` | `Boolean` | `True` | Snap pages into view when swiping. |
+| `SwipeHorizontal` | `Boolean` | `False` | Scroll horizontally instead of vertically. |
+| `ShowToolbar` | `Boolean` | `True` | Show bottom navigation toolbar. |
+| `ToolbarHeight` | `Int` | `48` | Height of navigation toolbar in dip. |
+
+### Public Methods & Properties
+
+- `Initialize(Callback As Object, EventName As String)`
+- `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
+- `Base_Resize(Width As Int, Height As Int)`
+- `LoadFile(Dir As String, FileName As String)`
+- `LoadAsset(FileName As String)`
+- `Reload`
+- `JumpToPage(Page As Int)`
+- `FirstPage`
+- `PrevPage`
+- `NextPage`
+- `LastPage`
+- `getCurrentPage As Int`
+- `getTotalPages As Int`
+- `setAutoSpacing(Value As Boolean)`
+- `setEnableSwipe(Value As Boolean)`
+- `setPageSnap(Value As Boolean)`
+- `setSwipeHorizontal(Value As Boolean)`
+- `setShowToolbar(Value As Boolean)`
+- `View As B4XView`
+- `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `setLeft(Value As Int)`
+- `getLeft As Int`
+- `setTop(Value As Int)`
+- `getTop As Int`
+- `setWidth(Value As Int)`
+- `getWidth As Int`
+- `setHeight(Value As Int)`
+- `getHeight As Int`
+- `BringToFront`
+- `SendToBack`
+- `setVisible(Value As Boolean)`
+- `getVisible As Boolean`
 
 ## B4XDaisyPageScroll
 
@@ -6466,18 +6494,18 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `PagePadding` | Int | `12` | Content padding in dip from page edges. |
-| `BackgroundColor` | Color | `0x00000000` | Background color for the page (0 uses default light gray). |
-| `BackgroundVariant` | String | `none` | DaisyUI variant color for the page background. none = use BackgroundColor. |
-| `RootColor` | Color | `0x00000000` | Background color for the page parent panel (0 uses default light gray). |
-| `Transparent` | Boolean | `False` | Set to True to make the page background transparent. |
-| `AutoFitHeight` | Boolean | `True` | Automatically resize scroll view panel to fit content. |
-| `YGap` | Int | `12` | Vertical spacing between added elements in dip. |
-| `ScrollEnabled` | Boolean | `True` | Enable or disable scrolling. When False the content stays fixed while children remain interactive. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `PagePadding` | `Int` | `12` | Content padding in dip from page edges. |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color for the page (0 uses default light gray). |
+| `BackgroundVariant` | `String` | `none` | DaisyUI variant color for the page background. none = use BackgroundColor. |
+| `RootColor` | `Color` | `0x00000000` | Background color for the page parent panel (0 uses default light gray). |
+| `Transparent` | `Boolean` | `False` | Set to True to make the page background transparent. |
+| `AutoFitHeight` | `Boolean` | `True` | Automatically resize scroll view panel to fit content. |
+| `YGap` | `Int` | `12` | Vertical spacing between added elements in dip. |
+| `ScrollEnabled` | `Boolean` | `True` | Enable or disable scrolling. When False the content stays fixed while children remain interactive. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -6535,8 +6563,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyPagination
 
 ### Events
@@ -6545,28 +6571,28 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Size` | String | `md` | Button size token |
-| `Style` | String | `solid` | Button style variant |
-| `ActiveColor` | String | `primary` | Variant color applied to the active button |
-| `ActiveIndex` | Int | `0` | Zero-based index of the active page |
-| `Disabled` | Boolean | `False` | Disable all pagination buttons |
-| `ShowPrevNext` | Boolean | `True` | Show previous/next navigation buttons |
-| `PrevText` | String | `chevron-left-solid.svg` | Text or SVG icon for the previous button |
-| `NextText` | String | `chevron-right-solid.svg` | Text or SVG icon for the next button |
-| `ShowFirstLast` | Boolean | `False` | Show first/last navigation buttons |
-| `FirstText` | String | `angles-left-solid.svg` | Text or SVG icon for the first button |
-| `LastText` | String | `angles-right-solid.svg` | Text or SVG icon for the last button |
-| `ShowPageNumbers` | Boolean | `True` | Show numbered page buttons |
-| `PageCount` | Int | `5` | Number of page buttons to display |
-| `EqualWidth` | Boolean | `False` | Make prev/next buttons equal width (grid-cols-2 mode) |
-| `Shadow` | String | `none` | Shadow applied to each button |
-| `Circle` | Boolean | `True` | Each button is square - combine with Rounded=full for circle shape |
-| `GapX` | Int | `1` | Horizontal gap between pagination buttons in dip |
-| `Visible` | Boolean | `True` | Show or hide component |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Size` | `String` | `md` | Button size token |
+| `Style` | `String` | `solid` | Button style variant |
+| `ActiveColor` | `String` | `primary` | Variant color applied to the active button |
+| `ActiveIndex` | `Int` | `0` | Zero-based index of the active page |
+| `Disabled` | `Boolean` | `False` | Disable all pagination buttons |
+| `ShowPrevNext` | `Boolean` | `True` | Show previous/next navigation buttons |
+| `PrevText` | `String` | `chevron-left-solid.svg` | Text or SVG icon for the previous button |
+| `NextText` | `String` | `chevron-right-solid.svg` | Text or SVG icon for the next button |
+| `ShowFirstLast` | `Boolean` | `False` | Show first/last navigation buttons |
+| `FirstText` | `String` | `angles-left-solid.svg` | Text or SVG icon for the first button |
+| `LastText` | `String` | `angles-right-solid.svg` | Text or SVG icon for the last button |
+| `ShowPageNumbers` | `Boolean` | `True` | Show numbered page buttons |
+| `PageCount` | `Int` | `5` | Number of page buttons to display |
+| `EqualWidth` | `Boolean` | `False` | Make prev/next buttons equal width (grid-cols-2 mode) |
+| `Shadow` | `String` | `none` | Shadow applied to each button |
+| `Circle` | `Boolean` | `True` | Each button is square - combine with Rounded=full for circle shape |
+| `GapX` | `Int` | `1` | Horizontal gap between pagination buttons in dip |
+| `Visible` | `Boolean` | `True` | Show or hide component |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6632,75 +6658,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
-## B4XDaisyPDFView
-
-### Events
-
-- `LoadComplete (Pages As Int)`
-- `PageChanged (Page As Int, TotalPages As Int)`
-- `OnTap (Target As Object)`
-- `InitiallyRendered (Page As Int)`
-- `PageNum (Page As Int)`
-- `Show`
-
-### Designer Properties
-
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `AutoSpacing` | Boolean | `True` | Automatically space PDF pages. |
-| `EnableSwipe` | Boolean | `True` | Allow swipe gestures to turn pages. |
-| `PageSnap` | Boolean | `True` | Snap pages into view when swiping. |
-| `SwipeHorizontal` | Boolean | `False` | Scroll horizontally instead of vertically. |
-| `ShowToolbar` | Boolean | `True` | Show bottom navigation toolbar. |
-| `ToolbarHeight` | Int | `48` | Height of navigation toolbar in dip. |
-
-### Public Methods
-
-- `Initialize(Callback As Object, EventName As String)`
-- `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
-- `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
-- `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
-- `Base_Resize(Width As Int, Height As Int)`
-- `LoadFile(Dir As String, FileName As String)`
-- `LoadAsset(FileName As String)`
-- `Reload`
-- `JumpToPage(Page As Int)`
-- `FirstPage`
-- `PrevPage`
-- `NextPage`
-- `LastPage`
-- `getCurrentPage As Int`
-- `getTotalPages As Int`
-- `setAutoSpacing(Value As Boolean)`
-- `setEnableSwipe(Value As Boolean)`
-- `setPageSnap(Value As Boolean)`
-- `setSwipeHorizontal(Value As Boolean)`
-- `setShowToolbar(Value As Boolean)`
-- `View As B4XView`
-- `SetLayoutAnimated(Duration As Int, Left As Int, Top As Int, Width As Int, Height As Int)`
-- `setLeft(Value As Int)`
-- `getLeft As Int`
-- `setTop(Value As Int)`
-- `getTop As Int`
-- `setWidth(Value As Int)`
-- `getWidth As Int`
-- `setHeight(Value As Int)`
-- `getHeight As Int`
-- `BringToFront`
-- `SendToBack`
-- `setVisible(Value As Boolean)`
-- `getVisible As Boolean`
-
----
-
 ## B4XDaisyPicker
-
-### Types
-
-- `PickerOption (Text As String, Value As Object, Disabled As Boolean)`
-- `PickerColumn (Name As String, Options As List, sv As ScrollView, pnlInner As B4XView, Prefix As String, Suffix As String, Disabled As Boolean, CurrentIndex As Int, Color As Int, ActiveColor As Int, Role As String)`
 
 ### Events
 
@@ -6708,26 +6666,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Mode` | String | `md` | Platform rendering mode. |
-| `FadeBackground` | Color | `0xFFFFFFFF` | Maps to --fade-background-rgb gradient masks. |
-| `HighlightBackground` | Color | `0x1A000000` | Maps to --highlight-background. |
-| `HighlightVariant` | String | `` | DaisyUI variant for the selected-item highlight band. Overrides Highlight Color when set. |
-| `ActiveTextColor` | Color | `0` | Text color of the selected (centered) item. 0 = auto (uses the highlight variant -content color when a HighlightVariant is set, else the normal column text color). |
-| `HighlightRadius` | Int | `8` | Maps to --highlight-border-radius. |
-| `VisibleItems` | Int | `5` | Number of option rows visible at once (odd values center cleanly). |
-| `PickerType` | String | `default` | 'default' = user-defined columns; 'auto' = columns auto-generated from InputFormat (date/time/date-time/12h). Legacy date/time/date-time values map to 'auto'. |
-| `InputFormat` | String | `Y-m-d` | flatpickr-style tokens that define auto columns AND the returned value. Y/y year, m/n/M/F month, d/j day, H/G 24h, h/g 12h, i minute, s second, K/a AM-PM. Use [..] for literal text. |
-| `DisplayFormat` | String | `` | flatpickr-style tokens controlling how auto-generated wheels DISPLAY each value (independent of InputFormat, which controls the returned value). e.g. "F" shows full month names on the month wheel, "j" shows day without leading zero, "y" shows 2-digit year. Empty = default labels (short month, 2-digit day, 4-digit year). Only affects PickerType=auto. |
-| `MinYear` | Int | `0` | Lowest year for date/date-time pickers (0 = current year - 10). |
-| `MaxYear` | Int | `0` | Highest year for date/date-time pickers (0 = current year + 10). |
-| `ColumnDelimiter` | String | `` | When set, GetValue returns the column values joined by this delimiter (in column order). Overrides InputFormat formatting. |
-| `TextAlign` | String | `CENTER` | Horizontal alignment of column option text (vertical is always centered). |
-| `Rounded` | String | `rounded-lg` | Corner radius mode applied to the picker root panel. |
-| `Shadow` | String | `none` | Elevation shadow level applied to the picker root panel. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Mode` | `String` | `md` | Platform rendering mode. |
+| `FadeBackground` | `Color` | `0xFFFFFFFF` | Maps to --fade-background-rgb gradient masks. |
+| `HighlightBackground` | `Color` | `0x1A000000` | Maps to --highlight-background. |
+| `HighlightVariant` | `String` | `-` | DaisyUI variant for the selected-item highlight band. Overrides Highlight Color when set. |
+| `ActiveTextColor` | `Color` | `0` | Text color of the selected (centered) item. 0 = auto (uses the highlight variant -content color when a HighlightVariant is set, else the normal column text color). |
+| `HighlightRadius` | `Int` | `8` | Maps to --highlight-border-radius. |
+| `VisibleItems` | `Int` | `5` | Number of option rows visible at once (odd values center cleanly). |
+| `PickerType` | `String` | `default` | 'default' = user-defined columns; 'auto' = columns auto-generated from InputFormat (date/time/date-time/12h). Legacy date/time/date-time values map to 'auto'. |
+| `InputFormat` | `String` | `Y-m-d` | flatpickr-style tokens that define auto columns AND the returned value. Y/y year, m/n/M/F month, d/j day, H/G 24h, h/g 12h, i minute, s second, K/a AM-PM. Use [..] for literal text. |
+| `DisplayFormat` | `String` | `-` | flatpickr-style tokens controlling how auto-generated wheels DISPLAY each value (independent of InputFormat, which controls the returned value). e.g. "F" shows full month names on the month wheel, "j" shows day without leading zero, "y" shows 2-digit year. Empty = default labels (short month, 2-digit day, 4-digit year). Only affects PickerType=auto. |
+| `MinYear` | `Int` | `0` | Lowest year for date/date-time pickers (0 = current year - 10). |
+| `MaxYear` | `Int` | `0` | Highest year for date/date-time pickers (0 = current year + 10). |
+| `ColumnDelimiter` | `String` | `-` | When set, GetValue returns the column values joined by this delimiter (in column order). Overrides InputFormat formatting. |
+| `TextAlign` | `String` | `CENTER` | Horizontal alignment of column option text (vertical is always centered). |
+| `Rounded` | `String` | `rounded-lg` | Corner radius mode applied to the picker root panel. |
+| `Shadow` | `String` | `none` | Elevation shadow level applied to the picker root panel. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -6806,21 +6764,21 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyPiecePlaceManager
 
-### Public Methods
+### Events
+
+_None declared._
+
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize`
 
----
-
 ## B4XDaisyPocketBase
-
-### Types
-
-- `ProfileType (id As String, email As String, avatar As String, name As String, verified As Boolean, username As String, idnumber As String, token As String, size As Int)`
 
 ### Events
 
@@ -6834,7 +6792,11 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BeforeSend (url As object, options As Object)`
 - `AfterSend (response As Object, data As Object)`
 
-### Public Methods
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `Initialize(Module As Object, EventName As String, Url As String, Table As String) As B4XDaisyPocketBase`
 - `AddFilter(Fltr As String)`
@@ -7110,8 +7072,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `CREATE_VIEW(NameOf As String, Qry As String) As ResumableSub`
 - `GetJWTPayload(Token As String) As Map`
 
----
-
 ## B4XDaisyProgress
 
 ### Events
@@ -7120,32 +7080,32 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Value` | Int | `0` | Current progress value. |
-| `MaxValue` | Int | `100` | Maximum progress bound. |
-| `Variant` | String | `neutral` |  |
-| `Size` | String | `none` |  |
-| `Visible` | Boolean | `True` |  |
-| `Width` | String | `w-full` |  |
-| `Height` | String | `h-2` |  |
-| `ShowTooltip` | Boolean | `False` |  |
-| `TooltipPosition` | String | `top` |  |
-| `Indeterminate` | Boolean | `False` | Shows animated repeating-gradient progress (no value needed). |
-| `ShowNumberInline` | Boolean | `False` | Displays the percentage text between the reached and unreached areas (NumberProgressBar style). |
-| `NumberTextColor` | Color | `0x00000000` | Override color for the inline number (0 = variant color). |
-| `Animated` | Boolean | `False` | Animate value changes. |
-| `Duration` | Int | `1000` | Animation duration in milliseconds. |
-| `IconLeft` | String | `` | Left-side SVG icon asset name. |
-| `IconRight` | String | `` | Right-side SVG icon asset name. |
-| `MinValue` | Float | `0` | Minimum progress value. |
-| `StepValue` | Float | `1` | Step increment/decrement amount. |
-| `IconSize` | Int | `0` | Icon size in dip. 0 = auto-scale based on Size. |
-| `LabelAbove` | String | `` | Label text displayed above the progress bar. |
-| `LabelVisible` | Boolean | `False` | Whether the label above is visible. |
-| `TooltipOpen` | Boolean | `True` | When True, tooltip stays permanently visible. When False, tooltip shows briefly on value change then fades out. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Value` | `Int` | `0` | Current progress value. |
+| `MaxValue` | `Int` | `100` | Maximum progress bound. |
+| `Variant` | `String` | `neutral` | - |
+| `Size` | `String` | `none` | - |
+| `Visible` | `Boolean` | `True` | - |
+| `Width` | `String` | `w-full` | - |
+| `Height` | `String` | `h-2` | - |
+| `ShowTooltip` | `Boolean` | `False` | - |
+| `TooltipPosition` | `String` | `top` | - |
+| `Indeterminate` | `Boolean` | `False` | Shows animated repeating-gradient progress (no value needed). |
+| `ShowNumberInline` | `Boolean` | `False` | Displays the percentage text between the reached and unreached areas (NumberProgressBar style). |
+| `NumberTextColor` | `Color` | `0x00000000` | Override color for the inline number (0 = variant color). |
+| `Animated` | `Boolean` | `False` | Animate value changes. |
+| `Duration` | `Int` | `1000` | Animation duration in milliseconds. |
+| `IconLeft` | `String` | `-` | Left-side SVG icon asset name. |
+| `IconRight` | `String` | `-` | Right-side SVG icon asset name. |
+| `MinValue` | `Float` | `0` | Minimum progress value. |
+| `StepValue` | `Float` | `1` | Step increment/decrement amount. |
+| `IconSize` | `Int` | `0` | Icon size in dip. 0 = auto-scale based on Size. |
+| `LabelAbove` | `String` | `-` | Label text displayed above the progress bar. |
+| `LabelVisible` | `Boolean` | `False` | Whether the label above is visible. |
+| `TooltipOpen` | `Boolean` | `True` | When True, tooltip stays permanently visible. When False, tooltip shows briefly on value change then fades out. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7215,8 +7175,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyRadialProgress
 
 ### Events
@@ -7225,29 +7183,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Value` | Int | `0` | Current progress value |
-| `MinValue` | Int | `0` | Minimum possible value |
-| `MaxValue` | Int | `100` | Maximum possible value |
-| `StepValue` | Int | `1` | Step size for increments |
-| `Size` | String | `80px` | Tailwind size token or CSS size (eg 20, 80dip, 5rem, 80px) |
-| `Thickness` | String | `10%` | Stroke thickness (e.g. 10%, 4dip, 8px) |
-| `Variant` | String | `none` | Semantic color variant |
-| `DisplayType` | String | `text` | Content shown in the center |
-| `Text` | String | `0` | Base text to show when DisplayType is text |
-| `Prefix` | String | `` | Text shown before the value |
-| `Suffix` | String | `%` | Text shown after the value |
-| `TextCountUp` | Boolean | `False` | Animate text value incrementally |
-| `Duration` | Int | `300` | Duration for Text CountUp in ms |
-| `SvgAsset` | String | `` | SVG file used when DisplayType is svg |
-| `TrackColor` | Color | `0x00000000` | Color of the background ring (0 uses default base-200) |
-| `BackgroundColor` | Color | `0x00000000` | 0/transparent |
-| `TextColor` | Color | `0xFF000000` | Default text/arc color |
-| `BorderColor` | Color | `0x00000000` | 0/variant fallback |
-| `BorderWidth` | String | `0` | Outer border width (e.g. 4dip) |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Value` | `Int` | `0` | Current progress value |
+| `MinValue` | `Int` | `0` | Minimum possible value |
+| `MaxValue` | `Int` | `100` | Maximum possible value |
+| `StepValue` | `Int` | `1` | Step size for increments |
+| `Size` | `String` | `80px` | Tailwind size token or CSS size (eg 20, 80dip, 5rem, 80px) |
+| `Thickness` | `String` | `10%` | Stroke thickness (e.g. 10%, 4dip, 8px) |
+| `Variant` | `String` | `none` | Semantic color variant |
+| `DisplayType` | `String` | `text` | Content shown in the center |
+| `Text` | `String` | `0` | Base text to show when DisplayType is text |
+| `Prefix` | `String` | `-` | Text shown before the value |
+| `Suffix` | `String` | `%` | Text shown after the value |
+| `TextCountUp` | `Boolean` | `False` | Animate text value incrementally |
+| `Duration` | `Int` | `300` | Duration for Text CountUp in ms |
+| `SvgAsset` | `String` | `-` | SVG file used when DisplayType is svg |
+| `TrackColor` | `Color` | `0x00000000` | Color of the background ring (0 uses default base-200) |
+| `BackgroundColor` | `Color` | `0x00000000` | 0/transparent |
+| `TextColor` | `Color` | `0xFF000000` | Default text/arc color |
+| `BorderColor` | `Color` | `0x00000000` | 0/variant fallback |
+| `BorderWidth` | `String` | `0` | Outer border width (e.g. 4dip) |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7319,8 +7277,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyRadio
 
 ### Events
@@ -7331,28 +7287,28 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `GroupName` | String | `` | Radio group name. |
-| `Checked` | Boolean | `False` | Checked state. |
-| `Value` | String | `` | Value assigned to the radio. |
-| `Text` | String | `` | Label text. |
-| `Variant` | String | `none` | Color variant. |
-| `Size` | String | `md` | Size variant. |
-| `Position` | String | `start` | Position alignment. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override label text color. |
-| `CheckedBackgroundColor` | Color | `0x00FFFFFF` | Override checked background color. |
-| `CheckedBorderColor` | Color | `0x00FFFFFF` | Override checked border color. |
-| `CheckedTextColor` | Color | `0x00FFFFFF` | Override checked center dot color. |
-| `Required` | Boolean | `False` | Set field as required. |
-| `ErrorText` | String | `` | Message displayed when field validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `GroupName` | `String` | `-` | Radio group name. |
+| `Checked` | `Boolean` | `False` | Checked state. |
+| `Value` | `String` | `-` | Value assigned to the radio. |
+| `Text` | `String` | `-` | Label text. |
+| `Variant` | `String` | `none` | Color variant. |
+| `Size` | `String` | `md` | Size variant. |
+| `Position` | `String` | `start` | Position alignment. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override label text color. |
+| `CheckedBackgroundColor` | `Color` | `0x00FFFFFF` | Override checked background color. |
+| `CheckedBorderColor` | `Color` | `0x00FFFFFF` | Override checked border color. |
+| `CheckedTextColor` | `Color` | `0x00FFFFFF` | Override checked center dot color. |
+| `Required` | `Boolean` | `False` | Set field as required. |
+| `ErrorText` | `String` | `-` | Message displayed when field validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7424,8 +7380,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyRadioGroup
 
 ### Events
@@ -7436,35 +7390,35 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Select an option` | Fieldset legend text |
-| `LegendSize` | String | `theme` | Legend text size token |
-| `LegendBold` | Boolean | `False` | Render the fieldset legend caption in bold |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip |
-| `AutoHeight` | Boolean | `True` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `Direction` | String | `vertical` | Items layout direction |
-| `Alignment` | String | `start` | Radio element dot position |
-| `RadioColor` | String | `neutral` | Default radio color variant |
-| `RadioSize` | String | `md` | Radio size token |
-| `Gap` | Int | `8` | Gap between elements in dip |
-| `RowGap` | Int | `8` | Row gap for wrapped flow mode in dip |
-| `GroupName` | String | `` | Radio group name for mutual exclusivity |
-| `Required` | Boolean | `False` | Whether at least one option must be selected. |
-| `HintText` | String | `` | Helper text displayed below the group. |
-| `ErrorText` | String | `` | Error text displayed below the group when validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Select an option` | Fieldset legend text |
+| `LegendSize` | `String` | `theme` | Legend text size token |
+| `LegendBold` | `Boolean` | `False` | Render the fieldset legend caption in bold |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `Direction` | `String` | `vertical` | Items layout direction |
+| `Alignment` | `String` | `start` | Radio element dot position |
+| `RadioColor` | `String` | `neutral` | Default radio color variant |
+| `RadioSize` | `String` | `md` | Radio size token |
+| `Gap` | `Int` | `8` | Gap between elements in dip |
+| `RowGap` | `Int` | `8` | Row gap for wrapped flow mode in dip |
+| `GroupName` | `String` | `-` | Radio group name for mutual exclusivity |
+| `Required` | `Boolean` | `False` | Whether at least one option must be selected. |
+| `HintText` | `String` | `-` | Helper text displayed below the group. |
+| `ErrorText` | `String` | `-` | Error text displayed below the group when validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7563,8 +7517,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyRange
 
 ### Events
@@ -7574,38 +7526,38 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `MinValue` | Int | `0` | Minimum slider value. |
-| `MaxValue` | Int | `100` | Maximum slider value. |
-| `Value` | Int | `40` | Current slider value. |
-| `StepValue` | Int | `1` | Step increment (0 for continuous). |
-| `Size` | String | `md` | Size variant. |
-| `Variant` | String | `none` | Color variant. |
-| `TrackColor` | Color | `0` | Custom track background color. |
-| `ProgressColor` | Color | `0` | Custom progress fill color. |
-| `ThumbColor` | Color | `0` | Custom thumb knob color. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `ShowFill` | Boolean | `True` | Show progress fill from min to thumb position. |
-| `RTL` | Boolean | `False` | Right-to-left progress direction (--range-dir:-1 parity). |
-| `Visible` | Boolean | `True` | Visible state. |
-| `DisallowParentIntercept` | Boolean | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
-| `Required` | Boolean | `False` | Whether the value must be greater than the minimum value. |
-| `LabelAbove` | String | `` | Label text displayed above the range slider. |
-| `LabelVisible` | Boolean | `False` | Whether the label above is visible. |
-| `HintText` | String | `` | Helper text displayed below the range slider. |
-| `ErrorText` | String | `` | Text displayed below the range slider when in the error validation state. |
-| `ShowValue` | Boolean | `False` | Show a right-aligned live value readout above the slider. |
-| `ValuePrefix` | String | `` | Text shown before the value (e.g. $). |
-| `ValueSuffix` | String | `` | Text shown after the value (e.g. %, px, s). |
-| `IconLeft` | String | `` | Left-side (prepend) SVG icon asset name. Tapping decrements by Step. |
-| `IconRight` | String | `` | Right-side (append) SVG icon asset name. Tapping increments by Step. |
-| `IconSize` | Int | `0` | Icon size in dip. 0 = auto-scale based on Size (matches thumb). |
-| `ShowTooltip` | Boolean | `False` | Show a tooltip with the current value above the thumb. |
-| `TooltipPosition` | String | `top` | Tooltip position relative to the thumb. |
-| `TooltipOpen` | Boolean | `False` | When True, tooltip stays permanently visible. When False, tooltip shows transiently during drag / on value change then fades out. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `MinValue` | `Int` | `0` | Minimum slider value. |
+| `MaxValue` | `Int` | `100` | Maximum slider value. |
+| `Value` | `Int` | `40` | Current slider value. |
+| `StepValue` | `Int` | `1` | Step increment (0 for continuous). |
+| `Size` | `String` | `md` | Size variant. |
+| `Variant` | `String` | `none` | Color variant. |
+| `TrackColor` | `Color` | `0` | Custom track background color. |
+| `ProgressColor` | `Color` | `0` | Custom progress fill color. |
+| `ThumbColor` | `Color` | `0` | Custom thumb knob color. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `ShowFill` | `Boolean` | `True` | Show progress fill from min to thumb position. |
+| `RTL` | `Boolean` | `False` | Right-to-left progress direction (--range-dir:-1 parity). |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `DisallowParentIntercept` | `Boolean` | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
+| `Required` | `Boolean` | `False` | Whether the value must be greater than the minimum value. |
+| `LabelAbove` | `String` | `-` | Label text displayed above the range slider. |
+| `LabelVisible` | `Boolean` | `False` | Whether the label above is visible. |
+| `HintText` | `String` | `-` | Helper text displayed below the range slider. |
+| `ErrorText` | `String` | `-` | Text displayed below the range slider when in the error validation state. |
+| `ShowValue` | `Boolean` | `False` | Show a right-aligned live value readout above the slider. |
+| `ValuePrefix` | `String` | `-` | Text shown before the value (e.g. $). |
+| `ValueSuffix` | `String` | `-` | Text shown after the value (e.g. %, px, s). |
+| `IconLeft` | `String` | `-` | Left-side (prepend) SVG icon asset name. Tapping decrements by Step. |
+| `IconRight` | `String` | `-` | Right-side (append) SVG icon asset name. Tapping increments by Step. |
+| `IconSize` | `Int` | `0` | Icon size in dip. 0 = auto-scale based on Size (matches thumb). |
+| `ShowTooltip` | `Boolean` | `False` | Show a tooltip with the current value above the thumb. |
+| `TooltipPosition` | `String` | `top` | Tooltip position relative to the thumb. |
+| `TooltipOpen` | `Boolean` | `False` | When True, tooltip stays permanently visible. When False, tooltip shows transiently during drag / on value change then fades out. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7698,8 +7650,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyRating
 
 ### Events
@@ -7709,28 +7659,28 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Value` | Float | `0` | Current rating value (0 = no selection, use 0.5 for half stars). |
-| `MaxValue` | Int | `5` | Maximum number of rating items. |
-| `Size` | String | `md` | Size variant (rating-xs through rating-xl). |
-| `Variant` | String | `none` | Color variant. |
-| `IconStyle` | String | `star-2` | Icon mask shape. |
-| `Half` | Boolean | `False` | Enable half-star increments (rating-half parity). |
-| `AllowClear` | Boolean | `False` | Allow clearing the rating by selecting same value (rating-hidden parity). |
-| `ReadOnly` | Boolean | `False` | Read-only mode - no interaction, display only. |
-| `Required` | Boolean | `False` | Whether a rating value greater than 0 is required. |
-| `ActiveColor` | Color | `0` | Custom color for active/filled items (0 = theme default bg-base-content). |
-| `InactiveColor` | Color | `0` | Custom color for inactive/empty items (0 = theme default opacity-20). |
-| `Gap` | Int | `4` | Gap between items in dip (maps to gap-1 ~ 4dip). |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `LabelAbove` | String | `` | Label text displayed above the rating. |
-| `LabelVisible` | Boolean | `False` | Whether the label above is visible. |
-| `HintText` | String | `` | Helper text displayed below the rating. |
-| `ErrorText` | String | `` | Text displayed below the rating when in the error validation state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Value` | `Float` | `0` | Current rating value (0 = no selection, use 0.5 for half stars). |
+| `MaxValue` | `Int` | `5` | Maximum number of rating items. |
+| `Size` | `String` | `md` | Size variant (rating-xs through rating-xl). |
+| `Variant` | `String` | `none` | Color variant. |
+| `IconStyle` | `String` | `star-2` | Icon mask shape. |
+| `Half` | `Boolean` | `False` | Enable half-star increments (rating-half parity). |
+| `AllowClear` | `Boolean` | `False` | Allow clearing the rating by selecting same value (rating-hidden parity). |
+| `ReadOnly` | `Boolean` | `False` | Read-only mode - no interaction, display only. |
+| `Required` | `Boolean` | `False` | Whether a rating value greater than 0 is required. |
+| `ActiveColor` | `Color` | `0` | Custom color for active/filled items (0 = theme default bg-base-content). |
+| `InactiveColor` | `Color` | `0` | Custom color for inactive/empty items (0 = theme default opacity-20). |
+| `Gap` | `Int` | `4` | Gap between items in dip (maps to gap-1 ~ 4dip). |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `LabelAbove` | `String` | `-` | Label text displayed above the rating. |
+| `LabelVisible` | `Boolean` | `False` | Whether the label above is visible. |
+| `HintText` | `String` | `-` | Helper text displayed below the rating. |
+| `ErrorText` | `String` | `-` | Text displayed below the rating when in the error validation state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -7805,8 +7755,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyRow
 
 ### Events
@@ -7816,19 +7764,19 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Spacing` | Int | `12` | Horizontal spacing between child elements in dip. |
-| `PaddingLeft` | Int | `0` | Left padding in dip. |
-| `PaddingTop` | Int | `0` | Top padding in dip. |
-| `PaddingRight` | Int | `0` | Right padding in dip. |
-| `PaddingBottom` | Int | `0` | Bottom padding in dip. |
-| `HorizontalAlignment` | String | `Start` | Horizontal gravity alignment. |
-| `VerticalAlignment` | String | `Center` | Vertical gravity alignment. |
-| `BackgroundColor` | Color | `0x00000000` | Background color. |
-| `WeightSum` | Float | `-1` | Optional total weight sum (-1 = automatic). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Spacing` | `Int` | `12` | Horizontal spacing between child elements in dip. |
+| `PaddingLeft` | `Int` | `0` | Left padding in dip. |
+| `PaddingTop` | `Int` | `0` | Top padding in dip. |
+| `PaddingRight` | `Int` | `0` | Right padding in dip. |
+| `PaddingBottom` | `Int` | `0` | Bottom padding in dip. |
+| `HorizontalAlignment` | `String` | `Start` | Horizontal gravity alignment. |
+| `VerticalAlignment` | `String` | `Center` | Vertical gravity alignment. |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color. |
+| `WeightSum` | `Float` | `-1` | Optional total weight sum (-1 = automatic). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `getRowHeight As Int`
 - `setStaging(Host As B4XView)`
@@ -7862,8 +7810,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getNativeLayout As JavaObject`
 - `getChildCount As Int`
 
----
-
 ## B4XDaisyScaffold
 
 ### Events
@@ -7874,22 +7820,22 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `NavbarHeight` | Int | `56` | Top navbar height in dip. |
-| `HasNavbar` | Boolean | `True` | Show top navbar. |
-| `Title` | String | `Title` | Top navbar title. |
-| `Variant` | String | `base-100` | Navbar color variant. |
-| `WithBackNavigation` | Boolean | `False` | Show back navigation button. |
-| `BottomBarHeight` | Int | `64` | Bottom dock / bar height in dip. |
-| `HasBottomBar` | Boolean | `False` | Show bottom dock / bar. |
-| `HasFab` | Boolean | `False` | Show floating action button. |
-| `FabSize` | Int | `56` | Floating action button size in dip. |
-| `FabMargin` | Int | `16` | Floating action button margin from corner in dip. |
-| `BodyPadding` | Int | `16` | Padding around scrollable body column in dip. |
-| `BodySpacing` | Int | `12` | Vertical spacing between body elements in dip. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `NavbarHeight` | `Int` | `56` | Top navbar height in dip. |
+| `HasNavbar` | `Boolean` | `True` | Show top navbar. |
+| `Title` | `String` | `Title` | Top navbar title. |
+| `Variant` | `String` | `base-100` | Navbar color variant. |
+| `WithBackNavigation` | `Boolean` | `False` | Show back navigation button. |
+| `BottomBarHeight` | `Int` | `64` | Bottom dock / bar height in dip. |
+| `HasBottomBar` | `Boolean` | `False` | Show bottom dock / bar. |
+| `HasFab` | `Boolean` | `False` | Show floating action button. |
+| `FabSize` | `Int` | `56` | Floating action button size in dip. |
+| `FabMargin` | `Int` | `16` | Floating action button margin from corner in dip. |
+| `BodyPadding` | `Int` | `16` | Padding around scrollable body column in dip. |
+| `BodySpacing` | `Int` | `12` | Vertical spacing between body elements in dip. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String) As B4XDaisyScaffold`
 - `DesignerCreateView(Base As Object, lblText As Label, Props As Map)`
@@ -7929,13 +7875,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getTag As Object`
 - `setTag(Tag As Object)`
 
----
-
 ## B4XDaisySegment
-
-### Types
-
-- `SegmentButtonConfig (Value As String, Text As String, IconPath As String, Layout As String, Disabled As Boolean, ButtonView As B4XView, lblText As Label, svgIcon As B4XDaisySvgIcon, bInitialized As Boolean, MeasuredWidth As Int, HasCustomTextColor As Boolean, CustomTextColor As Int, HasCustomIconColor As Boolean, CustomIconColor As Int, HasCustomButtonColor As Boolean, CustomButtonColor As Int)`
 
 ### Events
 
@@ -7943,18 +7883,18 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `BackgroundColor` | String | `none` | Background theme variant or custom color. |
-| `ActiveColor` | String | `none` | Active button text/icon theme variant color. |
-| `ButtonLayout` | String | `icon-start` | The layout position of icon relative to label. |
-| `Scrollable` | Boolean | `False` | Enables horizontal scrolling for buttons. |
-| `ButtonSize` | String | `md` | Button size (xs, sm, md, lg, xl). |
-| `Rounded` | String | `md` | Container corner radius mode. |
-| `Shadow` | String | `none` | Drop shadow elevation level. |
-| `Disabled` | Boolean | `False` | Blocks interactions with the control. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `BackgroundColor` | `String` | `none` | Background theme variant or custom color. |
+| `ActiveColor` | `String` | `none` | Active button text/icon theme variant color. |
+| `ButtonLayout` | `String` | `icon-start` | The layout position of icon relative to label. |
+| `Scrollable` | `Boolean` | `False` | Enables horizontal scrolling for buttons. |
+| `ButtonSize` | `String` | `md` | Button size (xs, sm, md, lg, xl). |
+| `Rounded` | `String` | `md` | Container corner radius mode. |
+| `Shadow` | `String` | `none` | Drop shadow elevation level. |
+| `Disabled` | `Boolean` | `False` | Blocks interactions with the control. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8008,8 +7948,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisySelect
 
 ### Events
@@ -8019,26 +7957,26 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Variant` | String | `none` | DaisyUI color variant applied to border and focus outline. |
-| `Size` | String | `md` | DaisyUI size variant controlling height and font-size. |
-| `Placeholder` | String | `Pick an option` | Placeholder text shown when no item is selected. |
-| `LabelAbove` | String | `` | Optional label text displayed above the select trigger. |
-| `HintText` | String | `` | Helper text displayed below the select trigger. |
-| `Required` | Boolean | `False` | Whether an option must be selected. |
-| `ErrorText` | String | `` | Error text displayed below the select when validation fails. |
-| `Radius` | String | `theme` | Corner radius token for the select trigger. |
-| `Enabled` | Boolean | `True` | Whether the select is enabled. |
-| `Visible` | Boolean | `True` | Controls view visibility. |
-| `BackgroundColor` | Color | `0x00000000` | Override background color for the trigger. |
-| `TextColor` | Color | `0x00000000` | Override text color for the selected value. |
-| `Shadow` | String | `none` | Elevation shadow level for the trigger. |
-| `Alpha` | Float | `1.0` | View opacity from 0 (invisible) to 1 (fully opaque). |
-| `MaxDropdownRows` | Int | `5` | Maximum number of visible rows in the dropdown before scrolling. |
-| `ActiveColor` | String | `none` | Variant applied to the background and content color of the selected item in the dropdown. none = follow Variant. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Variant` | `String` | `none` | DaisyUI color variant applied to border and focus outline. |
+| `Size` | `String` | `md` | DaisyUI size variant controlling height and font-size. |
+| `Placeholder` | `String` | `Pick an option` | Placeholder text shown when no item is selected. |
+| `LabelAbove` | `String` | `-` | Optional label text displayed above the select trigger. |
+| `HintText` | `String` | `-` | Helper text displayed below the select trigger. |
+| `Required` | `Boolean` | `False` | Whether an option must be selected. |
+| `ErrorText` | `String` | `-` | Error text displayed below the select when validation fails. |
+| `Radius` | `String` | `theme` | Corner radius token for the select trigger. |
+| `Enabled` | `Boolean` | `True` | Whether the select is enabled. |
+| `Visible` | `Boolean` | `True` | Controls view visibility. |
+| `BackgroundColor` | `Color` | `0x00000000` | Override background color for the trigger. |
+| `TextColor` | `Color` | `0x00000000` | Override text color for the selected value. |
+| `Shadow` | `String` | `none` | Elevation shadow level for the trigger. |
+| `Alpha` | `Float` | `1.0` | View opacity from 0 (invisible) to 1 (fully opaque). |
+| `MaxDropdownRows` | `Int` | `5` | Maximum number of visible rows in the dropdown before scrolling. |
+| `ActiveColor` | `String` | `none` | Variant applied to the background and content color of the selected item in the dropdown. none = follow Variant. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8125,8 +8063,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisySheetModal
 
 ### Events
@@ -8142,37 +8078,37 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `IsOpen` | Boolean | `False` | Controls the presentation state of the modal. |
-| `CanDismiss` | Boolean | `True` | Whether the modal can be dismissed by the user (replaces swipeToClose). |
-| `BackdropDismiss` | Boolean | `True` | If true, clicking the backdrop will dismiss the modal. |
-| `Animated` | Boolean | `True` | If true, the modal will animate in and out. |
-| `Duration` | Int | `300, MinRange: 0, MaxRange: 3000` | Duration (ms) of the open/close slide animation. 0 = instant. |
-| `ScaleBackground` | Boolean | `False` | If true and PresentingView is set, the presenting view scales back (iOS card-modal effect) behind the sheet. |
-| `BackgroundScale` | Float | `0.94` | Target scale of the presenting view when fully receded (1.0 = none, 0.94 = 94%). |
-| `BackgroundCornerRadius` | Int | `18, MinRange: 0, MaxRange: 64` | Top corner radius (dip) applied to the presenting view. |
-| `BackgroundTranslateY` | Int | `12, MinRange: 0, MaxRange: 200` | Downward shift (dip) of the presenting view when fully receded. |
-| `BackgroundDim` | Float | `0.08` | Dim amount (0 = none, 1 = full) applied to the presenting view. |
-| `BackgroundShadow` | Boolean | `False` | If true, casts an elevation shadow around the receded presenting view. |
-| `BackgroundColor` | Color | `0xFFFFFFFF` | Modal background color. |
-| `Rounded` | String | `box` | Border radius of the modal. |
-| `Breakpoints` | String | `0,0.5,1.0` | Comma-separated list of snapping ratios from 0.0 to 1.0. |
-| `InitialBreakpoint` | Float | `0.5` | Ratio of page height shown when presented. Must exist in Breakpoints. |
-| `BackdropBreakpoint` | Float | `0.0` | Ratio of height above which backdrop is active. |
-| `Handle` | Boolean | `True` | Shows a drag handle at the top of the sheet. |
-| `HandleBehavior` | String | `none` | Behavior on clicking the handle. |
-| `BackdropOpacity` | Int | `40, MinRange: 0, MaxRange: 100` | Backdrop opacity percentage. |
-| `BorderColor` | Color | `0x00000000` | Content box border color. |
-| `BorderWidth` | Int | `0` | Content box border width. |
-| `Width` | String | `w-full` | Tailwind width token or size. |
-| `Height` | String | `h-[400px]` | Tailwind height token or size. |
-| `AutoHeight` | Boolean | `True` | Automatically grow height to fit content children. |
-| `ExpandToScroll` | Boolean | `True` | If true, content may scroll inside the sheet and gestures switch between scrolling and dragging. |
-| `ScrollBehavior` | String | `auto` | auto = scroll when scrollable else drag sheet; drag = always drag sheet; scroll = always scroll content. Only used when ExpandToScroll is true. |
-| `NestedScrollEnabled` | Boolean | `True` | When scrolling reaches the top, continued pull-down hands off to sheet dragging (Ionic-style nested scroll). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `IsOpen` | `Boolean` | `False` | Controls the presentation state of the modal. |
+| `CanDismiss` | `Boolean` | `True` | Whether the modal can be dismissed by the user (replaces swipeToClose). |
+| `BackdropDismiss` | `Boolean` | `True` | If true, clicking the backdrop will dismiss the modal. |
+| `Animated` | `Boolean` | `True` | If true, the modal will animate in and out. |
+| `Duration` | `Int` | `300, MinRange: 0, MaxRange: 3000` | Duration (ms) of the open/close slide animation. 0 = instant. |
+| `ScaleBackground` | `Boolean` | `False` | If true and PresentingView is set, the presenting view scales back (iOS card-modal effect) behind the sheet. |
+| `BackgroundScale` | `Float` | `0.94` | Target scale of the presenting view when fully receded (1.0 = none, 0.94 = 94%). |
+| `BackgroundCornerRadius` | `Int` | `18, MinRange: 0, MaxRange: 64` | Top corner radius (dip) applied to the presenting view. |
+| `BackgroundTranslateY` | `Int` | `12, MinRange: 0, MaxRange: 200` | Downward shift (dip) of the presenting view when fully receded. |
+| `BackgroundDim` | `Float` | `0.08` | Dim amount (0 = none, 1 = full) applied to the presenting view. |
+| `BackgroundShadow` | `Boolean` | `False` | If true, casts an elevation shadow around the receded presenting view. |
+| `BackgroundColor` | `Color` | `0xFFFFFFFF` | Modal background color. |
+| `Rounded` | `String` | `box` | Border radius of the modal. |
+| `Breakpoints` | `String` | `0,0.5,1.0` | Comma-separated list of snapping ratios from 0.0 to 1.0. |
+| `InitialBreakpoint` | `Float` | `0.5` | Ratio of page height shown when presented. Must exist in Breakpoints. |
+| `BackdropBreakpoint` | `Float` | `0.0` | Ratio of height above which backdrop is active. |
+| `Handle` | `Boolean` | `True` | Shows a drag handle at the top of the sheet. |
+| `HandleBehavior` | `String` | `none` | Behavior on clicking the handle. |
+| `BackdropOpacity` | `Int` | `40, MinRange: 0, MaxRange: 100` | Backdrop opacity percentage. |
+| `BorderColor` | `Color` | `0x00000000` | Content box border color. |
+| `BorderWidth` | `Int` | `0` | Content box border width. |
+| `Width` | `String` | `w-full` | Tailwind width token or size. |
+| `Height` | `String` | `h-[400px]` | Tailwind height token or size. |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow height to fit content children. |
+| `ExpandToScroll` | `Boolean` | `True` | If true, content may scroll inside the sheet and gestures switch between scrolling and dragging. |
+| `ScrollBehavior` | `String` | `auto` | auto = scroll when scrollable else drag sheet; drag = always drag sheet; scroll = always scroll content. Only used when ExpandToScroll is true. |
+| `NestedScrollEnabled` | `Boolean` | `True` | When scrolling reaches the top, continued pull-down hands off to sheet dragging (Ionic-style nested scroll). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -8267,8 +8203,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyShineButton
 
 ### Events
@@ -8278,29 +8212,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Shape` | String | `heart` | Built-in shape or custom SVG asset |
-| `Size` | String | `md` | DaisyUI size token (xs=28dip, sm=36dip, md=48dip, lg=64dip, xl=80dip) |
-| `CustomSize` | Int | `0` | Custom width/height in dip (overrides Size token when > 0) |
-| `Variant` | String | `primary` | Semantic color variant for checked state |
-| `SvgAsset` | String | `` | SVG file name from File.DirAssets (used when Shape=svg or to override shape) |
-| `Checked` | Boolean | `False` | Initial checked state |
-| `BtnColor` | Color | `0xFF9CA3AF` | Unchecked icon color |
-| `BtnFillColor` | Color | `0x00FFFFFF` | Override checked fill color (0 = auto from Variant) |
-| `BigShineColor` | Color | `0x00FFFFFF` | Main burst particle color (0 = auto) |
-| `SmallShineColor` | Color | `0x00FFFFFF` | Secondary sparkle color (0 = auto) |
-| `AllowRandomColor` | Boolean | `True` | Enables multi-colored burst particles |
-| `EnableFlashing` | Boolean | `False` | Flashes random colors during burst |
-| `AnimDuration` | Int | `1500` | Particle burst duration in ms |
-| `ClickAnimDuration` | Int | `200` | Button press bounce duration in ms |
-| `ShineCount` | Int | `7` | Number of starburst particles |
-| `ShineTurnAngle` | Float | `20` | Rotation angle for flying particles |
-| `ShineDistanceMultiple` | Float | `1.5` | Particle spread radius multiplier |
-| `Visible` | Boolean | `True` | Show or hide component |
-| `Clickable` | Boolean | `True` | Enable or disable touch events |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Shape` | `String` | `heart` | Built-in shape or custom SVG asset |
+| `Size` | `String` | `md` | DaisyUI size token (xs=28dip, sm=36dip, md=48dip, lg=64dip, xl=80dip) |
+| `CustomSize` | `Int` | `0` | Custom width/height in dip (overrides Size token when > 0) |
+| `Variant` | `String` | `primary` | Semantic color variant for checked state |
+| `SvgAsset` | `String` | `-` | SVG file name from File.DirAssets (used when Shape=svg or to override shape) |
+| `Checked` | `Boolean` | `False` | Initial checked state |
+| `BtnColor` | `Color` | `0xFF9CA3AF` | Unchecked icon color |
+| `BtnFillColor` | `Color` | `0x00FFFFFF` | Override checked fill color (0 = auto from Variant) |
+| `BigShineColor` | `Color` | `0x00FFFFFF` | Main burst particle color (0 = auto) |
+| `SmallShineColor` | `Color` | `0x00FFFFFF` | Secondary sparkle color (0 = auto) |
+| `AllowRandomColor` | `Boolean` | `True` | Enables multi-colored burst particles |
+| `EnableFlashing` | `Boolean` | `False` | Flashes random colors during burst |
+| `AnimDuration` | `Int` | `1500` | Particle burst duration in ms |
+| `ClickAnimDuration` | `Int` | `200` | Button press bounce duration in ms |
+| `ShineCount` | `Int` | `7` | Number of starburst particles |
+| `ShineTurnAngle` | `Float` | `20` | Rotation angle for flying particles |
+| `ShineDistanceMultiple` | `Float` | `1.5` | Particle spread radius multiplier |
+| `Visible` | `Boolean` | `True` | Show or hide component |
+| `Clickable` | `Boolean` | `True` | Enable or disable touch events |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8365,8 +8299,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisySignature
 
 ### Events
@@ -8380,46 +8312,46 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Signature` | Fieldset legend text |
-| `LegendSize` | String | `theme` | Legend text size token |
-| `LegendBold` | Boolean | `False` | Render the fieldset legend caption in bold |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip |
-| `AutoHeight` | Boolean | `True` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `Required` | Boolean | `False` | Whether a signature is required |
-| `HintText` | String | `` | Helper text displayed below the group |
-| `ErrorText` | String | `` | Error text displayed below the group when validation fails |
-| `PenColor` | Color | `0xFF000000` | Color used to draw the lines |
-| `PadBackgroundColor` | Color | `0xFFFFFFFF` | Signature canvas background (0 = transparent) |
-| `MinWidth` | Float | `1.5` | Minimum width of a line |
-| `MaxWidth` | Float | `4.0` | Maximum width of a line |
-| `VelocityFilterWeight` | Float | `0.7` | Weight used to modify velocity |
-| `BitMapFormat` | String | `png` | Format of the exported signature bitmap |
-| `BitMapQuality` | Int | `100` | Quality of the exported signature bitmap (0-100) |
-| `DisallowParentIntercept` | Boolean | `True` | Prevent parent scroll containers from stealing touch gestures |
-| `StrokeCap` | String | `ROUND` | Shape of line endpoints |
-| `StrokeJoin` | String | `ROUND` | Shape at line segment corners |
-| `PadEnabled` | Boolean | `True` | Enables or disables drawing on the pad |
-| `PadVisible` | Boolean | `True` | Shows or hides the pad |
-| `MinHeight` | Int | `150` | Minimum signature pad height in dip |
-| `HintColor` | Color | `0x00000000` | Watermark hint text color (0 = theme) |
-| `ClearButtonVisible` | Boolean | `True` | Show the clear button below the pad |
-| `ClearButtonText` | String | `Clear` | Text of the clear button |
-| `SaveButtonVisible` | Boolean | `True` | Show the save button below the pad |
-| `SaveButtonText` | String | `Save` | Text of the save button |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Signature` | Fieldset legend text |
+| `LegendSize` | `String` | `theme` | Legend text size token |
+| `LegendBold` | `Boolean` | `False` | Render the fieldset legend caption in bold |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `Required` | `Boolean` | `False` | Whether a signature is required |
+| `HintText` | `String` | `-` | Helper text displayed below the group |
+| `ErrorText` | `String` | `-` | Error text displayed below the group when validation fails |
+| `PenColor` | `Color` | `0xFF000000` | Color used to draw the lines |
+| `PadBackgroundColor` | `Color` | `0xFFFFFFFF` | Signature canvas background (0 = transparent) |
+| `MinWidth` | `Float` | `1.5` | Minimum width of a line |
+| `MaxWidth` | `Float` | `4.0` | Maximum width of a line |
+| `VelocityFilterWeight` | `Float` | `0.7` | Weight used to modify velocity |
+| `BitMapFormat` | `String` | `png` | Format of the exported signature bitmap |
+| `BitMapQuality` | `Int` | `100` | Quality of the exported signature bitmap (0-100) |
+| `DisallowParentIntercept` | `Boolean` | `True` | Prevent parent scroll containers from stealing touch gestures |
+| `StrokeCap` | `String` | `ROUND` | Shape of line endpoints |
+| `StrokeJoin` | `String` | `ROUND` | Shape at line segment corners |
+| `PadEnabled` | `Boolean` | `True` | Enables or disables drawing on the pad |
+| `PadVisible` | `Boolean` | `True` | Shows or hides the pad |
+| `MinHeight` | `Int` | `150` | Minimum signature pad height in dip |
+| `HintColor` | `Color` | `0x00000000` | Watermark hint text color (0 = theme) |
+| `ClearButtonVisible` | `Boolean` | `True` | Show the clear button below the pad |
+| `ClearButtonText` | `String` | `Clear` | Text of the clear button |
+| `SaveButtonVisible` | `Boolean` | `True` | Show the save button below the pad |
+| `SaveButtonText` | `String` | `Save` | Text of the save button |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8535,8 +8467,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `RemoveViewFromParent`
 - `Release`
 
----
-
 ## B4XDaisySignaturePad
 
 ### Events
@@ -8547,29 +8477,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `PenColor` | Color | `0xFF000000` | Color used to draw the lines. |
-| `BackgroundColor` | Color | `0xFFFFFFFF` | Canvas background color (0 uses theme/transparent). |
-| `MinWidth` | Float | `1.5` | Minimum width of a line. |
-| `MaxWidth` | Float | `4.0` | Maximum width of a line. |
-| `VelocityFilterWeight` | Float | `0.7` | Weight used to modify velocity. |
-| `Variant` | String | `none` | Semantic variant for the border. |
-| `Rounded` | String | `theme` | Border radius token. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `BitMapFormat` | String | `png` | Format of the exported signature bitmap (png, jpg, webp, bmp). |
-| `BitMapQuality` | Int | `100` | Quality of the exported signature bitmap (0-100). |
-| `DisallowParentIntercept` | Boolean | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
-| `StrokeCap` | String | `ROUND` | Shape of line endpoints - ROUND gives a natural pen feel, BUTT is flat, SQUARE extends slightly past the end. |
-| `StrokeJoin` | String | `ROUND` | Shape at line segment corners - ROUND gives smooth curves, MITER is sharp, BEVEL is flat. |
-| `Enabled` | Boolean | `True` | Enables or disables drawing. |
-| `Visible` | Boolean | `True` | Shows or hides the component. |
-| `FieldsetMode` | Boolean | `False` | When True, disable own border/background/shadow so a fieldset wrapper can provide them. |
-| `MinHeight` | Int | `150` | Minimum height in dip when used standalone. |
-| `HintText` | String | `` | Watermark text shown when empty. |
-| `HintColor` | Color | `0x00000000` | Watermark text color (0 = theme text color at 40%). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `PenColor` | `Color` | `0xFF000000` | Color used to draw the lines. |
+| `BackgroundColor` | `Color` | `0xFFFFFFFF` | Canvas background color (0 uses theme/transparent). |
+| `MinWidth` | `Float` | `1.5` | Minimum width of a line. |
+| `MaxWidth` | `Float` | `4.0` | Maximum width of a line. |
+| `VelocityFilterWeight` | `Float` | `0.7` | Weight used to modify velocity. |
+| `Variant` | `String` | `none` | Semantic variant for the border. |
+| `Rounded` | `String` | `theme` | Border radius token. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `BitMapFormat` | `String` | `png` | Format of the exported signature bitmap (png, jpg, webp, bmp). |
+| `BitMapQuality` | `Int` | `100` | Quality of the exported signature bitmap (0-100). |
+| `DisallowParentIntercept` | `Boolean` | `True` | Prevent parent scroll containers from stealing touch gestures on Android. |
+| `StrokeCap` | `String` | `ROUND` | Shape of line endpoints - ROUND gives a natural pen feel, BUTT is flat, SQUARE extends slightly past the end. |
+| `StrokeJoin` | `String` | `ROUND` | Shape at line segment corners - ROUND gives smooth curves, MITER is sharp, BEVEL is flat. |
+| `Enabled` | `Boolean` | `True` | Enables or disables drawing. |
+| `Visible` | `Boolean` | `True` | Shows or hides the component. |
+| `FieldsetMode` | `Boolean` | `False` | When True, disable own border/background/shadow so a fieldset wrapper can provide them. |
+| `MinHeight` | `Int` | `150` | Minimum height in dip when used standalone. |
+| `HintText` | `String` | `-` | Watermark text shown when empty. |
+| `HintColor` | `Color` | `0x00000000` | Watermark text color (0 = theme text color at 40%). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8642,27 +8572,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyStack
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
-| `Height` | String | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
-| `Padding` | String | `` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
-| `Margin` | String | `` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
-| `Direction` | String | `bottom` | Daisy stack direction. |
-| `StepPrimary` | Int | `7` | Primary offset in dip used for the deepest layer. |
-| `StepSecondary` | Int | `3` | Secondary offset in dip used for the middle layer. |
-| `AutoFillLayers` | Boolean | `True` | Resize each child to fill its layer frame. |
-| `LayoutAnimationMs` | Int | `0` | Animation duration in milliseconds when relayout runs. |
-| `Rounded` | String | `rounded-box` | Corner radius token. |
-| `StrictDaisyParity` | Boolean | `True` | Use DaisyUI stack geometry and per-layer opacity (1.0, 0.9, 0.7). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-10` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
+| `Height` | `String` | `h-10` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
+| `Padding` | `String` | `-` | Tailwind/spacing padding utilities (eg p-2, px-3, 2) |
+| `Margin` | `String` | `-` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
+| `Direction` | `String` | `bottom` | Daisy stack direction. |
+| `StepPrimary` | `Int` | `7` | Primary offset in dip used for the deepest layer. |
+| `StepSecondary` | `Int` | `3` | Secondary offset in dip used for the middle layer. |
+| `AutoFillLayers` | `Boolean` | `True` | Resize each child to fill its layer frame. |
+| `LayoutAnimationMs` | `Int` | `0` | Animation duration in milliseconds when relayout runs. |
+| `Rounded` | `String` | `rounded-box` | Corner radius token. |
+| `StrictDaisyParity` | `Boolean` | `True` | Use DaisyUI stack geometry and per-layer opacity (1.0, 0.9, 0.7). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -8722,8 +8654,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyStat
 
 ### Events
@@ -8732,20 +8662,20 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Orientation` | String | `horizontal` | Layout orientation. |
-| `Shadow` | String | `none` | Elevation level. |
-| `Rounded` | String | `box` | Border radius token (none=0, selector=--radius-selector, field=--radius-field, box=--radius-box, full=9999dip). |
-| `BorderWidth` | String | `token` | Border width in dip, or "token" to use --border theme value, or "0" for none. |
-| `BorderColor` | String | `base-300` | Border color token. |
-| `Width` | String | `w-content` | Card width: empty = use AddToParent width, "w-content" = shrink-wrap to content, or a number (dip). |
-| `Height` | String | `` | Card height: empty or "h-content" = driven by tallest item, or a number (dip) to force a fixed height. |
-| `EqualWidths` | Boolean | `False` | Give every horizontal stat item the same width within the available width. |
-| `MaxWidth` | Int | `0` | Maximum available width in dip. 0 uses the width supplied to AddToParent. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Orientation` | `String` | `horizontal` | Layout orientation. |
+| `Shadow` | `String` | `none` | Elevation level. |
+| `Rounded` | `String` | `box` | Border radius token (none=0, selector=--radius-selector, field=--radius-field, box=--radius-box, full=9999dip). |
+| `BorderWidth` | `String` | `token` | Border width in dip, or "token" to use --border theme value, or "0" for none. |
+| `BorderColor` | `String` | `base-300` | Border color token. |
+| `Width` | `String` | `w-content` | Card width: empty = use AddToParent width, "w-content" = shrink-wrap to content, or a number (dip). |
+| `Height` | `String` | `-` | Card height: empty or "h-content" = driven by tallest item, or a number (dip) to force a fixed height. |
+| `EqualWidths` | `Boolean` | `False` | Give every horizontal stat item the same width within the available width. |
+| `MaxWidth` | `Int` | `0` | Maximum available width in dip. 0 uses the width supplied to AddToParent. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8793,8 +8723,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyStatItem
 
 ### Events
@@ -8803,33 +8731,33 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Title` | String | `` | The stat title. |
-| `Value` | String | `` | The stat value. |
-| `Description` | String | `` | The stat description. |
-| `ValueColor` | String | `none` | Text color variant for the value label. |
-| `DescriptionColor` | String | `none` | Text color variant for the description label. |
-| `Variant` | String | `none` | Background color variant. |
-| `FigureType` | String | `none` | Type of figure to display in the figure slot. |
-| `FigureSource` | String | `` | SVG asset filename, image path, or initial radial value. |
-| `FigureSize` | Int | `48` | Size of the figure in dip. |
-| `FigureColor` | String | `none` | Color variant for the figure. |
-| `Padding` | String | `px-6 py-4` | Tailwind padding utilities (e.g. px-6 py-4). |
-| `GapX` | Int | `16` | Gap between text column and figure (in dip). |
-| `CenterItems` | Boolean | `False` | Center align all items. |
-| `StartFrom` | Float | `0` | Count-up start value. |
-| `Prefix` | String | `` | Text before the value (e.g. $). |
-| `Suffix` | String | `` | Text after the value (e.g. %, px). |
-| `Separator` | String | `,` | Thousands grouping separator (used when Use Grouping is on). |
-| `Decimal` | String | `.` | Decimal separator character. |
-| `DecimalPlaces` | Int | `0` | Number of decimal places. |
-| `UseGrouping` | Boolean | `True` | Enable thousands grouping separator. |
-| `Animated` | Boolean | `False` | Animate the value from Start From to Value. |
-| `Duration` | Int | `2` | Count-up duration in seconds. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Title` | `String` | `-` | The stat title. |
+| `Value` | `String` | `-` | The stat value. |
+| `Description` | `String` | `-` | The stat description. |
+| `ValueColor` | `String` | `none` | Text color variant for the value label. |
+| `DescriptionColor` | `String` | `none` | Text color variant for the description label. |
+| `Variant` | `String` | `none` | Background color variant. |
+| `FigureType` | `String` | `none` | Type of figure to display in the figure slot. |
+| `FigureSource` | `String` | `-` | SVG asset filename, image path, or initial radial value. |
+| `FigureSize` | `Int` | `48` | Size of the figure in dip. |
+| `FigureColor` | `String` | `none` | Color variant for the figure. |
+| `Padding` | `String` | `px-6 py-4` | Tailwind padding utilities (e.g. px-6 py-4). |
+| `GapX` | `Int` | `16` | Gap between text column and figure (in dip). |
+| `CenterItems` | `Boolean` | `False` | Center align all items. |
+| `StartFrom` | `Float` | `0` | Count-up start value. |
+| `Prefix` | `String` | `-` | Text before the value (e.g. $). |
+| `Suffix` | `String` | `-` | Text after the value (e.g. %, px). |
+| `Separator` | `String` | `,` | Thousands grouping separator (used when Use Grouping is on). |
+| `Decimal` | `String` | `.` | Decimal separator character. |
+| `DecimalPlaces` | `Int` | `0` | Number of decimal places. |
+| `UseGrouping` | `Boolean` | `True` | Enable thousands grouping separator. |
+| `Animated` | `Boolean` | `False` | Animate the value from Start From to Value. |
+| `Duration` | `Int` | `2` | Count-up duration in seconds. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8917,28 +8845,30 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 
----
-
 ## B4XDaisyStatus
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `` | Optional width token (Tailwind/CSS). Leave empty to use Size token. |
-| `Height` | String | `` | Optional height token (Tailwind/CSS). Leave empty to use Size token. |
-| `Size` | String | `md` | Daisy status size token. |
-| `Variant` | String | `none` | Daisy semantic status color. |
-| `Animation` | String | `none` | Built-in status animation. |
-| `Padding` | String | `` | Optional padding utility token(s). |
-| `Margin` | String | `1` | Optional margin utility token(s). |
-| `Visible` | Boolean | `True` | Show or hide status view. |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override text color. |
-| `Depth` | Float | `-1` | Three-dimensional shadow depth. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `-` | Optional width token (Tailwind/CSS). Leave empty to use Size token. |
+| `Height` | `String` | `-` | Optional height token (Tailwind/CSS). Leave empty to use Size token. |
+| `Size` | `String` | `md` | Daisy status size token. |
+| `Variant` | `String` | `none` | Daisy semantic status color. |
+| `Animation` | `String` | `none` | Built-in status animation. |
+| `Padding` | `String` | `-` | Optional padding utility token(s). |
+| `Margin` | `String` | `1` | Optional margin utility token(s). |
+| `Visible` | `Boolean` | `True` | Show or hide status view. |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override text color. |
+| `Depth` | `Float` | `-1` | Three-dimensional shadow depth. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -8988,8 +8918,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisySteps
 
 ### Events
@@ -8998,23 +8926,23 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables or disables the component. |
-| `Visible` | Boolean | `True` | Shows or hides the component. |
-| `Orientation` | String | `horizontal` | Layout direction: horizontal (default) or vertical. |
-| `ActiveColor` | String | `primary` | Color variant for active/completed steps. |
-| `ActiveStep` | Int | `-1` | Index of the active step (0-based). Steps up to and including this index use ActiveColor. -1 means no active highlighting. |
-| `Padding` | String | `` | Tailwind padding tokens (e.g., p-4, px-2 py-1). |
-| `Margin` | String | `` | Tailwind margin tokens (e.g., m-4, mx-auto, mb-2). |
-| `CircleSize` | Int | `32` | Diameter of the step circle in dip. |
-| `StepGap` | Int | `0` | Extra spacing (in dip) added between steps. 0 keeps the default spacing. Widens step columns in horizontal orientation and step rows in vertical orientation. |
-| `Scrollable` | Boolean | `False` | Enables scrolling when steps overflow the container. Horizontal for horizontal orientation, vertical for vertical orientation. |
-| `ConnectOnClick` | Boolean | `False` | When True, clicking a step connects (fills) the connector lines and circles up to and including the clicked step by updating the active step index. |
-| `Width` | String | `w-full` | Tailwind size token or CSS size used as preferred width. |
-| `Height` | String | `h-auto` | Tailwind size token, CSS size, or h-auto. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables or disables the component. |
+| `Visible` | `Boolean` | `True` | Shows or hides the component. |
+| `Orientation` | `String` | `horizontal` | Layout direction: horizontal (default) or vertical. |
+| `ActiveColor` | `String` | `primary` | Color variant for active/completed steps. |
+| `ActiveStep` | `Int` | `-1` | Index of the active step (0-based). Steps up to and including this index use ActiveColor. -1 means no active highlighting. |
+| `Padding` | `String` | `-` | Tailwind padding tokens (e.g., p-4, px-2 py-1). |
+| `Margin` | `String` | `-` | Tailwind margin tokens (e.g., m-4, mx-auto, mb-2). |
+| `CircleSize` | `Int` | `32` | Diameter of the step circle in dip. |
+| `StepGap` | `Int` | `0` | Extra spacing (in dip) added between steps. 0 keeps the default spacing. Widens step columns in horizontal orientation and step rows in vertical orientation. |
+| `Scrollable` | `Boolean` | `False` | Enables scrolling when steps overflow the container. Horizontal for horizontal orientation, vertical for vertical orientation. |
+| `ConnectOnClick` | `Boolean` | `False` | When True, clicking a step connects (fills) the connector lines and circles up to and including the clicked step by updating the active step index. |
+| `Width` | `String` | `w-full` | Tailwind size token or CSS size used as preferred width. |
+| `Height` | `String` | `h-auto` | Tailwind size token, CSS size, or h-auto. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -9070,8 +8998,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisySvgIcon
 
 ### Events
@@ -9080,24 +9006,24 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `SvgAsset` | String | `` | SVG file name from assets or full local path |
-| `Width` | String | `w-6` | Tailwind size token or CSS size (eg w-6, 24px, 2rem) |
-| `Height` | String | `h-6` | Tailwind size token or CSS size (eg h-6, 24px, 2rem) |
-| `Color` | Color | `0xFF3B82F6` | Icon color used when Preserve Colors is False |
-| `PreserveColors` | Boolean | `False` | Keep original SVG colors instead of applying tint color |
-| `Padding` | Int | `0` | Inner padding in dip around the icon |
-| `BorderWidth` | Int | `0` | Border width in dip |
-| `BorderColor` | Color | `0x00000000` | Border color (transparent by default) |
-| `BackgroundColor` | Color | `0x00000000` | Background fill color (transparent by default) |
-| `Rounded` | String | `rounded-none` | Corner radius token. |
-| `Variant` | String | `none` | DaisyUI semantic color variant (sets icon color). |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `SvgContent` | String | `` | SVG inline string content. |
-| `SvgFile` | String | `` | SVG file name from assets. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `SvgAsset` | `String` | `-` | SVG file name from assets or full local path |
+| `Width` | `String` | `w-6` | Tailwind size token or CSS size (eg w-6, 24px, 2rem) |
+| `Height` | `String` | `h-6` | Tailwind size token or CSS size (eg h-6, 24px, 2rem) |
+| `Color` | `Color` | `0xFF3B82F6` | Icon color used when Preserve Colors is False |
+| `PreserveColors` | `Boolean` | `False` | Keep original SVG colors instead of applying tint color |
+| `Padding` | `Int` | `0` | Inner padding in dip around the icon |
+| `BorderWidth` | `Int` | `0` | Border width in dip |
+| `BorderColor` | `Color` | `0x00000000` | Border color (transparent by default) |
+| `BackgroundColor` | `Color` | `0x00000000` | Background fill color (transparent by default) |
+| `Rounded` | `String` | `rounded-none` | Corner radius token. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant (sets icon color). |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `SvgContent` | `String` | `-` | SVG inline string content. |
+| `SvgFile` | `String` | `-` | SVG file name from assets. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -9164,8 +9090,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisySwap
 
 ### Events
@@ -9175,23 +9099,23 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `SwapType` | String | `text` | Slot content type. For svg/avatar, On/Off/Indeterminate text values are file paths. |
-| `SwapStyle` | String | `none` | Visual effect style |
-| `State` | String | `off` | Swap state |
-| `OnText` | String | `ON` | Text shown in swap-on slot |
-| `OffText` | String | `OFF` | Text shown in swap-off slot |
-| `IndeterminateText` | String | `` | Text shown in indeterminate slot |
-| `OnColor` | Color | `0x00000000` | On slot text/icon color (0 = theme base-content) |
-| `OffColor` | Color | `0x00000000` | Off slot text/icon color (0 = theme base-content) |
-| `IndeterminateColor` | Color | `0x00000000` | Indeterminate slot text/icon color (0 = theme base-content) |
-| `TextSize` | String | `text-sm` | Tailwind text size token (eg text-xs, text-sm, text-lg, text-9xl, text-sm/6) |
-| `Width` | String | `w-12` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
-| `Height` | String | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
-| `Duration` | Int | `300` | Visibility animation in milliseconds |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `SwapType` | `String` | `text` | Slot content type. For svg/avatar, On/Off/Indeterminate text values are file paths. |
+| `SwapStyle` | `String` | `none` | Visual effect style |
+| `State` | `String` | `off` | Swap state |
+| `OnText` | `String` | `ON` | Text shown in swap-on slot |
+| `OffText` | `String` | `OFF` | Text shown in swap-off slot |
+| `IndeterminateText` | `String` | `-` | Text shown in indeterminate slot |
+| `OnColor` | `Color` | `0x00000000` | On slot text/icon color (0 = theme base-content) |
+| `OffColor` | `Color` | `0x00000000` | Off slot text/icon color (0 = theme base-content) |
+| `IndeterminateColor` | `Color` | `0x00000000` | Indeterminate slot text/icon color (0 = theme base-content) |
+| `TextSize` | `String` | `text-sm` | Tailwind text size token (eg text-xs, text-sm, text-lg, text-9xl, text-sm/6) |
+| `Width` | `String` | `w-12` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
+| `Height` | `String` | `h-12` | Tailwind size token or CSS size (eg h-12, 80px, 4em, 5rem) |
+| `Duration` | `Int` | `300` | Visibility animation in milliseconds |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -9257,8 +9181,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisySweetAlert
 
 ### Events
@@ -9267,43 +9189,43 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Title` | String | `Are you sure?` | The popup title. |
-| `Text` | String | `` | The popup body text. Blank by default; set explicitly when a prompt needs explanatory copy. |
-| `Icon` | String | `none` | Built-in icon type (loading shows a spinner). |
-| `IconColor` | Color | `0xFF545454` | Tint color for the SVG icon. |
-| `IconSize` | Int | `80` | Icon width/height in dip. |
-| `ShowConfirmButton` | Boolean | `True` | Show the confirm button. |
-| `ConfirmButtonText` | String | `OK` | Text for the confirm button. |
-| `ConfirmButtonColor` | Color | `0x00000000` | Background color for the confirm button. Transparent derives it from the primary variant. |
-| `ConfirmButtonTextColor` | Color | `0x00000000` | Label color for the confirm button. Transparent derives it from the primary variant. |
-| `ShowDenyButton` | Boolean | `False` | Show the deny button. |
-| `DenyButtonText` | String | `No` | Text for the deny button. |
-| `DenyButtonColor` | Color | `0x00000000` | Background color for the deny button. Transparent derives it from the warning variant. |
-| `DenyButtonTextColor` | Color | `0x00000000` | Label color for the deny button. Transparent derives it from the warning variant. |
-| `ShowCancelButton` | Boolean | `False` | Show the cancel button. |
-| `CancelButtonText` | String | `Cancel` | Text for the cancel button. |
-| `CancelButtonColor` | Color | `0x00000000` | Background color for the cancel button. Transparent derives it from the error variant. |
-| `CancelButtonTextColor` | Color | `0x00000000` | Label color for the cancel button. Transparent derives it from the error variant. |
-| `ShowCloseButton` | Boolean | `False` | Show a close button top-right. |
-| `AllowOutsideClick` | Boolean | `True` | Close when clicking the backdrop. |
-| `ReverseButtons` | Boolean | `False` | Swap confirm/deny/cancel order. |
-| `Footer` | String | `` | Optional footer text shown below actions. |
-| `BackgroundColor` | Color | `0xFFFFFFFF` | Modal background color. |
-| `TextColor` | Color | `0xFF545454` | Title and body text color. |
-| `Width` | Int | `360` | Maximum modal width in dip. |
-| `TimerMs` | Int | `0` | Auto close timer in milliseconds. 0 disables. |
-| `Rounded` | String | `rounded-box` | Corner radius style for the alert card |
-| `InputType` | String | `none` | Input control type for interactive prompts. |
-| `InputPlaceholder` | String | `` | Placeholder text for prompt inputs. |
-| `InputLabel` | String | `` | Label for prompt inputs or checkboxes. |
-| `InputRequired` | Boolean | `False` | Require non-empty input before confirming. |
-| `InputErrorMessage` | String | `This field is required.` | Error message shown when validation fails. |
-| `InputVariant` | String | `primary` | Color variant for option controls (checkbox, radio, toggle). |
-| `InputMultiple` | Boolean | `False` | Allow multiple selections for checkbox/toggle groups. False = single-select (radio-like). Only applies to checkbox and toggle inputs. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Title` | `String` | `Are you sure?` | The popup title. |
+| `Text` | `String` | `-` | The popup body text. Blank by default; set explicitly when a prompt needs explanatory copy. |
+| `Icon` | `String` | `none` | Built-in icon type (loading shows a spinner). |
+| `IconColor` | `Color` | `0xFF545454` | Tint color for the SVG icon. |
+| `IconSize` | `Int` | `80` | Icon width/height in dip. |
+| `ShowConfirmButton` | `Boolean` | `True` | Show the confirm button. |
+| `ConfirmButtonText` | `String` | `OK` | Text for the confirm button. |
+| `ConfirmButtonColor` | `Color` | `0x00000000` | Background color for the confirm button. Transparent derives it from the primary variant. |
+| `ConfirmButtonTextColor` | `Color` | `0x00000000` | Label color for the confirm button. Transparent derives it from the primary variant. |
+| `ShowDenyButton` | `Boolean` | `False` | Show the deny button. |
+| `DenyButtonText` | `String` | `No` | Text for the deny button. |
+| `DenyButtonColor` | `Color` | `0x00000000` | Background color for the deny button. Transparent derives it from the warning variant. |
+| `DenyButtonTextColor` | `Color` | `0x00000000` | Label color for the deny button. Transparent derives it from the warning variant. |
+| `ShowCancelButton` | `Boolean` | `False` | Show the cancel button. |
+| `CancelButtonText` | `String` | `Cancel` | Text for the cancel button. |
+| `CancelButtonColor` | `Color` | `0x00000000` | Background color for the cancel button. Transparent derives it from the error variant. |
+| `CancelButtonTextColor` | `Color` | `0x00000000` | Label color for the cancel button. Transparent derives it from the error variant. |
+| `ShowCloseButton` | `Boolean` | `False` | Show a close button top-right. |
+| `AllowOutsideClick` | `Boolean` | `True` | Close when clicking the backdrop. |
+| `ReverseButtons` | `Boolean` | `False` | Swap confirm/deny/cancel order. |
+| `Footer` | `String` | `-` | Optional footer text shown below actions. |
+| `BackgroundColor` | `Color` | `0xFFFFFFFF` | Modal background color. |
+| `TextColor` | `Color` | `0xFF545454` | Title and body text color. |
+| `Width` | `Int` | `360` | Maximum modal width in dip. |
+| `TimerMs` | `Int` | `0` | Auto close timer in milliseconds. 0 disables. |
+| `Rounded` | `String` | `rounded-box` | Corner radius style for the alert card |
+| `InputType` | `String` | `none` | Input control type for interactive prompts. |
+| `InputPlaceholder` | `String` | `-` | Placeholder text for prompt inputs. |
+| `InputLabel` | `String` | `-` | Label for prompt inputs or checkboxes. |
+| `InputRequired` | `Boolean` | `False` | Require non-empty input before confirming. |
+| `InputErrorMessage` | `String` | `This field is required.` | Error message shown when validation fails. |
+| `InputVariant` | `String` | `primary` | Color variant for option controls (checkbox, radio, toggle). |
+| `InputMultiple` | `Boolean` | `False` | Allow multiple selections for checkbox/toggle groups. False = single-select (radio-like). Only applies to checkbox and toggle inputs. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, Parent As B4XView, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -9413,18 +9335,20 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisySweetAlertIcon
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `IconType` | String | `success` | The icon to animate. |
-| `Duration` | Int | `500` | Duration of the drawing animation in milliseconds. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `IconType` | `String` | `success` | The icon to animate. |
+| `Duration` | `Int` | `500` | Duration of the drawing animation in milliseconds. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -9458,8 +9382,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getPreferredHeight As Int`
 - `View As B4XView`
 
----
-
 ## B4XDaisyTab
 
 ### Events
@@ -9468,21 +9390,21 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Enabled` | Boolean | `True` | Enables or disables the component. |
-| `Visible` | Boolean | `True` | Shows or hides the component. |
-| `Style` | String | `default` | Tab style variant: default, border (bottom line), lift (raised with corners), box (enclosed container). |
-| `Size` | String | `md` | Tab size: xs, sm, md (default), lg, xl. |
-| `Placement` | String | `top` | Tab bar placement relative to content: top (default) or bottom. |
-| `ActiveIndex` | Int | `0` | Index of the active tab (0-based). |
-| `Scrollable` | Boolean | `False` | Enables horizontal scrolling when tabs overflow the container width. |
-| `Alignment` | String | `center` | Horizontal alignment of tabs within the tab bar. |
-| `ActiveColor` | String | `primary` | Accent color applied to the active tab (background + text/border). |
-| `Width` | String | `w-full` | Tailwind width token or CSS size. |
-| `Height` | String | `h-auto` | Tailwind height token or CSS size. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Enabled` | `Boolean` | `True` | Enables or disables the component. |
+| `Visible` | `Boolean` | `True` | Shows or hides the component. |
+| `Style` | `String` | `default` | Tab style variant: default, border (bottom line), lift (raised with corners), box (enclosed container). |
+| `Size` | `String` | `md` | Tab size: xs, sm, md (default), lg, xl. |
+| `Placement` | `String` | `top` | Tab bar placement relative to content: top (default) or bottom. |
+| `ActiveIndex` | `Int` | `0` | Index of the active tab (0-based). |
+| `Scrollable` | `Boolean` | `False` | Enables horizontal scrolling when tabs overflow the container width. |
+| `Alignment` | `String` | `center` | Horizontal alignment of tabs within the tab bar. |
+| `ActiveColor` | `String` | `primary` | Accent color applied to the active tab (background + text/border). |
+| `Width` | `String` | `w-full` | Tailwind width token or CSS size. |
+| `Height` | `String` | `h-auto` | Tailwind height token or CSS size. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -9543,13 +9465,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyTagSphere
-
-### Types
-
-- `TagPoint (x As Float, y As Float, z As Float)`
 
 ### Events
 
@@ -9559,23 +9475,23 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Items` | String | `Android|iOS|Flutter|React|Vue|Svelte|Kotlin|Swift|Java|Dart|Node|Python|Rust|Go|PHP|Ruby` | Pipe-separated tag labels. Max 200. |
-| `TextColor` | Color | `0xFF1F2937` | Color of the tag labels. |
-| `TextSize` | Float | `14` | Font size in dip. |
-| `Radius` | Float | `1.5` | World radius of the sphere. Larger value = smaller visual sphere. 1.0 - 10.0. |
-| `Sensitivity` | Int | `11` | Higher = slower drag rotation. 1 - 100. |
-| `CircularAvatars` | Boolean | `True` | Crop avatar images into circles with optional borders. |
-| `AvatarBorderColor` | Color | `0xFFFFFFFF` | Border ring color for circular avatars. |
-| `AvatarBorderWidth` | Float | `2` | Border stroke width in dip. |
-| `AutoRotate` | Boolean | `True` | Spin the sphere continuously when idle. |
-| `Easing` | String | `easeOut` | Alpha curve based on depth (back of sphere fades). |
-| `RotateOnTouch` | Boolean | `True` | Allow drag to rotate the sphere. |
-| `AutoSpeed` | Float | `0.4` | Auto-rotation speed (radians per frame per axis at 60fps). Try 0.1 - 1.0. |
-| `Visible` | Boolean | `True` | Show or hide the sphere. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Items` | `String` | `Android\|iOS\|Flutter\|React\|Vue\|Svelte\|Kotlin\|Swift\|Java\|Dart\|Node\|Python\|Rust\|Go\|PHP\|Ruby` | Pipe-separated tag labels. Max 200. |
+| `TextColor` | `Color` | `0xFF1F2937` | Color of the tag labels. |
+| `TextSize` | `Float` | `14` | Font size in dip. |
+| `Radius` | `Float` | `1.5` | World radius of the sphere. Larger value = smaller visual sphere. 1.0 - 10.0. |
+| `Sensitivity` | `Int` | `11` | Higher = slower drag rotation. 1 - 100. |
+| `CircularAvatars` | `Boolean` | `True` | Crop avatar images into circles with optional borders. |
+| `AvatarBorderColor` | `Color` | `0xFFFFFFFF` | Border ring color for circular avatars. |
+| `AvatarBorderWidth` | `Float` | `2` | Border stroke width in dip. |
+| `AutoRotate` | `Boolean` | `True` | Spin the sphere continuously when idle. |
+| `Easing` | `String` | `easeOut` | Alpha curve based on depth (back of sphere fades). |
+| `RotateOnTouch` | `Boolean` | `True` | Allow drag to rotate the sphere. |
+| `AutoSpeed` | `Float` | `0.4` | Auto-rotation speed (radians per frame per axis at 60fps). Try 0.1 - 1.0. |
+| `Visible` | `Boolean` | `True` | Show or hide the sphere. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
@@ -9636,8 +9552,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyText
 
 ### Events
@@ -9646,46 +9560,46 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-full` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
-| `Height` | String | `h-auto` | Tailwind size token or CSS size (eg h-6, 24px, 1.5rem). |
-| `Text` | String | `` | Label text. |
-| `TextColor` | Color | `0xFF000000` | Text color. |
-| `BackgroundColor` | Color | `0x00000000` | Background color. |
-| `TextSize` | String | `text-sm` | Number in dip or Tailwind token (eg 12, text-sm, text-lg). |
-| `Heading` | String | `none` | Apply Ionic heading settings (font-size 26->16, weight 500, line-height 1.2). Overrides TextSize when not none. |
-| `FontBold` | Boolean | `False` | Use bold font. |
-| `SingleLine` | Boolean | `False` | Single line text. |
-| `Ellipsize` | String | `none` | Truncate with ellipsis when text overflows. Requires Single Line for start/middle/end. |
-| `HAlign` | String | `LEFT` | Text horizontal alignment. |
-| `VAlign` | String | `CENTER` | Text vertical alignment. |
-| `Padding` | Int | `0` | Inner padding in dip. |
-| `Margin` | String | `` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
-| `Rounded` | String | `rounded-none` | Corner radius token. |
-| `BorderWidth` | Int | `0` | Border width in dip. |
-| `BorderColor` | Color | `0x00000000` | Border color. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `IsSkeleton` | Boolean | `False` | Show skeleton loading state. |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `AutoResize` | Boolean | `True` | Automatically resize height to fit text content using CSS line-height calculation (line_height_px * num_lines). |
-| `Link` | Boolean | `False` | Render as a clickable link (applies underline styling). |
-| `Underline` | Boolean | `False` | Show underline when Link is enabled. |
-| `Url` | String | `` | URL to open when the link is clicked (requires Link = true). |
-| `Clickable` | Boolean | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
-| `UpperCase` | Boolean | `False` | Transform text to uppercase. |
-| `Italic` | Boolean | `False` | Render text in italic style. |
-| `Strikethrough` | Boolean | `False` | Draw a horizontal line through the text. |
-| `LowerCase` | Boolean | `False` | Transform text to lowercase. |
-| `Capitalize` | Boolean | `False` | Capitalize first letter of each word. |
-| `LetterSpacing` | Float | `0.0` | Letter spacing in em units (eg 0.05, 0.1). |
-| `ShadowRadius` | Float | `0.0` | Blur radius of the text shadow (0 to disable). |
-| `ShadowDx` | Float | `0.0` | Horizontal offset of the text shadow. |
-| `ShadowDy` | Float | `0.0` | Vertical offset of the text shadow. |
-| `ShadowColor` | Color | `0xFF000000` | Color of the text shadow. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-full` | Tailwind size token or CSS size (eg w-12, 80px, 4em, 5rem) |
+| `Height` | `String` | `h-auto` | Tailwind size token or CSS size (eg h-6, 24px, 1.5rem). |
+| `Text` | `String` | `-` | Label text. |
+| `TextColor` | `Color` | `0xFF000000` | Text color. |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color. |
+| `TextSize` | `String` | `text-sm` | Number in dip or Tailwind token (eg 12, text-sm, text-lg). |
+| `Heading` | `String` | `none` | Apply Ionic heading settings (font-size 26->16, weight 500, line-height 1.2). Overrides TextSize when not none. |
+| `FontBold` | `Boolean` | `False` | Use bold font. |
+| `SingleLine` | `Boolean` | `False` | Single line text. |
+| `Ellipsize` | `String` | `none` | Truncate with ellipsis when text overflows. Requires Single Line for start/middle/end. |
+| `HAlign` | `String` | `LEFT` | Text horizontal alignment. |
+| `VAlign` | `String` | `CENTER` | Text vertical alignment. |
+| `Padding` | `Int` | `0` | Inner padding in dip. |
+| `Margin` | `String` | `-` | Tailwind/spacing margin utilities (eg m-2, mx-1.5, 1) |
+| `Rounded` | `String` | `rounded-none` | Corner radius token. |
+| `BorderWidth` | `Int` | `0` | Border width in dip. |
+| `BorderColor` | `Color` | `0x00000000` | Border color. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `IsSkeleton` | `Boolean` | `False` | Show skeleton loading state. |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize height to fit text content using CSS line-height calculation (line_height_px * num_lines). |
+| `Link` | `Boolean` | `False` | Render as a clickable link (applies underline styling). |
+| `Underline` | `Boolean` | `False` | Show underline when Link is enabled. |
+| `Url` | `String` | `-` | URL to open when the link is clicked (requires Link = true). |
+| `Clickable` | `Boolean` | `True` | When False, touch events pass through to parent (useful inside clickable list rows) |
+| `UpperCase` | `Boolean` | `False` | Transform text to uppercase. |
+| `Italic` | `Boolean` | `False` | Render text in italic style. |
+| `Strikethrough` | `Boolean` | `False` | Draw a horizontal line through the text. |
+| `LowerCase` | `Boolean` | `False` | Transform text to lowercase. |
+| `Capitalize` | `Boolean` | `False` | Capitalize first letter of each word. |
+| `LetterSpacing` | `Float` | `0.0` | Letter spacing in em units (eg 0.05, 0.1). |
+| `ShadowRadius` | `Float` | `0.0` | Blur radius of the text shadow (0 to disable). |
+| `ShadowDx` | `Float` | `0.0` | Horizontal offset of the text shadow. |
+| `ShadowDy` | `Float` | `0.0` | Vertical offset of the text shadow. |
+| `ShadowColor` | `Color` | `0xFF000000` | Color of the text shadow. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -9793,20 +9707,22 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyTextRotate
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Items` | List | `1` | The number of items to rotate. |
-| `Duration` | String | `3s` | The duration of the rotation (e.g., 3s). |
-| `Variant` | String | `none` | DaisyUI semantic color variant. |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Items` | `List` | `1` | The number of items to rotate. |
+| `Duration` | `String` | `3s` | The duration of the rotation (e.g., 3s). |
+| `Variant` | `String` | `none` | DaisyUI semantic color variant. |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -9846,8 +9762,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyTimeline
 
 ### Events
@@ -9856,19 +9770,19 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Orientation` | String | `vertical` | Timeline orientation. |
-| `Compact` | Boolean | `False` | If True, all items are pushed to one side. |
-| `SnapIcon` | Boolean | `False` | If True, snaps the icon to start instead of middle. |
-| `LineColor` | String | `base-300` | Color of the connecting lines. |
-| `MarkerSize` | Int | `20, MinRange: 4, MaxRange: 100` | Size of the middle marker. |
-| `MarkerColor` | String | `neutral` | Color of the middle marker. |
-| `TextSize` | String | `text-xs` | Text size token applied to both start and end content (matches Daisy default for boxes). |
-| `BoxShadow` | String | `sm` | Elevation token for boxed items (shadow-sm by default). |
-| `Visible` | Boolean | `True` | Visible state. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Orientation` | `String` | `vertical` | Timeline orientation. |
+| `Compact` | `Boolean` | `False` | If True, all items are pushed to one side. |
+| `SnapIcon` | `Boolean` | `False` | If True, snaps the icon to start instead of middle. |
+| `LineColor` | `String` | `base-300` | Color of the connecting lines. |
+| `MarkerSize` | `Int` | `20, MinRange: 4, MaxRange: 100` | Size of the middle marker. |
+| `MarkerColor` | `String` | `neutral` | Color of the middle marker. |
+| `TextSize` | `String` | `text-xs` | Text size token applied to both start and end content (matches Daisy default for boxes). |
+| `BoxShadow` | `String` | `sm` | Elevation token for boxed items (shadow-sm by default). |
+| `Visible` | `Boolean` | `True` | Visible state. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -9927,13 +9841,7 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyToast
-
-### Types
-
-- `ToastItem (View As B4XView, Progress As B4XDaisyProgress, Timer As Timer, StartTime As Long, Duration As Long)`
 
 ### Events
 
@@ -9941,13 +9849,13 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `HorizontalAlignment` | String | `end` |  |
-| `VerticalAlignment` | String | `bottom` |  |
-| `ShowProgress` | Boolean | `True` | Show a progress bar for timed notifications. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `HorizontalAlignment` | `String` | `end` | - |
+| `VerticalAlignment` | `String` | `bottom` | - |
+| `ShowProgress` | `Boolean` | `True` | Show a progress bar for timed notifications. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView As B4XView`
@@ -9993,8 +9901,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getVisible As Boolean`
 - `View As B4XView`
 
----
-
 ## B4XDaisyToggle
 
 ### Events
@@ -10005,29 +9911,29 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `GroupName` | String | `` | Toggle group name. |
-| `Checked` | Boolean | `False` | Checked state. |
-| `Indeterminate` | Boolean | `False` | Indeterminate state. |
-| `Value` | String | `` | Value assigned to the toggle. |
-| `Text` | String | `` | Label text. |
-| `Variant` | String | `none` | Color variant. |
-| `Size` | String | `md` | Size variant. |
-| `Position` | String | `start` | Position alignment. |
-| `Enabled` | Boolean | `True` | Enabled state. |
-| `Visible` | Boolean | `True` | Visible state. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `BackgroundColor` | Color | `0x00FFFFFF` | Override background color. |
-| `BorderColor` | Color | `0x00FFFFFF` | Override border color. |
-| `TextColor` | Color | `0x00FFFFFF` | Override label text color. |
-| `CheckedBackgroundColor` | Color | `0x00FFFFFF` | Override checked background color. |
-| `CheckedBorderColor` | Color | `0x00FFFFFF` | Override checked border color. |
-| `CheckedTextColor` | Color | `0x00FFFFFF` | Override checked text color. |
-| `Required` | Boolean | `False` | Set field as required. |
-| `ErrorText` | String | `` | Message displayed when field validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `GroupName` | `String` | `-` | Toggle group name. |
+| `Checked` | `Boolean` | `False` | Checked state. |
+| `Indeterminate` | `Boolean` | `False` | Indeterminate state. |
+| `Value` | `String` | `-` | Value assigned to the toggle. |
+| `Text` | `String` | `-` | Label text. |
+| `Variant` | `String` | `none` | Color variant. |
+| `Size` | `String` | `md` | Size variant. |
+| `Position` | `String` | `start` | Position alignment. |
+| `Enabled` | `Boolean` | `True` | Enabled state. |
+| `Visible` | `Boolean` | `True` | Visible state. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `BackgroundColor` | `Color` | `0x00FFFFFF` | Override background color. |
+| `BorderColor` | `Color` | `0x00FFFFFF` | Override border color. |
+| `TextColor` | `Color` | `0x00FFFFFF` | Override label text color. |
+| `CheckedBackgroundColor` | `Color` | `0x00FFFFFF` | Override checked background color. |
+| `CheckedBorderColor` | `Color` | `0x00FFFFFF` | Override checked border color. |
+| `CheckedTextColor` | `Color` | `0x00FFFFFF` | Override checked text color. |
+| `Required` | `Boolean` | `False` | Set field as required. |
+| `ErrorText` | `String` | `-` | Message displayed when field validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -10101,8 +10007,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `BringToFront`
 - `SendToBack`
 
----
-
 ## B4XDaisyToggleGroup
 
 ### Events
@@ -10113,35 +10017,35 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Legend` | String | `Select options` | Fieldset legend text |
-| `LegendSize` | String | `theme` | Legend text size token |
-| `LegendBold` | Boolean | `False` | Render the fieldset legend caption in bold |
-| `LabelAbove` | Boolean | `False` | If True, the legend text is displayed as a label above the border box |
-| `Variant` | String | `none` | Optional accent variant for border tint |
-| `BorderStyle` | String | `outlined` | Border visual style |
-| `Padding` | Int | `16` | Inner content padding in dip |
-| `AutoHeight` | Boolean | `True` | Automatically grow to fit added content |
-| `Rounded` | String | `theme` | Corner radius mode |
-| `Shadow` | String | `none` | Elevation shadow level |
-| `BackgroundColor` | Color | `0x00000000` | Background color (0 = default bg-base-200) |
-| `TextColor` | Color | `0x00000000` | Legend text color (0 = use theme token) |
-| `BorderColor` | Color | `0x00000000` | Border color override (0 = default border-base-300) |
-| `BorderSize` | Int | `1` | Border width in dip |
-| `InputBorder` | Boolean | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
-| `ItemsSpec` | String | `` | Pipe-and-colon separated items list |
-| `Direction` | String | `vertical` | Items layout direction |
-| `Alignment` | String | `start` | Toggle element position alignment |
-| `ToggleColor` | String | `neutral` | Default toggle color variant |
-| `ToggleSize` | String | `md` | Toggle size token |
-| `Gap` | Int | `8` | Gap between elements in dip |
-| `RowGap` | Int | `8` | Row gap for wrapped flow mode in dip |
-| `Required` | Boolean | `False` | Whether at least one option must be selected. |
-| `HintText` | String | `` | Helper text displayed below the group. |
-| `ErrorText` | String | `` | Error text displayed below the group when validation fails. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Legend` | `String` | `Select options` | Fieldset legend text |
+| `LegendSize` | `String` | `theme` | Legend text size token |
+| `LegendBold` | `Boolean` | `False` | Render the fieldset legend caption in bold |
+| `LabelAbove` | `Boolean` | `False` | If True, the legend text is displayed as a label above the border box |
+| `Variant` | `String` | `none` | Optional accent variant for border tint |
+| `BorderStyle` | `String` | `outlined` | Border visual style |
+| `Padding` | `Int` | `16` | Inner content padding in dip |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow to fit added content |
+| `Rounded` | `String` | `theme` | Corner radius mode |
+| `Shadow` | `String` | `none` | Elevation shadow level |
+| `BackgroundColor` | `Color` | `0x00000000` | Background color (0 = default bg-base-200) |
+| `TextColor` | `Color` | `0x00000000` | Legend text color (0 = use theme token) |
+| `BorderColor` | `Color` | `0x00000000` | Border color override (0 = default border-base-300) |
+| `BorderSize` | `Int` | `1` | Border width in dip |
+| `InputBorder` | `Boolean` | `False` | When True, apply B4XDaisyInput border color and width to the fieldset |
+| `ItemsSpec` | `String` | `-` | Pipe-and-colon separated items list |
+| `Direction` | `String` | `vertical` | Items layout direction |
+| `Alignment` | `String` | `start` | Toggle element position alignment |
+| `ToggleColor` | `String` | `neutral` | Default toggle color variant |
+| `ToggleSize` | `String` | `md` | Toggle size token |
+| `Gap` | `Int` | `8` | Gap between elements in dip |
+| `RowGap` | `Int` | `8` | Row gap for wrapped flow mode in dip |
+| `Required` | `Boolean` | `False` | Whether at least one option must be selected. |
+| `HintText` | `String` | `-` | Helper text displayed below the group. |
+| `ErrorText` | `String` | `-` | Error text displayed below the group when validation fails. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -10242,8 +10146,6 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
 
----
-
 ## B4XDaisyTooltip
 
 ### Events
@@ -10254,20 +10156,20 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Message` | String | `Tooltip message` | Tooltip text content. |
-| `Position` | String | `top` | Anchor position relative to target. |
-| `Alignment` | String | `center` | Align tooltip to start/center/end of the target (tooltip-start/center/end parity). |
-| `Variant` | String | `neutral` | Daisy variant for tooltip background. |
-| `ShowArrow` | Boolean | `True` | Show the small tail/arrow pointing to target. |
-| `ClickToClose` | Boolean | `True` | Hide tooltip when clicked. |
-| `TextWrapped` | Boolean | `True` | Enable multi-line text wrapping. |
-| `Visible` | Boolean | `True` | Initial visibility. |
-| `AutoResize` | Boolean | `True` | Automatically resize tooltip to fit message content. |
-| `Duration` | Int | `300` | Fade animation duration in milliseconds for hide (0 = instant). |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Message` | `String` | `Tooltip message` | Tooltip text content. |
+| `Position` | `String` | `top` | Anchor position relative to target. |
+| `Alignment` | `String` | `center` | Align tooltip to start/center/end of the target (tooltip-start/center/end parity). |
+| `Variant` | `String` | `neutral` | Daisy variant for tooltip background. |
+| `ShowArrow` | `Boolean` | `True` | Show the small tail/arrow pointing to target. |
+| `ClickToClose` | `Boolean` | `True` | Hide tooltip when clicked. |
+| `TextWrapped` | `Boolean` | `True` | Enable multi-line text wrapping. |
+| `Visible` | `Boolean` | `True` | Initial visibility. |
+| `AutoResize` | `Boolean` | `True` | Automatically resize tooltip to fit message content. |
+| `Duration` | `Int` | `300` | Fade animation duration in milliseconds for hide (0 = instant). |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
@@ -10319,17 +10221,17 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `getTextWrapped As Boolean`
 - `setTextWrapped(Value As Boolean)`
 
----
-
 ## B4XDaisyVariants
 
-### Types
+### Events
 
-- `NullableInt (Success As Boolean, Value As Int)`
-- `NullableFloat (Success As Boolean, Value As Float)`
-- `B4XDaisySweetAlertResult (IsConfirmed As Boolean, IsDenied As Boolean, IsDismissed As Boolean, Dismiss As String, Value As Object)`
+_None declared._
 
-### Public Methods
+### Designer Properties
+
+_None declared._
+
+### Public Methods & Properties
 
 - `HSLToInt(H As Int, S As Double, L As Double, A As Int) As Int`
 - `isBase64(Text As String) As Boolean`
@@ -10497,29 +10399,31 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `SubArgCount(Target As Object, SubName As String) As Int`
 - `RequestDisallowParentIntercept(View As B4XView, Action As Int)`
 
----
-
 ## B4XDaisyWindow
+
+### Events
+
+_None declared._
 
 ### Designer Properties
 
-| Property Key | Type | Default | Description |
-| :--- | :--- | :--- | :--- |
-| `Width` | String | `w-full` | Window width (for example w-full, 320dip, 320). |
-| `Height` | String | `h-220` | Window height (for example h-220, 220dip). |
-| `BackgroundColor` | Color | `0x00000000` | Window background (0 uses bg-base-100). |
-| `BorderColor` | Color | `0x00000000` | Window border color (0 uses border-base-300). |
-| `BorderSize` | Int | `1` | Border width in dip. |
-| `Rounded` | String | `theme` | Corner radius mode. |
-| `Shadow` | String | `none` | Elevation shadow level. |
-| `ShowHeader` | Boolean | `True` | Show top header area. |
-| `HeaderHeight` | Int | `24` | Header height in dip. |
-| `ShowControls` | Boolean | `True` | Show top-left three control dots. |
-| `ToolBarTitle` | String | `` | Text shown centred in the header toolbar pill. Leave blank to hide the toolbar. |
-| `ContentPadding` | String | `p-4` | Tailwind padding token(s) for the content area (e.g. p-4, px-6 py-3, pl-4). |
-| `AutoHeight` | Boolean | `True` | Automatically grow/shrink height to fit content panel children. |
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `Width` | `String` | `w-full` | Window width (for example w-full, 320dip, 320). |
+| `Height` | `String` | `h-220` | Window height (for example h-220, 220dip). |
+| `BackgroundColor` | `Color` | `0x00000000` | Window background (0 uses bg-base-100). |
+| `BorderColor` | `Color` | `0x00000000` | Window border color (0 uses border-base-300). |
+| `BorderSize` | `Int` | `1` | Border width in dip. |
+| `Rounded` | `String` | `theme` | Corner radius mode. |
+| `Shadow` | `String` | `none` | Elevation shadow level. |
+| `ShowHeader` | `Boolean` | `True` | Show top header area. |
+| `HeaderHeight` | `Int` | `24` | Header height in dip. |
+| `ShowControls` | `Boolean` | `True` | Show top-left three control dots. |
+| `ToolBarTitle` | `String` | `-` | Text shown centred in the header toolbar pill. Leave blank to hide the toolbar. |
+| `ContentPadding` | `String` | `p-4` | Tailwind padding token(s) for the content area (e.g. p-4, px-6 py-3, pl-4). |
+| `AutoHeight` | `Boolean` | `True` | Automatically grow/shrink height to fit content panel children. |
 
-### Public Methods
+### Public Methods & Properties
 
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
@@ -10579,5 +10483,3 @@ Auto-generated from the packaged library source (v0.99) on 2026-12-14 16:12 UTC.
 - `SendToBack`
 - `setVisible(Value As Boolean)`
 - `getVisible As Boolean`
-
----

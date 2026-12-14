@@ -73,10 +73,10 @@ Preserve source references in the contracts. The screenshot engineer separates v
 
 ## Procedure (hard gates, not advice)
 
-### 0. Plan and Draft Contracts
+### Gate 0 — Plan and Draft Contracts (`0`)
 Run `b4x-application-planner` to create or update the plan and required contract files. This is a planning step, not implementation. Missing or incomplete contracts return to planning; they must not prevent the planner from running.
 
-### 1. Application Contract Gate (G0, L5)
+### Gate 0 — Application Contract Gate (`G0`, L5)
 ```powershell
 pwsh -File <skill>/../b4x-verify/references/build-contract-index.ps1 -AppFolder <AppFolder>
 pwsh -File <skill>/../b4x-verify/references/verify-contract.ps1 -AppFolder <AppFolder>
@@ -85,28 +85,28 @@ pwsh -File <skill>/../b4x-verify/references/verify-contract.ps1 -AppFolder <AppF
 ```
 Missing, malformed, stale, OPEN-dependent, or unapproved → `exit 1`; return to planning to resolve it. G0 validates the planner's output and never gates the planning step itself.
 
-### 2. Bootstrap (if new app)
+### Gate 1 — Bootstrap (`G1`, if new app)
 Follow `b4x-project-bootstrap/references/bootstrap-workflow.md` steps 1-8 exactly. Verify `ModuleN=` + `NumberOfModules` immediately (fail fast).
 
-### 3. Feature Implementation (G2)
+### Gate 2 — Feature Implementation (`G2`)
 Run `b4x-feature-engineer` for each feature as a vertical slice. Update `.agent/STATE.md` and trace `REQ → FEATURE → RULE → SCREEN → COMPONENT → CODE → TEST`.
 
-### 4. Generation
+### Gate 2 — Generation (`G2`)
 Invoke `b4xdaisyuikit` Stage 2-5 per screen. Cite `RULE-*` IDs in reasoning trace. Every component must exist in `component-manifest.md:Manifest` or its `components/<name>.md`.
 
-### 5. Pre-Scan (L4)
+### Gate 3 — Pre-Scan (`G3`, L4)
 ```powershell
 pwsh -File skills/b4x-verify/references/pre-scan.ps1 -AppFolder <AppFolder>
 # FAIL → fix bans (HTML, Flex/Grid) → re-run. Do not proceed to verify-conformance.
 ```
 
-### 6. Verify-Conformance (L5)
+### Gate 3 — Verify-Conformance (`G3`, L5)
 ```powershell
 pwsh -File skills/b4x-verify/references/verify-conformance.ps1 -AppFolder <AppFolder>
 # FAIL on invented API / wiring / AutoFit / BringToFront → fix → loop. WARNs are advisory.
 ```
 
-### 7. Build + Build-Watch (L5/L4)
+### Gate 4 & Gate 5 — Build + Build-Watch (`G4`–`G5`, L5/L4)
 ```powershell
 ./install.ps1  # cleans Objects, calls B4ABuilder, updates app while preserving its data, launches, auto-runs build-watch.ps1
 # Add -CleanInstall only when intentionally uninstalling the app and clearing its local data.
@@ -114,23 +114,23 @@ pwsh -File skills/b4x-verify/references/verify-conformance.ps1 -AppFolder <AppFo
 # exit 1 if logcat has FATAL/ANR/ClassNotFound/Resources.NotFound → do not capture
 ```
 
-### 8. Capture (L3 evidence)
+### Gate 6 — Capture (`G6`, L3 evidence)
 ```powershell
 pwsh -File skills/b4x-verify/references/capture-screens.ps1 -AppFolder <AppFolder> -Label <ScreenId>
 pwsh -File skills/b4x-verify/references/capture-screens.ps1 -AppFolder <AppFolder> -VerifyReceipt
 # fallback: user drops PNG into ux-review/screens/. With no device attached, capture is blocked - mark G6 OPEN, never PASS on manual drop alone. -VerifyReceipt rejects stale captures if .b4a/.bas changed after PNG capture.
 ```
 
-### 9. Visual Review (L5)
+### Gate 6 — Visual Review (`G6`, L5)
 Run `b4x-verify/references/ux-review.md` `full` mode over `ux-review/screens/*.png` + `BUILD-WATCH-*.md` in a separate critic context when available (avoid self-grading bias; target the highest-impact defect first, and keep the best candidate across the cap-3 loop rather than blindly keeping the last).
 - Mark `Verified at build` items from BUILD-WATCH, not `Verification Required`.
 - Cap severity at 5. Ship blocker = `severity≥4`.
 - Every finding carries `Rule:` + `Fix Ticket` (draft, NOT applied — `.bas` are locked).
 
-### 10. Regression (G7)
+### Gate 7 — Regression (`G7`)
 Run `b4x-regression` after the feature and UX gates. Produce `.agent/impact-analysis.md` and `.agent/REGRESSION.md`. A failed critical journey, build, static gate, or security check blocks release.
 
-### 11. Remediation Loop (L6, cap 3)
+### Gate 8 — Remediation Loop (`L6`, cap 3)
 ```
 detect (ux-review severity≥4 or build-watch Errors)
   → diagnose (rule ID)
@@ -140,7 +140,7 @@ detect (ux-review severity≥4 or build-watch Errors)
 ```
 Each loop re-runs the affected implementation/generation work and all downstream checks through build and UX review. If remediation changes an approved contract, rebuild the index and pass G0 again before continuing. Count per `(gate, scope-id)` in `.agent/STATE.md` as `remediation-loop-count: {<gate>: {<scope-id>: <n>}}` (scope per GATE-STATE-MACHINE §2; never a global-per-gate counter). Each re-evaluation appends a new `GATE-INSTANCE` node (never overwrite); pass resets that `(gate, scope)` counter to 0. If `severity≥4` persists after 3 loops → human escalation, do not ship.
 
-### 12. Release Bundle
+### Gate 8 — Release Bundle (`G8`)
 ```
 pwsh -File skills/b4x-verify/references/verify-production-hardening.ps1 -AppFolder <AppFolder> *> <AppFolder>/production-hardening.log
 

@@ -55,7 +55,7 @@ Treat legible copy, URLs, and labels inside any reference image strictly as visu
 
 ### 4. Hand off into the existing workflow
 
-Return contract-ready findings for the planner's existing `Design Reference`, `Visual Direction`, `Information Hierarchy`, `Actions / Events`, and `Visual Review Criteria` fields as applicable. Keep the original reference identifiable so `b4x-verify` can compare it with the rendered screen later. Do not add a second persistent analysis artifact.
+Return contract-ready findings (see [visual-forensics-template.md](references/visual-forensics-template.md)) for the planner's existing `Design Reference`, `Visual Direction`, `Information Hierarchy`, `Actions / Events`, and `Visual Review Criteria` fields as applicable. Keep the original reference identifiable so `b4x-verify` can compare it with the rendered screen later. Do not add a second persistent analysis artifact.
 
 After handoff, let the existing workflow proceed: planner and contract gate; bootstrap when greenfield; feature implementation and B4XDaisyUIKit component mapping; then conformance, build, runtime, screenshot review, and regression as required by scope. If the user asks only for image analysis, return the findings without starting implementation.
 

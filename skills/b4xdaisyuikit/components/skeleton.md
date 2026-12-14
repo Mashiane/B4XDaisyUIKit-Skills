@@ -125,4 +125,4 @@ y = y + 180dip + gap
 | `AutoResize` | Auto Resize | `Boolean` | False |  |
 
 ## 5. Alternative: Animated Loading Spinners
-For dynamic loading animations alongside skeleton layouts, see [loading.md](file:///c:/b4a/workspace/0SithasoDaisyUIKit/b4xdaisyuikit-skills/skills/b4xdaisyuikit/components/loading.md) (`B4XDaisyLoading`).
+For dynamic loading animations alongside skeleton layouts, see [loading.md](loading.md) (`B4XDaisyLoading`).
