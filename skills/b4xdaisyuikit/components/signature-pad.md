@@ -160,4 +160,6 @@ y = pageScroll.AddSectionTitle("Interactive Drawing Area", y, False)
 
 ## 7. Public Fields
 - `mBase As B4XView`
+- `StrokeWidth As Float`
+- `StrokeColor As Int`
 

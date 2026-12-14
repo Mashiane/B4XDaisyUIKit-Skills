@@ -58,5 +58,9 @@ enjoyHint.RunWithResume
 - `Recalc`
 
 ## 7. Public Fields
-(none declared in packaged source)
+- `BtnNextText As String`
+- `BtnSkipText As String`
+- `BtnPrevText As String`
+- `BtnFinishText As String`
+- `RectCornerRadius As Int`
 

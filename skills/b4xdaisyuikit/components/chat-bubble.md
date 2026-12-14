@@ -62,6 +62,7 @@ bubble.Variant = "primary"
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `IsReady As Boolean`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
 - `Base_Resize(Width As Double, Height As Double)`
 - `getPreferredHeight As Int`

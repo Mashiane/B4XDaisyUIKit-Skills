@@ -93,6 +93,7 @@ End Sub
 - `MountDeclarative(Host As B4XView, Width As Int) As B4XView`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `IsReady As Boolean`
 - `AddLayer(ChildView As B4XView) As Int`
 - `AddLayerWithTag(ChildView As B4XView, Tag As Object) As Int`
 - `SetLayers(lstViews As List)`

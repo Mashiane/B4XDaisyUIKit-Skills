@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 13:37 UTC",
+  "generated": "2026-12-14 16:12 UTC",
   "components": {
     "B4XDaisyAccordion": [
       {
@@ -410,6 +410,12 @@
       },
       {
         "signature": "getAutoResize As Boolean"
+      },
+      {
+        "signature": "setAutoHeight(Value As Boolean)"
+      },
+      {
+        "signature": "getAutoHeight As Boolean"
       },
       {
         "signature": "setVariant(Value As String)"
@@ -1024,6 +1030,9 @@
       },
       {
         "signature": "AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "IsReady As Boolean"
       },
       {
         "signature": "DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)"
@@ -3943,6 +3952,9 @@
         "signature": "AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
       },
       {
+        "signature": "IsReady As Boolean"
+      },
+      {
         "signature": "setTag(Value As Object)"
       },
       {
@@ -4219,6 +4231,9 @@
       },
       {
         "signature": "AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "IsReady As Boolean"
       },
       {
         "signature": "DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)"
@@ -6603,6 +6618,9 @@
       },
       {
         "signature": "AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "IsReady As Boolean"
       },
       {
         "signature": "StartAnimation"
@@ -13749,7 +13767,817 @@
         "signature": "Initialize(Module As Object, EventName As String, Url As String, Table As String) As B4XDaisyPocketBase"
       },
       {
+        "signature": "AddFilter(Fltr As String)"
+      },
+      {
+        "signature": "ClearHeaders"
+      },
+      {
+        "signature": "setApiKey(Value As String)"
+      },
+      {
+        "signature": "CancelAllRequests"
+      },
+      {
+        "signature": "SetAutoCancellation(Value As Boolean)"
+      },
+      {
+        "signature": "CancelRequest(ReqKey As String)"
+      },
+      {
+        "signature": "setNoCache(Value As Boolean)"
+      },
+      {
+        "signature": "getNoCache As Boolean"
+      },
+      {
+        "signature": "SchemaAddLongText1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddLongText(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "PutRecursive(Data As Map, Path As String, Value As Object)"
+      },
+      {
+        "signature": "GetRecursive(Data As Map, Path As String) As Object"
+      },
+      {
+        "signature": "RealtimePublish(Module As Object, TopicName As String, Value As String)"
+      },
+      {
+        "signature": "DELETE_ALL_REST(Table As String) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_ALL_RESTAUTH(Table As String) As ResumableSub"
+      },
+      {
+        "signature": "SERVER_DATE_TIME As ResumableSub"
+      },
+      {
+        "signature": "SEND_EMAIL_REST(ToEmail As String, Subject As String, Message As String) As ResumableSub"
+      },
+      {
+        "signature": "SetSchemaFromDataModel1(SourceTable As String, Models As Map)"
+      },
+      {
+        "signature": "SetSchemaFromDataModel(Models As Map)"
+      },
+      {
+        "signature": "SetFieldsFromDataModel(Models As Map)"
+      },
+      {
+        "signature": "RemoveFields(lstThemFields As List)"
+      },
+      {
+        "signature": "BuildFileURL(Id As String, FileName As String) As String"
+      },
+      {
+        "signature": "BuildFileThumbNailURL(Id As String, FileName As String, Width As String, Height As String) As String"
+      },
+      {
+        "signature": "getFileURL(Rec As Map, FilesFieldName As String) As String"
+      },
+      {
+        "signature": "GetURLLink(FilesFieldName As String) As String"
+      },
+      {
+        "signature": "GetRecordURLLink(Rec As Map, Table As String, FilesFieldName As String) As String"
+      },
+      {
+        "signature": "setTableName(Value As String)"
+      },
+      {
+        "signature": "SchemaAddIndex(IdxName As String, Unique As Boolean) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddIndexes(lstIdxNames1 As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddUniqueIndexes(lstIdxNames1 As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddBlob(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddFile(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddFile1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddBlob1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddBoolean(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddBoolean1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddDouble1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddDouble(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddFloat1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddFloat(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddText1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddText(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddInt1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddInt(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddNumber(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddNumber1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddRelation(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddRelation1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddJson(lstBools As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SchemaAddJson1(B As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "AddHeader(Prop As String, Value As String)"
+      },
+      {
+        "signature": "SELECT_RAW(Qry As String) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL_FETCH As ResumableSub"
+      },
+      {
+        "signature": "CREATE As ResumableSub"
+      },
+      {
+        "signature": "UPDATE As ResumableSub"
+      },
+      {
+        "signature": "DELETE_FETCH(DelID As String) As ResumableSub"
+      },
+      {
+        "signature": "findWhereOrderByFetch(WhereMap As Map, lstWhereOps As List, lstOrderByx As List) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL_USERS As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL_ADMINS As ResumableSub"
+      },
+      {
+        "signature": "GetDataModel As ResumableSub"
+      },
+      {
+        "signature": "GetDataModelOfTable(TblName As String) As ResumableSub"
+      },
+      {
+        "signature": "GetDataModels(E As String, P As String) As ResumableSub"
+      },
+      {
+        "signature": "GetViews(E As String, P As String) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL_COLLECTIONS_NAMES(E As String, P As String) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_COLLECTIONS As ResumableSub"
+      },
+      {
+        "signature": "SELECT_ALL_COLLECTIONS(E As String, P As String) As ResumableSub"
+      },
+      {
+        "signature": "Subscribe(Module As Object, Table As String)"
+      },
+      {
+        "signature": "RealtimeSubscribe(TopicName As String, Module As Object, MethodName As String)"
+      },
+      {
+        "signature": "RealtimeUnSubscribe(TopicName As String)"
+      },
+      {
+        "signature": "RealtimeUnSubscribeByPrefix(TopicName As String)"
+      },
+      {
+        "signature": "SubscribeToRecord(Module As Object, Table As String, Id As String)"
+      },
+      {
+        "signature": "UnSubscribe(Table As String)"
+      },
+      {
+        "signature": "UnSubscribeToRecord(Table As String, Id As String)"
+      },
+      {
+        "signature": "CREATE_OR_UPDATE As ResumableSub"
+      },
+      {
+        "signature": "GetAffectedID As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "CREATE_OR_UPDATE_BY_FIELD(FldName As String) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_FORM As ResumableSub"
+      },
+      {
+        "signature": "CREATE_FORMDATA(FileField As String) As ResumableSub"
+      },
+      {
+        "signature": "EstablishFileUrl(FileField As String, UrlField As String)"
+      },
+      {
+        "signature": "SELECT_VIEW(ViewName As String) As ResumableSub"
+      },
+      {
+        "signature": "GetRecordsCount As Int"
+      },
+      {
+        "signature": "EstablishFileUrl1(Rec As Map, FileField As String, UrlField As String)"
+      },
+      {
+        "signature": "GetDocumentURL(FileField As String) As String"
+      },
+      {
+        "signature": "getFileURLTo(Rec As Map, FileField As String, UrlField As String)"
+      },
+      {
+        "signature": "GET_ID_BY_FIELD(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "GET_ID_BY_FIELD_FETCH(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_ID_BY_FETCH(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_BY_STRING(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_BY(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_PER_FIELD As ResumableSub"
+      },
+      {
+        "signature": "READ(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_FIELDS(Id As String, lstFields As List) As ResumableSub"
+      },
+      {
+        "signature": "READ_USER(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_ADMIN(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_COLLECTION(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_STRING(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_ID_WHERE(WhereIs As Map) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_STRING_FETCH(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_STRING_FIELDS(FldName As String, FldValue As String, lstFields As List) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_STRING_FIELDS_FETCH(FldName As String, FldValue As Object, lstTheseFlds As List) As ResumableSub"
+      },
+      {
+        "signature": "READ_FETCH(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_FIELDS_FETCH(FldValue As Object, lstTheseFlds As List) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_STRING_FIELDS1(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "READ_ID_BY(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "READ_ID_BY_STRING(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_ID_BY_STRING_FETCH(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_FETCH(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_FIELDS(FldName As String, FldValue As Object, lstFields As List) As ResumableSub"
+      },
+      {
+        "signature": "READ_BY_FIELDS_FETCH(FldName As String, FldValue As Object, lstTheseFlds As List) As ResumableSub"
+      },
+      {
+        "signature": "ContainsKey(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "ContainsKeyFetch(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "ContainsField(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "ContainsFieldFetch(FldName As String, Id As String) As ResumableSub"
+      },
+      {
         "signature": "ListKeys As ResumableSub"
+      },
+      {
+        "signature": "DELETE_ALL As ResumableSub"
+      },
+      {
+        "signature": "GetKeyValues(HasNothing As Boolean, K As String, V As String) As ResumableSub"
+      },
+      {
+        "signature": "GetKeyValuesFromList(lstSource As List, HasNothing As Boolean, K As String, V As String) As Map"
+      },
+      {
+        "signature": "DELETE(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_MULTIPLE(lstItems As List) As ResumableSub"
+      },
+      {
+        "signature": "SetField(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "RecordFromMap(Sm As Map)"
+      },
+      {
+        "signature": "FirstRecord As Map"
+      },
+      {
+        "signature": "CLEAR_WHERE As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_GROUP_BY(lstGrpBys As List)"
+      },
+      {
+        "signature": "Reset As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_FIELD(Fld As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "getFields As List"
+      },
+      {
+        "signature": "setFields(lstTflds As List)"
+      },
+      {
+        "signature": "FILE_FIELD(Fld As String, FldUrl As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_FILE_FIELD(Fld As String, FldURL As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_FIELDS(lstFields As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_EXPAND(Sexpand As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_WHERE(Fld As String, Operator As String, Value As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_WHERE_STRING(Fld As String, Operator As String, Value As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_OR_WHERE_STRING(Fld As String, Operator As String, Value As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_OR_WHERE(Fld As String, Operator As String, Value As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "WHERE_OR(Pos As Int) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "WHERE_AND(Pos As Int) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_ORDER_BY(Fld As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_ORDER_BY_DESC(Fld As String) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "NextRow As Boolean"
+      },
+      {
+        "signature": "SetRecord(Rec As Map)"
+      },
+      {
+        "signature": "PrepareRecord"
+      },
+      {
+        "signature": "PrepareForm"
+      },
+      {
+        "signature": "SetFormFile(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SetForm(Map As Map)"
+      },
+      {
+        "signature": "SetFormField(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "setPosition(Pos As Int)"
+      },
+      {
+        "signature": "SetRecordAt(Pos As Int, Rec As Map)"
+      },
+      {
+        "signature": "getPosition As Int"
+      },
+      {
+        "signature": "GetInt(Fld As String) As Int"
+      },
+      {
+        "signature": "GetLong(Fld As String) As Long"
+      },
+      {
+        "signature": "GetString(Fld As String) As String"
+      },
+      {
+        "signature": "GetImage(Fld As String) As String"
+      },
+      {
+        "signature": "GetBoolean(Fld As String) As Boolean"
+      },
+      {
+        "signature": "GetDouble(Fld As String) As Double"
+      },
+      {
+        "signature": "GetRecord(Pos As Int) As Map"
+      },
+      {
+        "signature": "MoveFirst"
+      },
+      {
+        "signature": "MoveLast"
+      },
+      {
+        "signature": "MovePrevious"
+      },
+      {
+        "signature": "MoveNext"
+      },
+      {
+        "signature": "findWhereOrderBy(WhereMap As Map, lstWhereOps As List, lstOrderByx As List) As ResumableSub"
+      },
+      {
+        "signature": "findWhere(WhereMap As Map, lstWhereOps As List) As ResumableSub"
+      },
+      {
+        "signature": "findWhereFetch(WhereMap As Map, lstWhereOps As List) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_BY(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_BY_STRING(FldName As String, FldValue As String) As ResumableSub"
+      },
+      {
+        "signature": "deleteWhere(PriKey As String, WhereMap As Map, lstWhereOps As List) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_WHERE As ResumableSub"
+      },
+      {
+        "signature": "ExistsByString(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "ExistsByStringFetch(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "Exists(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "ExistsFetch(FldName As String, FldValue As Object) As ResumableSub"
+      },
+      {
+        "signature": "ExistsWhere(Where As Map) As ResumableSub"
+      },
+      {
+        "signature": "ExistsWhereFetch(Where As Map) As ResumableSub"
+      },
+      {
+        "signature": "COUNT_ALL As ResumableSub"
+      },
+      {
+        "signature": "SELECT_WHERE As ResumableSub"
+      },
+      {
+        "signature": "SELECT_WHERE_FETCH As ResumableSub"
+      },
+      {
+        "signature": "GetFirstListItem(Table As String) As ResumableSub"
+      },
+      {
+        "signature": "GetFirstListItemFetch(Table As String) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_WHERE1 As ResumableSub"
+      },
+      {
+        "signature": "SELECT_WHERE1_FETCH As ResumableSub"
+      },
+      {
+        "signature": "SetRecords(lstItems As List)"
+      },
+      {
+        "signature": "NextID As String"
+      },
+      {
+        "signature": "AssignRealRecord(DbRecord As Map)"
+      },
+      {
+        "signature": "GetRealRecord(DbRecord As Map) As Map"
+      },
+      {
+        "signature": "CREATE_USER(Profile As Map) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_USER_FORM As ResumableSub"
+      },
+      {
+        "signature": "CHANGE_USER_PASSWORD(UEmail As String, NewPassword As String, ConfirmPassword As String) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_ADMIN(Profile As Map) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_COLLECTION(NameOf As String, ColType As String, lstColSchema As List) As ResumableSub"
+      },
+      {
+        "signature": "Schema_CreateCollection(NameOf As String, ColType As String, Options As Map) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_COLLECTION1(NameOf As String, lstColSchema As List, ScreateRule As String, SupdateRule As String, SdeleteRule As String, SlistRule As String, SviewRule As String) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_COLLECTION2(NameOf As String, TypeOf As String, lstColSchema As List, ScreateRule As String, SupdateRule As String, SdeleteRule As String, SlistRule As String, SviewRule As String, lstIndexes As List, Options As Map) As ResumableSub"
+      },
+      {
+        "signature": "CREATE_COLLECTION_ORIGINAL(Col As Map) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_COLLECTION(ColName As String, ColSchema As Map) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_COLLECTION_ORIGINAL(Col As Map) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_COLLECTION1(NameOf As String, lstColSchema As List, ScreateRule As String, SupdateRule As String, SdeleteRule As String, SlistRule As String, SviewRule As String) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_COLLECTION2(ColName As String, TypeOf As String, lstColSchema As List, ScreateRule As String, SupdateRule As String, SdeleteRule As String, SlistRule As String, SviewRule As String, lstIndexes As List, Options As Map) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_USER(Id As String, Profile As Map) As ResumableSub"
+      },
+      {
+        "signature": "UPDATE_ADMIN(Id As String, Profile As Map) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_USER(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_ADMIN(Id As String) As ResumableSub"
+      },
+      {
+        "signature": "DELETE_COLLECTION(ColName As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_REQUEST_VERIFICATION(Email As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_REQUEST_PASSWORD_RESET(Email As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_REQUEST_EMAIL_CHANGE(Email As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_CONFIRM_EMAIL_CHANGE(Token As String, Email As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_CONFIRM_VERIFICATION(Token As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_CONFIRM_PASSWORD_RESET(Token As String, NewPassword As String, ConfimPassword As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_AUTH_WITH_PASSWORD(Email As String, Pwd As String) As ResumableSub"
+      },
+      {
+        "signature": "USER_AUTH_REFRESH As ResumableSub"
+      },
+      {
+        "signature": "ADMIN_AUTH_WITH_PASSWORD(Email As String, Pwd As String) As ResumableSub"
+      },
+      {
+        "signature": "ADMIN_REQUEST_PASSWORD_RESET(Email As String) As ResumableSub"
+      },
+      {
+        "signature": "ADMIN_CONFIRM_PASSWORD_RESET(Token As String, NewPassword As String, ConfimPassword As String) As ResumableSub"
+      },
+      {
+        "signature": "ADMIN_AUTH_REFRESH As ResumableSub"
+      },
+      {
+        "signature": "BATCH_CREATE"
+      },
+      {
+        "signature": "BATCH_SEND As ResumableSub"
+      },
+      {
+        "signature": "BATCH_ADD_CREATE"
+      },
+      {
+        "signature": "BATCH_ADD_UPSERT"
+      },
+      {
+        "signature": "BATCH_ADD_UPDATE"
+      },
+      {
+        "signature": "BATCH_ADD_DELETE"
+      },
+      {
+        "signature": "USER_SIGNOUT"
+      },
+      {
+        "signature": "USER_TOKEN As String"
+      },
+      {
+        "signature": "USER_MODEL As String"
+      },
+      {
+        "signature": "USER_ISVALID As Boolean"
+      },
+      {
+        "signature": "SchemaToPocketBase As Map"
+      },
+      {
+        "signature": "SchemaRestoreFromAsset(SassetFile As String, Semail As String, Spassword As String) As ResumableSub"
+      },
+      {
+        "signature": "SchemaAddFromAsset(SassetFile As String, Semail As String, Spassword As String) As ResumableSub"
+      },
+      {
+        "signature": "SchemaRestore(Surl As String, Semail As String, Spassword As String, lstCollections As List) As ResumableSub"
+      },
+      {
+        "signature": "SchemaAdd(Surl As String, Semail As String, Spassword As String, lstCollections As List) As ResumableSub"
+      },
+      {
+        "signature": "SchemaUpdate(Surl As String, Semail As String, Spassword As String, lstCollections As List) As ResumableSub"
+      },
+      {
+        "signature": "SchemaBackUp(PrjName As String, Surl As String, Semail As String, Spassword As String) As ResumableSub"
+      },
+      {
+        "signature": "Download(Content As String, FileName As String)"
+      },
+      {
+        "signature": "SetRecordAsIs(Rec As Map)"
+      },
+      {
+        "signature": "SchemaGet(PrjName As String, Surl As String, Semail As String, Spassword As String) As ResumableSub"
+      },
+      {
+        "signature": "SchemaTableGet(FtblName As String, Surl As String, Semail As String, Spassword As String) As ResumableSub"
+      },
+      {
+        "signature": "MoveStart"
+      },
+      {
+        "signature": "SetNextID"
+      },
+      {
+        "signature": "ADD_ORDER_BY_UPDATED_AT As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "ADD_ORDER_BY_CREATED_AT As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "USER_REVOKE_GOOGLE_TOKEN"
+      },
+      {
+        "signature": "USER_AUTH_WITH_GOOGLE As ProfileType"
+      },
+      {
+        "signature": "SchemaClear"
+      },
+      {
+        "signature": "RemoveField(FldName As String)"
+      },
+      {
+        "signature": "SELECT_TO_VIEW(NameOf As String) As ResumableSub"
+      },
+      {
+        "signature": "SELECT_TO_VIEW_ONLY(NameOf As String) As ResumableSub"
+      },
+      {
+        "signature": "orderBy(lstFldNames As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "groupBy(lstFldNames As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "orderByDesc(lstFldNames As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "selectFields(lstFldNames As List) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereEqual(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereEqual(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereGreaterThan(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereGreaterThan(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereGreaterThanEqualTo(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereGreaterThanEqualTo(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereLike(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereLike(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereNotLike(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereNotLike(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereLessThanEqualTo(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereLessThanEqualTo(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereLessThan(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereLessThan(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereBetween(FldName As String, FldStart As Object, FldEnd As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "whereNotEqual(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "OrWhereNotEqual(FldName As String, FldValue As Object) As B4XDaisyPocketBase"
+      },
+      {
+        "signature": "SetAuthorizationBearerToken(Token As String)"
+      },
+      {
+        "signature": "CREATE_VIEW(NameOf As String, Qry As String) As ResumableSub"
       },
       {
         "signature": "GetJWTPayload(Token As String) As Map"
@@ -15958,6 +16786,9 @@
         "signature": "setBorderColor(Value As Int)"
       },
       {
+        "signature": "Close"
+      },
+      {
         "signature": "getBorderColor As Int"
       },
       {
@@ -16813,6 +17644,9 @@
       },
       {
         "signature": "AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)"
+      },
+      {
+        "signature": "IsReady As Boolean"
       },
       {
         "signature": "AddLayer(ChildView As B4XView) As Int"
@@ -20208,6 +21042,15 @@
         "signature": "HSLToInt(H As Int, S As Double, L As Double, A As Int) As Int"
       },
       {
+        "signature": "isBase64(Text As String) As Boolean"
+      },
+      {
+        "signature": "ConvertStringToBase64(Text As String) As String"
+      },
+      {
+        "signature": "ConvertBase64ToString(Text As String) As String"
+      },
+      {
         "signature": "SetTextOrCSBuilderToLabel(Xlbl As B4XView, Text As Object)"
       },
       {
@@ -20218,6 +21061,12 @@
       },
       {
         "signature": "CreateB4XImageView As B4XImageView"
+      },
+      {
+        "signature": "CreateHaloEffect(Parent As B4XView, X As Int, Y As Int, Clr As Int)"
+      },
+      {
+        "signature": "CreateHaloEffectHelper(Parent As B4XView, bmpBmp As B4XBitmap, X As Int, Y As Int, Clr As Int, Radius As Int)"
       },
       {
         "signature": "GetCheckedRadio(Parent As B4XView, GroupName As String) As B4XDaisyRadio"
@@ -20484,6 +21333,9 @@
         "signature": "GetPropColor(Props As Map, Key As String, DefaultValue As Int) As Int"
       },
       {
+        "signature": "ResolveColorValue(Value As Object, DefaultColor As Int) As Int"
+      },
+      {
         "signature": "GetPropDip(Props As Map, Key As String, DefaultDip As Float) As Float"
       },
       {
@@ -20673,6 +21525,9 @@
         "signature": "ValidateControls(lstControls As List) As Boolean"
       },
       {
+        "signature": "RaiseEventIfSubExists(Callback As Object, FullSubName As String, lstParams As List) As Boolean"
+      },
+      {
         "signature": "SubArgCount(Target As Object, SubName As String) As Int"
       },
       {
@@ -20688,6 +21543,9 @@
       },
       {
         "signature": "DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)"
+      },
+      {
+        "signature": "ResolveColorValue(Value As Object, DefaultColor As Int) As Int"
       },
       {
         "signature": "Base_Resize(Width As Double, Height As Double)"

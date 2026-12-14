@@ -24,7 +24,7 @@ hand-authored, never hand-patched**.
 
 The B4X extractor already exists:
 `skills/sd5-book-to-skill/scripts/extract.py` (`#Event`,
-`#DesignerProperty`, explicit `Public Sub`, public fields, demo-usage scan →
+`#DesignerProperty`, `Public Sub` and unqualified B4X-public `Sub`, `Class_Globals` public fields, demo-usage scan →
 `work/components.json`) + `gen_components.py` (rewrites
 `api-cheat-sheet.md`, updates `component-manifest.md`, patches
 `components/*.md` API sections, writes `work/api-diff.md`).
@@ -46,9 +46,8 @@ treating them as absent.
 
 ## 4. Extraction Algorithm (per `B4XDaisy*.bas`)
 
-1. Explicit `Public Sub` declarations + params + returns → methods. Zero-argument declarations may omit parentheses; unqualified and `Private Sub` declarations are not exported.
-2. `#DesignerProperty` members → designer props; other `Public`
-   members → runtime props.
+1. `Public Sub` and unqualified B4X-public `Sub` declarations (excluding `Private Sub`, `Class_Globals`, and `Process_Globals`) + params + returns → methods. Zero-argument declarations may omit parentheses.
+2. `#DesignerProperty` members → designer props; `Public [const]` members inside `Class_Globals` (`Sub Class_Globals` or `Private Sub Class_Globals`) → runtime fields.
 3. `Event` declarations + `RaiseEvent` sites → events.
 4. Checksum over **normalized** form (comments/whitespace stripped) —
    comment-only edits must not register as drift.

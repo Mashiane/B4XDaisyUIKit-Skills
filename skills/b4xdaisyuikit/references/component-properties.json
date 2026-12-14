@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 13:37 UTC",
+  "generated": "2026-12-14 16:12 UTC",
   "components": {
     "B4XDaisyAccordion": {
       "designer": [
@@ -366,6 +366,14 @@
           "default": "True",
           "list": "",
           "description": "Automatically resize height to fit content."
+        },
+        {
+          "key": "AutoHeight",
+          "displayName": "Auto Height",
+          "type": "Boolean",
+          "default": "True",
+          "list": "",
+          "description": "Automatically resize height to fit multi-line content."
         },
         {
           "key": "BackgroundColor",
@@ -4794,6 +4802,10 @@
         {
           "name": "mBase",
           "type": "B4XView"
+        },
+        {
+          "name": "ExtraWidth",
+          "type": "Int"
         }
       ],
       "types": []
@@ -5190,7 +5202,28 @@
     },
     "B4XDaisyEnjoyHint": {
       "designer": [],
-      "fields": [],
+      "fields": [
+        {
+          "name": "BtnNextText",
+          "type": "String"
+        },
+        {
+          "name": "BtnSkipText",
+          "type": "String"
+        },
+        {
+          "name": "BtnPrevText",
+          "type": "String"
+        },
+        {
+          "name": "BtnFinishText",
+          "type": "String"
+        },
+        {
+          "name": "RectCornerRadius",
+          "type": "Int"
+        }
+      ],
       "types": [
         {
           "name": "EnjoyHintStep",
@@ -6116,7 +6149,64 @@
     },
     "B4XDaisyFlexLayout": {
       "designer": [],
-      "fields": [],
+      "fields": [
+        {
+          "name": "Direction",
+          "type": "String"
+        },
+        {
+          "name": "WrapMode",
+          "type": "String"
+        },
+        {
+          "name": "Wrap",
+          "type": "Boolean"
+        },
+        {
+          "name": "GapX",
+          "type": "Int"
+        },
+        {
+          "name": "GapY",
+          "type": "Int"
+        },
+        {
+          "name": "PaddingLeft",
+          "type": "Int"
+        },
+        {
+          "name": "PaddingTop",
+          "type": "Int"
+        },
+        {
+          "name": "PaddingRight",
+          "type": "Int"
+        },
+        {
+          "name": "PaddingBottom",
+          "type": "Int"
+        },
+        {
+          "name": "JustifyContent",
+          "type": "String"
+        },
+        {
+          "name": "AlignItems",
+          "type": "String"
+        },
+        {
+          "name": "AlignContent",
+          "type": "String"
+        },
+        {
+          "name": "AnimateDuration",
+          "type": "Int"
+        },
+        {
+          "name": "AllowShrinkWhenWrap",
+          "type": "Boolean"
+        }
+      ],
       "types": []
     },
     "B4XDaisyFlexPanel": {
@@ -9554,7 +9644,208 @@
     },
     "B4XDaisyPocketBase": {
       "designer": [],
-      "fields": [],
+      "fields": [
+        {
+          "name": "DB_BOOL",
+          "type": "String"
+        },
+        {
+          "name": "DB_INT",
+          "type": "String"
+        },
+        {
+          "name": "DB_FILE",
+          "type": "String"
+        },
+        {
+          "name": "DB_STRING",
+          "type": "String"
+        },
+        {
+          "name": "DB_REAL",
+          "type": "String"
+        },
+        {
+          "name": "DB_BLOB",
+          "type": "String"
+        },
+        {
+          "name": "DB_FLOAT",
+          "type": "String"
+        },
+        {
+          "name": "DB_INTEGER",
+          "type": "String"
+        },
+        {
+          "name": "DB_TEXT",
+          "type": "String"
+        },
+        {
+          "name": "DB_LONGTEXT",
+          "type": "String"
+        },
+        {
+          "name": "DB_DOUBLE",
+          "type": "String"
+        },
+        {
+          "name": "DB_NUMBER",
+          "type": "String"
+        },
+        {
+          "name": "DB_RELATION",
+          "type": "String"
+        },
+        {
+          "name": "DB_JSON",
+          "type": "String"
+        },
+        {
+          "name": "DB_DATE",
+          "type": "String"
+        },
+        {
+          "name": "UseAPIKey",
+          "type": "Boolean"
+        },
+        {
+          "name": "RowCount",
+          "type": "Int"
+        },
+        {
+          "name": "Record",
+          "type": "Map"
+        },
+        {
+          "name": "result",
+          "type": "List"
+        },
+        {
+          "name": "Success",
+          "type": "Boolean"
+        },
+        {
+          "name": "Tag",
+          "type": "Object"
+        },
+        {
+          "name": "Schema",
+          "type": "Map"
+        },
+        {
+          "name": "PrimaryKey",
+          "type": "String"
+        },
+        {
+          "name": "DisplayField",
+          "type": "String"
+        },
+        {
+          "name": "Singular",
+          "type": "String"
+        },
+        {
+          "name": "Plural",
+          "type": "String"
+        },
+        {
+          "name": "DisplayValue",
+          "type": "String"
+        },
+        {
+          "name": "UserProfile",
+          "type": "ProfileType"
+        },
+        {
+          "name": "IsAuthenticated",
+          "type": "Boolean"
+        },
+        {
+          "name": "ShowLog",
+          "type": "Boolean"
+        },
+        {
+          "name": "Operations",
+          "type": "List"
+        },
+        {
+          "name": "UseBatch",
+          "type": "Boolean"
+        },
+        {
+          "name": "UseRawInsertForm",
+          "type": "Boolean"
+        },
+        {
+          "name": "UseRawUpdateForm",
+          "type": "Boolean"
+        },
+        {
+          "name": "UsersCollectionName",
+          "type": "String"
+        },
+        {
+          "name": "skipTotal",
+          "type": "Boolean"
+        },
+        {
+          "name": "batchSize",
+          "type": "Int"
+        },
+        {
+          "name": "Upgrade",
+          "type": "Boolean"
+        },
+        {
+          "name": "ListRule",
+          "type": "String"
+        },
+        {
+          "name": "ViewRule",
+          "type": "String"
+        },
+        {
+          "name": "CreateRule",
+          "type": "String"
+        },
+        {
+          "name": "UpdateRule",
+          "type": "String"
+        },
+        {
+          "name": "DeleteRule",
+          "type": "String"
+        },
+        {
+          "name": "MatchSchema",
+          "type": "Boolean"
+        },
+        {
+          "name": "CountRecords",
+          "type": "Boolean"
+        },
+        {
+          "name": "UserRecord",
+          "type": "Map"
+        },
+        {
+          "name": "UserToken",
+          "type": "String"
+        },
+        {
+          "name": "UserModel",
+          "type": "Map"
+        },
+        {
+          "name": "UserValid",
+          "type": "Boolean"
+        },
+        {
+          "name": "GetFiles",
+          "type": "Boolean"
+        }
+      ],
       "types": [
         {
           "name": "ProfileType",
@@ -12027,6 +12318,14 @@
         {
           "name": "mBase",
           "type": "B4XView"
+        },
+        {
+          "name": "StrokeWidth",
+          "type": "Float"
+        },
+        {
+          "name": "StrokeColor",
+          "type": "Int"
         }
       ],
       "types": []

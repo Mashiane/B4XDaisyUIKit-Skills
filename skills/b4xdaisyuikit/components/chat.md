@@ -96,6 +96,7 @@ End Sub
 - `AddToParentAt(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
 - `View As B4XView`
 - `AddViewToContent(ChildView As B4XView, Left As Int, Top As Int, Width As Int, Height As Int)`
+- `IsReady As Boolean`
 - `setTag(Value As Object)`
 - `getTag As Object`
 - `setPadding(Value As String)`

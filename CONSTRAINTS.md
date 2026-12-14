@@ -37,7 +37,7 @@ The skill corpus and test suites must never ratchet backward. Metrics must meet 
 | Metric | Minimum Floor | Current Value | Verification Source |
 | :--- | :---: | :---: | :--- |
 | **Documented Components** | $\ge 108$ | 111 | `components/*.md` count |
-| **Reference Guides** | $\ge 20$ | 25 | `references/*.md` count |
+| **Reference Guides** | $\ge 20$ | 28 | `references/*.md` count |
 | **Domain Cookbooks** | $\ge 9$ | 10 | `chapters/*.md` count |
 | **Formalized Negative Rules** | $\ge 50$ | 50 | `references/negative-knowledge.md` (`NEG-*`) |
 | **daisyUI v5 Parity Coverage** | $\ge 95\%$ | 100.0% mapped (53/68 exact 1:1, 15/68 composition) | `daisyui-parity-benchmark.md` |
@@ -77,4 +77,8 @@ powershell -ExecutionPolicy Bypass -File tools/check-constraints.ps1
 
 # Strict verification (release-blocking: zero warnings, zero expired exceptions)
 powershell -ExecutionPolicy Bypass -File tools/check-constraints.ps1 -Strict
+
+# Conformance & delivery evidence suites
+powershell -ExecutionPolicy Bypass -File tools/test-verify-conformance.ps1
+powershell -ExecutionPolicy Bypass -File tools/test-delivery-evidence.ps1
 ```

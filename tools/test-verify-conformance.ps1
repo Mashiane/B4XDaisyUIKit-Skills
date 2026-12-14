@@ -56,6 +56,35 @@ try {
         $failures.Add("repository API corpus is incomplete or invalid.`n$repoCorpusText")
     }
 
+    $repoPocketBaseApp = Join-Path $tempRoot 'repo-pb-app'
+    New-Item -ItemType Directory -Path $repoPocketBaseApp -Force | Out-Null
+    Write-Fixture (Join-Path $repoPocketBaseApp 'approved-components.json') '["B4XDaisyPocketBase"]'
+    Write-Fixture (Join-Path $repoPocketBaseApp 'TestPb.b4a') @'
+Build1=fixture
+NumberOfModules=1
+Module1=B4XMainPage
+'@
+    Write-Fixture (Join-Path $repoPocketBaseApp 'B4XMainPage.bas') @'
+B4A=true
+Sub Class_Globals
+    Public pb As B4XDaisyPocketBase
+End Sub
+
+Private Sub Render
+    pb.Initialize(Me, "pb", "https://example.invalid", "posts")
+    pb.SetField("title", "hello")
+    Wait For (pb.CREATE) Complete (res As Map)
+    If pb.Success Then Log("ok")
+End Sub
+'@
+    $repoPbOutput = & $shell -NoProfile -ExecutionPolicy Bypass -File $gate `
+        -AppFolder $repoPocketBaseApp -Manifest $repoManifest 2>&1
+    $repoPbText = $repoPbOutput | Out-String
+    $tests.Add('repository corpus accepts extracted PocketBase bare Subs and Public fields')
+    if ($LASTEXITCODE -ne 0 -or $repoPbText -notmatch 'RESULT: PASS') {
+        $failures.Add("repository PocketBase conformance failed.`n$repoPbText")
+    }
+
     Write-Fixture $manifest @'
 ## Support index
 | Component | Status | Demo pages |
@@ -157,9 +186,9 @@ End Sub
     Assert-Gate 'unknown property fails' ($cleanSource.Replace('btn.Active = True', 'btn.NotAProperty = True')) 1 'NotAProperty'
     Assert-Gate 'unknown method and web API leakage fail' ($cleanSource.Replace('btn.Refresh', 'btn.SetComponent("btn")')) 1 'SetComponent'
     Assert-Gate 'unsupported PocketBase method fails' ($cleanSource.Replace('pb.ListKeys', 'pb.GetList')) 1 'GetList'
-    Assert-Gate 'unextracted PocketBase create method fails' ($cleanSource.Replace('pb.ListKeys', 'pb.CREATE')) 1 'CREATE'
-    Assert-Gate 'unextracted PocketBase setter fails' ($cleanSource.Replace('pb.ListKeys', 'pb.SetField("title", "value")')) 1 'SetField'
-    Assert-Gate 'unextracted PocketBase field fails' ($cleanSource.Replace('Wait For (pb.ListKeys) Complete (keys As List)', 'If pb.Success Then Log("saved")')) 1 'Success'
+    Assert-Gate 'unlisted fixture PocketBase create method fails' ($cleanSource.Replace('pb.ListKeys', 'pb.CREATE')) 1 'CREATE'
+    Assert-Gate 'unlisted fixture PocketBase setter fails' ($cleanSource.Replace('pb.ListKeys', 'pb.SetField("title", "value")')) 1 'SetField'
+    Assert-Gate 'unlisted fixture PocketBase field fails' ($cleanSource.Replace('Wait For (pb.ListKeys) Complete (keys As List)', 'If pb.Success Then Log("saved")')) 1 'Success'
     Assert-Gate 'wrong method argument count fails' ($cleanSource.Replace('btn.setText("ok")', 'btn.setText("ok", "extra")')) 1 'expects 1 argument(s), got 2'
     Assert-Gate 'unknown event fails' ($cleanSource.Replace('Sub pb_Connect(data As Map)', 'Sub pb_Unlisted(data As Map)')) 1 'pb_Unlisted'
     Assert-Gate 'wrong event argument count fails' ($cleanSource.Replace('Sub pb_Connect(data As Map)', 'Sub pb_Connect()')) 1 'handler has 0'

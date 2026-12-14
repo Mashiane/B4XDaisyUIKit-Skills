@@ -133,7 +133,7 @@ End Sub
 
 Validation follows the B4XPage demo methodology: call `Validate()` on each required component directly and branch on its boolean (evidence: `B4XPageRange.bas:492-504`, `B4XPageRating.bas:510-522`). Do NOT use `B4XDaisyVariants.ValidateRequiredControls(Parent)` — it recurses into native `TextView` children and silently no-ops; see [negative-knowledge.md](../references/negative-knowledge.md) §3a.
 
-The extracted public API for `B4XDaisyPocketBase` contains only `Initialize`, `ListKeys`, and `GetJWTPayload`. It does not expose `SetField`, `CREATE`, or `Success`; this example validates and serializes the form but intentionally does not implement persistence. Use a separately verified HTTP integration for writes.
+`B4XDaisyPocketBase` is **Documented-only** (requires `approved-components.json` or explicit user approval before use). Successful fields serialize into a `Map` and submit asynchronously via `SetRecord` + `CREATE` [521, 526]:
 
 ```b4x
 Private Sub btnSave_Click(Tag As Object)
@@ -156,7 +156,16 @@ Private Sub btnSave_Click(Tag As Object)
         "agreed": toggleTerms.Checked _
     )
     
-    ' 3. Continue with a separately verified HTTP persistence layer.
+    ' 3. Persist asynchronously with B4XDaisyPocketBase (Documented-only; requires user approval)
+    Dim pb As B4XDaisyPocketBase
+    pb.Initialize(Me, "pb", "https://my-daisy-backend.net", "profiles")
+    pb.SetRecord(payload)
+    Wait For (pb.CREATE) Complete (res As Map)
+    If pb.Success Then
+        B4XPages.MainPage.ShowToastSuccess("Profile saved.", True)
+    Else
+        B4XPages.MainPage.ShowToastError("Database error. Please try again.", True)
+    End If
 End Sub
 
 ```

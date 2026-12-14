@@ -51,10 +51,15 @@ B4XDaisyVariants.SetTheme("dark")
 
 ## 6. Public Methods & APIs
 - `HSLToInt(H As Int, S As Double, L As Double, A As Int) As Int`
+- `isBase64(Text As String) As Boolean`
+- `ConvertStringToBase64(Text As String) As String`
+- `ConvertBase64ToString(Text As String) As String`
 - `SetTextOrCSBuilderToLabel(Xlbl As B4XView, Text As Object)`
 - `SetBitmapAndFill(ImageView As B4XView, bmpBmp As B4XBitmap)`
 - `CreateLabel As B4XView`
 - `CreateB4XImageView As B4XImageView`
+- `CreateHaloEffect(Parent As B4XView, X As Int, Y As Int, Clr As Int)`
+- `CreateHaloEffectHelper(Parent As B4XView, bmpBmp As B4XBitmap, X As Int, Y As Int, Clr As Int, Radius As Int)`
 - `GetCheckedRadio(Parent As B4XView, GroupName As String) As B4XDaisyRadio`
 - `CreateRipple(Parent As B4XView, TouchX As Float, TouchY As Float, RippleColor As Int, DurationMs As Int, CornerRadius As Int)`
 - `GetCheckedValue(Parent As B4XView, GroupName As String) As String`
@@ -143,6 +148,7 @@ B4XDaisyVariants.SetTheme("dark")
 - `GetPropLong(Props As Map, Key As String, DefaultValue As Long) As Long`
 - `GetPropBool(Props As Map, Key As String, DefaultValue As Boolean) As Boolean`
 - `GetPropColor(Props As Map, Key As String, DefaultValue As Int) As Int`
+- `ResolveColorValue(Value As Object, DefaultColor As Int) As Int`
 - `GetPropDip(Props As Map, Key As String, DefaultDip As Float) As Float`
 - `GetPropSizeDip(Props As Map, Key As String, DefaultDip As Object) As Float`
 - `TailwindSizeToPx(Value As Object, DefaultPx As Float) As Float`
@@ -206,6 +212,7 @@ B4XDaisyVariants.SetTheme("dark")
 - `ApplyEditTextBorder(Target As B4XView, BackgroundColor As Int, BorderWidthDip As Int, BorderColor As Int, CornerDip As Int)`
 - `ValidateRequiredControls(Parent As B4XView) As Boolean`
 - `ValidateControls(lstControls As List) As Boolean`
+- `RaiseEventIfSubExists(Callback As Object, FullSubName As String, lstParams As List) As Boolean`
 - `SubArgCount(Target As Object, SubName As String) As Int`
 - `RequestDisallowParentIntercept(View As B4XView, Action As Int)`
 

@@ -13,9 +13,9 @@ Use this generated reference to prevent invented B4XDaisyUIKit APIs while assemb
 
 ## Snapshot
 
-- Generated: 2026-12-02 13:37 UTC
+- Generated: 2026-12-14 16:12 UTC
 - Source repository: `Mashiane/0SithasoDaisyUIKit`
-- Library artifact: `B4A/B4XDaisyUIKit.b4xlib` (v0.98)
+- Library artifact: `B4A/B4XDaisyUIKit.b4xlib` (v0.99)
 - B4XPage demos scanned: 100
 - B4XDaisy source modules found: 107
 - Demo-referenced components: 92

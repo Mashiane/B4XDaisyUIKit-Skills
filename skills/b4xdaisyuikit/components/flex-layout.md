@@ -63,5 +63,18 @@ flex.Relayout
 - `GetContentHeight As Int`
 
 ## 7. Public Fields
-(none declared in packaged source)
+- `Direction As String`
+- `WrapMode As String`
+- `Wrap As Boolean`
+- `GapX As Int`
+- `GapY As Int`
+- `PaddingLeft As Int`
+- `PaddingTop As Int`
+- `PaddingRight As Int`
+- `PaddingBottom As Int`
+- `JustifyContent As String`
+- `AlignItems As String`
+- `AlignContent As String`
+- `AnimateDuration As Int`
+- `AllowShrinkWhenWrap As Boolean`
 

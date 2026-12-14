@@ -28,6 +28,7 @@ G0 contract -> verify-contract.ps1 (build-manifest.ps1 regenerates application-m
 - **verify-ime-forms.ps1**: blocks builds (`-Phase Static`) when `B4XDaisyInput` forms lack focus-order contracts, IME/Enter handlers, or Activity resize dispatch; blocks release (`-Phase Runtime`) without device evidence.
 - **build-watch.ps1** (`b4x-project-bootstrap`, auto-run by `install.ps1`): checks crash/ANR/`ClassNotFound`/`ResourceNotFound`, touch targets < 48dp, TalkBack labels, startup time, and jank; writes `ux-review/BUILD-WATCH-<YYYYMMDD>.md`.
 - **capture-screens.ps1** + **ux-review.md**: captures device PNGs and runs post-build visual review, marking `BUILD-WATCH` items **Verified at build**.
+- **check-delivery.ps1** (`references/lib/Evidence.psm1`): sole machine delivery authority (`G8`). Reads `.agent/DELIVERY.json` (written by `b4x-orchestrator/references/run-pipeline.ps1`) and returns `STALE` (`exit 1`) if any `.b4a`, `.bas`, `Files/`, or `contract/` file changed after capture.
 
 ## When to Use / NOT to Use
 

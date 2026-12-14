@@ -1,10 +1,8 @@
 # Chapter 9: Realtime Backend Integration, Media Attachments & Signatures
 
-This chapter demonstrates the field-service form UI, file attachments via `B4XDaisyFileHandler`, digital signature capture with `B4XDaisySignaturePad`, and document rendering with `B4XDaisyPDFView`, while documenting the verified public boundary of `B4XDaisyPocketBase`. Record persistence requires a separately verified HTTP integration.
+This chapter demonstrates how to integrate `B4XDaisyPocketBase` (REST polling — see limits below) alongside file attachments via `B4XDaisyFileHandler`, digital signature capture with `B4XDaisySignaturePad`, and document rendering with `B4XDaisyPDFView`.
 
 > **Backend limits (negative-knowledge.md §2, binding):** `B4XDaisyPocketBase` is **Documented-only** — needs explicit user approval before use. REST-only: no offline/local sync, no realtime SSE (`SubscribeToCollection` does not exist — poll instead), no JWT auto-refresh (sessions expire silently; re-authenticate), large file uploads encode Base64 in memory first (~5MB crash risk on low-memory devices), no multi-record transactions, no schema migration from app code.
-
-> **Verified API boundary:** the packaged public API exposes only `Initialize`, `ListKeys`, and `GetJWTPayload` for `B4XDaisyPocketBase`. It does not expose record create/update methods. This chapter's form UI does not persist records; use a separately verified HTTP integration before enabling backend writes.
 
 ---
 
@@ -144,15 +142,23 @@ Private Sub btnSaveOrder_Click (Tag As Object)
         Return
     End If
 
-    orderStatusAlert.Variant = "warning"
-    orderStatusAlert.Text = "Record writes require a separately verified HTTP integration."
+    pb.SetField("customer", customerInput.Text)
+    pb.SetField("status", "completed")
+    Wait For (pb.CREATE) Complete (res As Map)
+    If pb.Success Then
+        orderStatusAlert.Variant = "success"
+        orderStatusAlert.Text = "Order saved to PocketBase."
+    Else
+        orderStatusAlert.Variant = "error"
+        orderStatusAlert.Text = "Failed to save order."
+    End If
 End Sub
 
 ---
 
 ## 9.2 Error Taxonomy, Retry & Cache-First (Resilience)
 
-Every separately implemented backend call must classify failures — never swallow them, never retry blindly:
+Every backend call must classify failures — never swallow them, never retry blindly:
 
 | Failure | Strategy |
 |---|---|
@@ -162,6 +168,23 @@ Every separately implemented backend call must classify failures — never swall
 | Parse (unexpected shape) | Gated log + fall back to cached state |
 | Unexpected (5xx, crash in handler) | Gated log + error alert with retry action |
 
-Do not implement this retry loop around `B4XDaisyPocketBase`: its extracted public API has no record-write method. Add and verify an HTTP write implementation before applying the retry policy.
+Retry pattern (`ResumableSub`, backoff 500ms -> 1s -> 2s):
 
-For a separately implemented HTTP layer, use local SQLite/KeyValueStore as the cache-first source of truth — render cached data immediately, sync in background, and reconcile on success. Auth-gated calls re-authenticate on 401 before one retry, then redirect to login.
+```b4x
+Private Sub SaveRecordWithRetry(mRecord As Map) As ResumableSub
+    Dim iAttempt As Int
+    For iAttempt = 1 To 3
+        Try
+            pb.SetRecord(mRecord)
+            Wait For (pb.CREATE) Complete (mResult As Map)
+            If pb.Success Then Return True
+        Catch
+            If B4XDaisyApp.DebugLogs Then Log("B4XPageOrders.SaveRecordWithRetry: " & LastException.Message)
+        End Try
+        Sleep(500 * Power(2, iAttempt - 1))
+    Next
+    Return False
+End Sub
+```
+
+Use local SQLite/KeyValueStore as the cache-first source of truth — render cached data immediately, sync in background, and reconcile on success. Auth-gated calls re-authenticate on 401 before one retry, then redirect to login.

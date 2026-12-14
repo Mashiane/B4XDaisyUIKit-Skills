@@ -152,6 +152,7 @@ sheet.Present
 - `setBackdropOpacity(Value As Int)`
 - `getBackdropOpacity As Int`
 - `setBorderColor(Value As Int)`
+- `Close`
 - `getBorderColor As Int`
 - `setBorderWidth(Value As Int)`
 - `getBorderWidth As Int`

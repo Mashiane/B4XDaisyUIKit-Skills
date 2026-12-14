@@ -1,16 +1,17 @@
 {
-  "generated": "2026-12-02 13:37 UTC",
-  "library_version": "0.98",
-  "source_commit": "unknown",
+  "generated": "2026-12-14 16:12 UTC",
+  "library_version": "0.99",
+  "source_commit": "c23cde79",
   "components": {
     "B4XDaisyAccordion": {
       "source-class": "B4XDaisyAccordion",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8d5b37d8aa0768076c3c9be70370d9ab452ff2ab3c3793af309215f826b999b4",
       "member_checksums": {
         "#Event": "bce65f8216cc16c9285a8104be436b09825b8016c53203616f184bb883687613",
         "#DesignerProperty": "a0e8fa69806c6444be70beb69906e44107c8ab8af4dc3305c70937c16f3e97d0",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -70,16 +71,17 @@
         "B4XPageAccordion.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyActionSheet": {
       "source-class": "B4XDaisyActionSheet",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "c62d6d34be08f1c9ebbe8c18033516d6f86e8547ae6911fd878adc7b3b13f1fa",
       "member_checksums": {
         "#Event": "41b83e26e5e540361e611d9dfc419e3890c9d4692f585eb4c108a15caa3b8de3",
         "#DesignerProperty": "2c19174b3326ee69a7cc7ecdff379b5860793fc9fa7c4bd38c455af74e4c02de",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub AddButton": "9758a5f5e558dbdc615c0432fa78641a27f44b598cc859ab2c97fb10c31411c3",
         "Public Sub SetButtonData": "9b6a8319a73f91c8e1aa8c0c7a410269921e6f5f5de2a23521802eed6573b407",
@@ -152,16 +154,17 @@
       "demos": [
         "B4XPageActionSheet.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyAlert": {
       "source-class": "B4XDaisyAlert",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "85910231b1209b0e8c3af01cf865f79f4d2307a4e37b284f13a47ebfd5fbc4fa",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "2a526f07422f92cb0f9fd7ee982e132710b928409ad8a6bdb3a3814207166de9",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "2dca55fea35e3ab0a76c8d19d6772f88f0b1b1cd8cf6953aa69702c8040825a2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -185,6 +188,8 @@
         "Public Sub getHeight As Float": "7069949b2bbd0397e4b6c65d21910fad90a680534415078c7539933e3604707b",
         "Public Sub setAutoResize": "598baf5b8c2ddbc815363aeebbc63a46e0757759b811b0fe290df7b40ce9a553",
         "Public Sub getAutoResize As Boolean": "54c0609a94ee2a4f22e8a2ac750a34f2fb74776a74f127a8e0c6ab7eae3fce86",
+        "Public Sub setAutoHeight": "2130313d05a281f5b4825504c35287e2bd8c23a3491b37e381abb51503050512",
+        "Public Sub getAutoHeight As Boolean": "9a588cfdf648ff2cd10364e9949a22db08830d59426cc3b236e42e0b349be5fc",
         "Public Sub setVariant": "75410278039ed156f9f9b2d7db214d4e92b662537d48b7ecac5a9568964a078f",
         "Public Sub getVariant As String": "53c93305f44b3e4b5ec7da0845ca4b1b8283510f651d370d3668a7cce0dd6af7",
         "Public Sub setStyle": "c5dc02ca8edb941b80935b9d67660088f548d52e1ae05314f9a897d1ee0cf44d",
@@ -256,14 +261,15 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageFlexLayoutDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyAnimation": {
       "source-class": "B4XDaisyAnimation",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "9eb511da2d16094f56bb5075657d984e54d6ba137118c9e1622ad05f443de4b8",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301",
         "Public Sub SetNativeAlpha": "64ce1ecba915509a7c129b213bd9541e10ce3483c2acece565ea7ebb674aa7c7",
         "Public Sub SetNativeRotation": "587b2a35be3cacabb6380383b115592df82cbcab90c0669bcd8ac060a005bd18",
@@ -351,14 +357,15 @@
       "demos": [
         "B4XPageEasing.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyApp": {
       "source-class": "B4XDaisyApp",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "5d95977cbcf8207e2e27fedce11510d0867fa55938f83492aeead63f3de7bc88",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "391828625be1e43971a9c7a33d0e40cb3470e9a5ffa5d5c33d8c792af410c364",
       "member_checksums": {
+        "Sub Process_Globals": "968713b67a321cd61ea318eeebd72c3857dbd5b182603a0f8448783fc13bc99d",
         "Public Sub ClearSvgTextCache": "738434242b097214100f8010c5834bab4a36d09bea915a348655126d520495bd",
         "Public Sub GetCachedSvgBitmap": "3f08c194ab4ee30158ec37b72307f32ea0effdcdcb7621d904f2e8ea2aef5e1d",
         "Public Sub PutCachedSvgBitmap": "373daeda46498f1260e8bdb719a8133a318444a3406b2faab870e2f125a3fe93",
@@ -392,15 +399,16 @@
         "B4XPageSweetAlertInputs.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyAura": {
       "source-class": "B4XDaisyAura",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "aabd62fbfc3432ad626edc2b6143726d2923b169609b065bd6bdc17a482dd7a5",
       "member_checksums": {
         "#DesignerProperty": "b243a149665bd645457d7bb116ff2ddc7dd6fdf02ddb49a2b644531ba64e1c73",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -459,16 +467,17 @@
       "demos": [
         "B4XPageAura.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyAvatar": {
       "source-class": "B4XDaisyAvatar",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "933010afa01fb0330f946a86233585112d8ed844c95fd0f52af870834ae8c771",
       "member_checksums": {
         "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
         "#DesignerProperty": "7c29f7b8978a3c4d4c39b0fcfd496c085b3ce77ffac1f76ca0ee2a2fac263c26",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -480,6 +489,7 @@
         "Public Sub GetActualHeight As Int": "834ed5e38b25784977e6ae17d193e239a1d3e93b46c9d1c5f15cb8be45c1a6ee",
         "Public Sub GetActualWidth As Int": "4330bfa68e1f37176c40686788b41fd2dfe480a38e507448d04ac3d8ca0539c8",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
+        "Sub IsReady As Boolean": "ef0cc57a2f92bdb6a69a256866b6336c2cdefb21a0e004c8f854127524ff257d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub ResizeToParent": "79254e9e0dbb7a13542387e2adc540629cbf89fb9e7ad02982ba59f171d81fb9",
@@ -606,15 +616,16 @@
         "B4XPageStack.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyAvatarGroup": {
       "source-class": "B4XDaisyAvatarGroup",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "a22caded9144862a7461c0bd66e6e578ee9403b2c79b7d76e7796372ecab40e5",
       "member_checksums": {
         "#DesignerProperty": "2dca55fea35e3ab0a76c8d19d6772f88f0b1b1cd8cf6953aa69702c8040825a2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -667,16 +678,17 @@
         "B4XPageAvatar.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBadge": {
       "source-class": "B4XDaisyBadge",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "6aa65b383a23133e0b0037708c9e53705fcb8890b3cf96b2423d3c9b23a9a8ff",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "65f6c2f80c8b2aff96adf9a48856fab34d3bc3b3bab16757d664f8b5cd537678",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -785,16 +797,17 @@
         "B4XPageTooltip.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBadgeGroupSelect": {
       "source-class": "B4XDaisyBadgeGroupSelect",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "a2b9b2e91afde478129f3fc602652667fe10f92a43c6e145d9230aae2d87f4a1",
       "member_checksums": {
         "#Event": "8bf0320e813c9fe0e848c211c037546059b22112940782708d07ac2f7860d6b7",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -912,16 +925,17 @@
         "B4XPageBadge.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBoomMenu": {
       "source-class": "B4XDaisyBoomMenu",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "eab8575aa6305cc4b74a834eefec5426ac3e92bef6eb9597477c650bb45962d0",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "6dc9d85d5dbd832b0cf268a46952b4d82652482e543efa17520933fa31a31fc3",
       "member_checksums": {
         "#Event": "48722c0f2d9eac8174e4dded47628de29e8de40e516c862b060f922feef7841a",
         "#DesignerProperty": "490e95a54d483319e24dda19628a63fd53393258372316a1c9b0062f8088e46b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -1057,14 +1071,15 @@
       "demos": [
         "B4XPageBoomMenu.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBoomPathManager": {
       "source-class": "B4XDaisyBoomPathManager",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ef1ae52f554d289a1abd0a78ba4664a25d4a968dc8355b76beebe41ba945b7e6",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1073,14 +1088,15 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBoxModel": {
       "source-class": "B4XDaisyBoxModel",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8dfa810a440891b003194f1b9b6d838e863e523410966411ec172699a6e3d879",
       "member_checksums": {
+        "Sub Process_Globals": "968713b67a321cd61ea318eeebd72c3857dbd5b182603a0f8448783fc13bc99d",
         "Public Sub GetDefaultSpacingScale As Map": "55b35883a4c33f1c6b309686033b864e6db4322b2ef0a188d04267cbb6ca138f",
         "Public Sub TailwindSpacingToDip": "f30c95fba906f64b138b95b6fe843027ee297fc9032e995cdece4b77f5792125",
         "Public Sub CreateDefaultModel As Map": "5ba8a87ca7aef966865d705e8b2bc01fad57e5d9cb5dd373c146aa8ca9821777",
@@ -1106,16 +1122,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyBreadcrumbs": {
       "source-class": "B4XDaisyBreadcrumbs",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "a9f2a0f5e9f91ebcd71e96d19ecc6242fa496d7aa64933920080fe9800193a60",
       "member_checksums": {
         "#Event": "7219631981600c2b8c3a6830375be65e775b0ec0b98379e903ea7828ecf327c4",
         "#DesignerProperty": "54feafd4583114927bc68ff155ca682d6b172d08ed185b8698bfdbd29f7610d9",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -1163,16 +1180,17 @@
       "demos": [
         "B4XPageBreadcrumbs.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyButton": {
       "source-class": "B4XDaisyButton",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "8e3d6e1477347e9dc64df9db0ae5effd1a00fc83482a929e97bfd265898bfb8b",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "3e54758d616d53ce9e403f631bd9a00ecb74ee8ca758599537cb9d4d3cdfad41",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "317cbacb1bddb170f54c9bb1fcd70b4449a74ca89a9d748f3d011103b8a250ec",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -1306,14 +1324,15 @@
         "B4XPageToast.bas",
         "B4XPageTooltip.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyButtonPlaceManager": {
       "source-class": "B4XDaisyButtonPlaceManager",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "0c8475aaa47bbcb6d88e66365958a8b8efe0bb92513c90090c54f4f79e3006ed",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -1322,15 +1341,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCanvasSpinner": {
       "source-class": "B4XDaisyCanvasSpinner",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "772d942eab37ba76147ab960456e3b6d43d126ada485bb527cd5134ac4375a2b",
       "member_checksums": {
         "#DesignerProperty": "5a0453dd02f4b42dfe5df7155f21a7b27eded2cc6ce8291c74b2161d8dfe8d66",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
@@ -1379,16 +1399,17 @@
       "demos": [
         "B4XPageCanvasSpinner.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCard": {
       "source-class": "B4XDaisyCard",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "faad4381f5a2e5581a96ed7a73eff4df8be9098f39f93c2022992b206799ab7d",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "5451369bfbdd46caeb0bb8bbd00a85800e4eefae83247704f41b66d0aba65c50",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "f66f7d0aeb558206445c11583727337f462441cb142db8f3ac6e0ce193d1c419",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -1478,15 +1499,16 @@
         "B4XPageDrawerTree.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCardActions": {
       "source-class": "B4XDaisyCardActions",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "f30897028459eddb1f324262345687841bae8b83990aae8310a5d28c67e30c1c",
       "member_checksums": {
         "#DesignerProperty": "0039f395759ae7299b524d4949b3af87f1819244554aa7de1a2ddf742eac02bb",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -1525,15 +1547,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCardBody": {
       "source-class": "B4XDaisyCardBody",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "5c9baadb39221c18b89320aac6b550593afeaf995891ebcaeb84908b33766cfb",
       "member_checksums": {
         "#DesignerProperty": "404426b3ab842354d10ffad693f44b334b9efd00f6f7c6f509eaf7cce5967ce8",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -1570,15 +1593,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCardTitle": {
       "source-class": "B4XDaisyCardTitle",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8f737c9415f88b748c554dca9a5ea6b83e82dae26b984d590a05c040e49f582c",
       "member_checksums": {
         "#DesignerProperty": "69907bd24945ed77f2f6cc75be6fe41de57298ff8c4d4e60845fbc27a255b5d8",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -1632,16 +1656,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCarousel": {
       "source-class": "B4XDaisyCarousel",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "71777a210f0dd016164ef3ee99a869240a7854c88853fe59ad9242aa6c0e9078",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "c1db181a86030e618b23311ba07bc4d348d7e8ed218a89a2328115f9ebdf8e45",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -1728,16 +1753,17 @@
       "demos": [
         "B4XPageCarousel.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCarouselItem": {
       "source-class": "B4XDaisyCarouselItem",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "04e7b28a8d63fa546b9c2484bc32427a37d4c0fc70bfd90c214a5f47a7e8db53",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "bd75fd21ac499687af7788a9321f5168c7678a14b6034da71d3e55e594464709",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -1790,16 +1816,17 @@
       "demos": [
         "B4XPageCarousel.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyChat": {
       "source-class": "B4XDaisyChat",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "7d1529988bfa8d2c2ed285f36b28c6c8780867f2300b3abdfd21ca88941f9477",
       "member_checksums": {
         "#Event": "5b785e698a6967c650d6f336fc2960f9031767cba5c2e1cf08d1d5efdf67ad81",
         "#DesignerProperty": "1ce4dbe2013b793d8988b3188771f037f5dc730637a0db7a430b5c99452fa2bd",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -1809,6 +1836,7 @@
         "Public Sub AddToParentAt": "9a421bfd6be211be3963efffb639576919a4f67d5c8b787fe07efe30fbaa6f3c",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
+        "Sub IsReady As Boolean": "ef0cc57a2f92bdb6a69a256866b6336c2cdefb21a0e004c8f854127524ff257d",
         "Public Sub setTag": "fccd614f2cd7dffec4427802cd30bcb56e4000f20ebfcf9c6b2be447c4e30ec5",
         "Public Sub getTag As Object": "28262d05cac94bc88f187ee8b62eaa347819a19d64ec48212195ba8707fa019e",
         "Public Sub setPadding": "3040d7c939afef87e93dff5dca0605839da85c7fa1805537a10bd3b2df73219b",
@@ -1903,16 +1931,17 @@
       "demos": [
         "B4XPageChat.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyChatBubble": {
       "source-class": "B4XDaisyChatBubble",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "fbdf3cf3449ed34f4bc4d4b7c574e36c0c7e019b732376287eec1f5e0b37f00f",
       "member_checksums": {
         "#Event": "e9177736e9e390f0dacf21c2929b4092935439bef35d409398c9156e6744e3c2",
         "#DesignerProperty": "34fafcea0a0ae8c3cd61954a72aad18982ad2f9736e670f67a14d1b20fce5fef",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "ef87bfae76a7cc7c70ea34d96cae3d10b14bfab706d16dc22e9fea119482d57c",
@@ -1920,6 +1949,7 @@
         "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
+        "Sub IsReady As Boolean": "ef0cc57a2f92bdb6a69a256866b6336c2cdefb21a0e004c8f854127524ff257d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub getPreferredHeight As Int": "509f3e6eb23d69f8f108e200f9d2972a710cbe138cb27d8cc98316dd935d37ba",
@@ -2018,16 +2048,17 @@
       "demos": [
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCheckbox": {
       "source-class": "B4XDaisyCheckbox",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "d981dd291a5d6f915fbe836c71faee219088f97110c33d6784bd0f2eeeb7e240",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "6a0ae720674e15c4bdabc8b912aab6c0d835cda4dde34cf73447f9229dc10a55",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setChecked": "0540d42bf5a838898b74e2ebe3a058c5b06351b9c9a4eb5a1ae4897cddf7dc3b",
@@ -2120,16 +2151,17 @@
         "B4XPageFocus.bas",
         "B4XPageNavScrollDock.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCheckboxGroup": {
       "source-class": "B4XDaisyCheckboxGroup",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ee7b5ca1eb78a00268178de0ae9eb732087491753599a9819635556aaf3d988c",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -2236,16 +2268,17 @@
         "B4XPageCheckboxGroup.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCollapse": {
       "source-class": "B4XDaisyCollapse",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "2dcc4bda176f0b9679dc3936be14aa25a5191336e20d69c8dc86c06c124a9a59",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "a841203e0e90a337e96770275ce168fc38c64ebac5fa0cdc9e2f4141b2354be2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -2326,15 +2359,16 @@
         "B4XPageCollapse.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCollapseContent": {
       "source-class": "B4XDaisyCollapseContent",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "4baeef91910db9c8694b814840105b4346c7d19352213a092fe86e9e3bec5c8f",
       "member_checksums": {
         "#DesignerProperty": "fd714e9ccc19cea0ccb616b8bd5a85b8b65ba4922b008c0be841b8ae0a45498f",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -2371,15 +2405,16 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCollapseTitle": {
       "source-class": "B4XDaisyCollapseTitle",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "4a36101b7e3c91cd2d04131b6da84258684d0d5d8f513574265d9f2e5c060301",
       "member_checksums": {
         "#DesignerProperty": "af9fdccfe0da79902157fe7839a2e115b91751aa51db803c7f09c8426f1213d9",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -2422,16 +2457,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyColorWheel": {
       "source-class": "B4XDaisyColorWheel",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8e749ffa0137e82be17102d0b396e7e21cb6b0fd38ef560c4789fadac7222e3c",
       "member_checksums": {
         "#Event": "97033051b40f584c3483f36642f5971a14a04c53ebf3b8f731014492a2053359",
         "#DesignerProperty": "f6aa772b58302f60294372d0fd15973564285416d0ea6a8dbff08c6f063a8543",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -2491,16 +2527,17 @@
         "B4XPageColorWheel.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyColumn": {
       "source-class": "B4XDaisyColumn",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "a25c6c972598bfebc252da8af50501d5397fd29b8c2d73ec14e57c14d8958f0e",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "aa26d8c8a70247e1ce16ba0bb14f2745b87a51dbd9d399c6c8aed6669a42269f",
       "member_checksums": {
         "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
         "#DesignerProperty": "c409d1ace5b5718184fcde4e7e53bf08cd6e801d411710bdde1ed20587650567",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "b940abc1fc399f3a537028470d3b4d320720ae303e1c1e5ad3690fe0c9da5c15",
         "Public Sub AddToParent": "678e74228cfef716c651051f9e863f072917ca882ce70258f9ef90877403e25d",
@@ -2539,15 +2576,16 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageFlexLayoutDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCountdown": {
       "source-class": "B4XDaisyCountdown",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "69ce2b0b2c1b101b92d4d7204ac6752ef1f775ca050e4e034421e44520029032",
       "member_checksums": {
         "#DesignerProperty": "9598b58cf73ee6ed1c654804a7304a0f15553ed3c17d6b1692d7bfffdd4e6e9d",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -2627,15 +2665,16 @@
         "B4XPageCountdown.bas",
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyCountdownItem": {
       "source-class": "B4XDaisyCountdownItem",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "1cc2d85293ac098441d24317eafc066bf5223ef75df52b776396743cf498ee10",
       "member_checksums": {
         "#DesignerProperty": "defa053446439fcaf36b7c4c30b06d10c76262ee2efa2466835269250598e189",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -2697,16 +2736,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDashboard": {
       "source-class": "B4XDaisyDashboard",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8032700db22cc2b466c8d32ece19c53f13f36a5b6bc1cde8f2f4c5c2e740af28",
       "member_checksums": {
         "#Event": "f75ef0ad705aa3f4b6a69e2e0ec31e32fabb68ef486c1b3b11849e09e2c9412c",
         "#DesignerProperty": "f19cc90c0c795844265142bcb062c438cc5ff3e809f20d0971317212318b96f5",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -2789,15 +2829,16 @@
       "demos": [
         "B4XPageDashboard.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDiff": {
       "source-class": "B4XDaisyDiff",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "0551727e883d8db029808415c27ee66099c5572a1d352bc6fedccaab4c7a1e8b",
       "member_checksums": {
         "#DesignerProperty": "8a36670ec9f506d95b7e98230876938b227148bd3ef2d6bb4233c69456315025",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -2863,16 +2904,17 @@
       "demos": [
         "B4XPageDiff.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDivider": {
       "source-class": "B4XDaisyDivider",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ec9b5544ff91b88d430f67a9f090a1fa70b024c3b489241defe4eb9647521199",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "e35d1ea052c1c64ca10b7bd887555272d3087783ea3957d50c1be073b7e2151a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -2935,16 +2977,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageDivider.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDivision": {
       "source-class": "B4XDaisyDivision",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "dace51806639b2bd6704641a0429d935cd76b8b612f6a172d64b5ad157aa1a97",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "8702ead28599ea98c006c14a382b13367e589fc48930866d3d1f33bb380323c6",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
@@ -2953,6 +2996,7 @@
         "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
+        "Sub IsReady As Boolean": "ef0cc57a2f92bdb6a69a256866b6336c2cdefb21a0e004c8f854127524ff257d",
         "Public Sub StartAnimation": "73774e1e1c6fb58560bd3df24f7c2fbc6fd3e57e3b05f2ade6049d14abd04154",
         "Public Sub StopAnimation": "2c1aa57173d0fce01ec7a09cabe5cb937491e3aa9904d81453ed4602598712ce",
         "Public Sub setWidth": "db3a1acf3ae433af1d5d1e98efb668fafbe0039dd98b35dc38fa9783db2b4905",
@@ -3023,16 +3067,17 @@
         "B4XPageSkeleton.bas",
         "B4XPageStack.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDock": {
       "source-class": "B4XDaisyDock",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "e88706e778eff89d277f464b545cfcfc5ee6a0d30b4a955029665b1f063a195c",
       "member_checksums": {
         "#Event": "7219631981600c2b8c3a6830375be65e775b0ec0b98379e903ea7828ecf327c4",
         "#DesignerProperty": "16fef23f4ada2a55aec2fad8f94d663468f1483f52dd9ccba52f5d95a49c77c2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -3105,16 +3150,17 @@
         "B4XPageDrawerDock.bas",
         "B4XPageNavScrollDock.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDrawer": {
       "source-class": "B4XDaisyDrawer",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "7c5c1138c0ec8cd19a69ce89ec34a6e31e05e349539cd9b92ebf86bd07daf035",
       "member_checksums": {
         "#Event": "52b8d2ad34abc9ca5220835edd16648eca0f3d1620e59089c55c8b21b3dd2eae",
         "#DesignerProperty": "97b8be84f17e5310b35fc26829c29cf63861c2ebd5c3cefd240ba3bf98605d8a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CenterPanel As B4XView": "bd755c6f333f404a3a7d5da62ecc9c4cdd8d28fc4f4f4db1a80efa09807e34b3",
@@ -3231,16 +3277,17 @@
         "B4XPageDrawerRail.bas",
         "B4XPageDrawerTree.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDropdown": {
       "source-class": "B4XDaisyDropdown",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "3d6ce0167dee155b8e7065ef601522c2d3a671e80d5af7175552e0d45721d21b",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "716372fb29985fd83c8c41d4b4d63c35e6afef2e740dc2bc58e22ab433d5af06",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -3333,16 +3380,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageDropdown.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyDualRange": {
       "source-class": "B4XDaisyDualRange",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "605843eb968497ab6320651126f077b8c31e923ea32ca1fee1a7c8078afb663d",
       "member_checksums": {
         "#Event": "a6abb17a887ee0ed1592dc03db47fee692a0d72ba44e4f6d093848eccd7c6c36",
         "#DesignerProperty": "5665384d50fec989626ae6eaf6553bfc4fd55e14aeb0c2c610e5a0af80a755a2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setMinValue": "6d683e206dcd8fd3b6d81147b35d300386990ca224c12311808e9a1d513b249b",
@@ -3452,14 +3500,15 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageDualRange.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyEnjoyHint": {
       "source-class": "B4XDaisyEnjoyHint",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "55dd5638ff093cfc2fa216186ee8388160cade07784ff3b2b78b6122640b7701",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "4b15e114f037312d2820d3b505a9b871768b2413cf3a6f0feacf9d8acfcb37d2",
         "Public Sub AddStep": "a13da16f2671aee7c03ab3a5b43df70933f1b73b5f869635c55aba2ea73d98c4",
         "Public Sub AddStep2": "4507d23873a5ed3ac01a6b3864ec8af5393ba8eb9da185ce696b1fa8e7c8f9f7",
@@ -3475,16 +3524,17 @@
       "demos": [
         "B4XPageEnjoyHint.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFab": {
       "source-class": "B4XDaisyFab",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "9850ad9590df35883ac563026b41eafc314047523134060eb57aeebd267d75cd",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "9c427a09f8df6520a29ccd8d653333589adfdac4261c26941743264d0ef51ed6",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -3606,15 +3656,16 @@
         "B4XPageFabNavbar.bas",
         "B4XPageNavbar.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFieldset": {
       "source-class": "B4XDaisyFieldset",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "f598f7d56970610b36675554472e9a0689cea48a00e108b7e65cf5dffea24c81",
       "member_checksums": {
         "#DesignerProperty": "47ef1f8468132c96e5495d555669a563682a9f30bcfdaadc54e9f6fb3334d422",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub ApplyDesignerProps": "31c434fb65bc549eff0d18d9a591d4731554ccc6e250469c505e0413b9266f85",
@@ -3697,14 +3748,15 @@
         "B4XPageToggle.bas",
         "B4XPageToggleGroup.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFileHandler": {
       "source-class": "B4XDaisyFileHandler",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "adc8a9736d1c424bfa849ec08904d3e4bbe0a177968d30234f81f83f14df9777",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301",
         "Public Sub DeleteTemporaryFiles": "ea658945070d250521fc6a6c8fea90665e754ecdff7ee44fb5b9080d702328d1",
         "Public Sub SaveAs": "b7abcb7a8856d185acbfeba21a9f3fcdc0ae1a0c13c89aa4eb3f95fbaf8efdf2",
@@ -3723,16 +3775,17 @@
       "demos": [
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFileInput": {
       "source-class": "B4XDaisyFileInput",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "92167875a9754f586acc3bca4029839a23b644e6d229f3f673da67fbe21087b4",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "39dfad5dac4afce9c0d7d943b699c3ddc7aa7b8aad13a7c9786ded1d3e2bb259",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setAppendIcon": "0e72fc2a7c67cdda82ed28b4115fa1b9a7cdd395a3fb749238ebfecc28c37820",
@@ -3853,16 +3906,17 @@
         "B4XPageFileInput.bas",
         "B4XPageFocus.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFilter": {
       "source-class": "B4XDaisyFilter",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8eccabf96e85d9f0f9b5f8c911b00f3f07e49572156dbce767fd0df6f2633fdd",
       "member_checksums": {
         "#Event": "513a096429ae052831481a0f0516d443a51101b04e49e2e9169cf50b4fbaa6b8",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -3946,14 +4000,15 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageFilter.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFlexItem": {
       "source-class": "B4XDaisyFlexItem",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "dd8b476ebe6fbaa4d9512b4c08fe8915a15b0da2af3cc45ead4f925fcd8bf6c5",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "28c2057350c295a46b63e7fd60d350840e7ca71e1ae20100d05f9e6b09c9e266",
         "Public Sub Reset As B4XDaisyFlexItem": "bcf6fa48a5542e39a85f1dfe7cd90c085b311c5d9e89ba88ac6afff8fe62db5a",
         "Public Sub Grow": "eee1fc797ab952f8f4c4e4d708fbc36f116b3cfa064bde81eab20db47099d92c",
@@ -3989,14 +4044,15 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFlexLayout": {
       "source-class": "B4XDaisyFlexLayout",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "4bfd7e887e1b63dfdf6450e4ebdd868bb8182cf0bbd1120d6f66601a9b34fd22",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1695dcb4986b7aa61bc6f2487d2033433b43f54861b4b12e8d2286b7aaf0592a",
         "Public Sub SetContainer": "05d1af4dffd7d46c99168bb1344a313dd605cb2ab279e972e48968e4e0164a86",
         "Public Sub SetPadding": "af0ba7db2c4ed02b16b2dece538cfa72ee3d29f5dd33660cfde93a7fd773d891",
@@ -4022,16 +4078,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyFlexPanel": {
       "source-class": "B4XDaisyFlexPanel",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "c3e60dae22a616e8e0daec127b67aa022e3bfe24892c032339c22817dc1d845d",
       "member_checksums": {
         "#Event": "3ee8ea8335797ded5caee1240910a3e499392a25043abb7d8501bdadd876e1ec",
         "#DesignerProperty": "9514a6cc7d8492d2ea46d482c22fcad41de9f376626b158c6327c022d00615ee",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub InitForCode": "d3f80543a125a8c5ea72dab70a2fdadb50370868e4c3d07e5dafb87aa74cdae7",
@@ -4123,16 +4180,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyGrid": {
       "source-class": "B4XDaisyGrid",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "0c6286fde4b6674d587589d06bc92b16f9696dccbbd3ce7e2ec094376291e07c",
       "member_checksums": {
         "#Event": "464598f04c1bfde6f858f2a9a5749faeb109fafa35b531d9c4b9ab1c160345e3",
         "#DesignerProperty": "fe5f5bedad7023b454729ba528d8b954f93a29f0f66691a2113e04322f26fd8f",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
@@ -4226,16 +4284,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyHero": {
       "source-class": "B4XDaisyHero",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8b31a3fcba08b5e5222f3e418e18f107f1031fe9aa424105f5dda69140eb9599",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "89f08354b224fd6e384b7e3031a46f82ca11eacea6abfaae86539524faaecaab",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -4305,16 +4364,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageHero.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyHover3d": {
       "source-class": "B4XDaisyHover3d",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "9a376ff57b3473735541381ffb3f99280161c5b5756d506e8a7d9283dab794c2",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "fd58e521edc93a2e22ea983a20fdbe8c32904444eaed2c7ece07a44308a6cd0e",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "81837848c588b24ea4ee69d054c491e76b2cdce988c0d6587e2671a9b8f7233b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setEnabled": "de2713c339c4e65efb17680efc9054fad0ca78f0add41446f1ea201791125e20",
@@ -4392,16 +4452,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageHover3d.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyIconButton": {
       "source-class": "B4XDaisyIconButton",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "d5cc4047599f427d7b4566e4c2c1a530d86ec9785517be1899f24d82b43e298f",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "b2de598fbc93d2ce8faa6f35251e0f06eb9c5356ef71f7b3d7944d62809f52d7",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "c1447fe3dd2f95fc683c7e64ba54977e53e98c6560d8c82092761656bdbe9e07",
@@ -4476,15 +4537,16 @@
         "B4XPageList.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyImage": {
       "source-class": "B4XDaisyImage",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "a7dea08589b0c08dd35e80d0215f4a19d8df9d7e664b404a08fba7af14312a1d",
       "member_checksums": {
         "#DesignerProperty": "0255cf128762bb7752351dd0496d6dbcf3f3771a76befe2d026dd2c5c2955db0",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -4533,16 +4595,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageMediaPicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyIndicator": {
       "source-class": "B4XDaisyIndicator",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "1e4e61960d909c5125bde3c099082e6012427490240fb46cc0f365cccd28ce4e",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "ced11a17ccc2c7bfe0b897f86e2f3eabfc779037b1eb564dfc2d3d7b081e3700",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -4621,16 +4684,17 @@
         "B4XPageNavbar.bas",
         "B4XPageSvgIcon.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyInfoCard": {
       "source-class": "B4XDaisyInfoCard",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "8d462379ac3b727523db8eb644124189e308eb5a03a537e818d1c770109f60dd",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "479900f8416e55a9c94fbd7a963313a6715760d873a3ac420df9b952441460c8",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -4712,16 +4776,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageInfoCard.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyInput": {
       "source-class": "B4XDaisyInput",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "c168d8268ee7e13c7c6c3870bc19452f8ba74b6626d49ba3d247dd3da3a4600f",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "a71f4fe5af23a47abe6525a9db8cc1b27710b7d9e2e1c8ea54196f06eb2c0b9d",
       "member_checksums": {
         "#Event": "0e313510bfc814810e2640a615e3937b423e7ed85170378b2a8bdc8da414e086",
         "#DesignerProperty": "311a9c31177654b3e54b66f80e331e801ac6888b03efe0858211f6389bd449d3",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -4905,16 +4970,17 @@
         "B4XPageSheetModal.bas",
         "B4XPageTextarea.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyKbd": {
       "source-class": "B4XDaisyKbd",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "c21b59cfb7663279aa3680cc90dec5e42c5812d26fa7cd07f67b71b1f9ad3412",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "7ffface0d5628faa08916e1cc2f5d09acdf5819425191a5689f1d264a120cc0b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -4963,16 +5029,17 @@
       "demos": [
         "B4XPageKbd.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyList": {
       "source-class": "B4XDaisyList",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "698d095ea9573e7974d1e834de9003f25dcf0870b8606891afa5badb09f2a7b0",
       "member_checksums": {
         "#Event": "f7c7d30c225ebcd80a5c9b266ebcd213a297fed495510d49ca3f1cb396518ea5",
         "#DesignerProperty": "048cf1e7d6e8a74f7a5978e577846eb7e4bfb09fb50f96f0d153f63ab48f681b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub ResizeToFitContent": "e0306d6faf782be9a4eeb0010c5b8ec6e6c5e563a83eab33f57b4e074ab36e32",
@@ -5067,15 +5134,16 @@
         "B4XPageList.bas",
         "B4XPageList1K.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyLoading": {
       "source-class": "B4XDaisyLoading",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "017e68f3fd7036703103c57b89eeda8f4b7dabb38fb36d4049f38e2662e14f04",
       "member_checksums": {
         "#DesignerProperty": "677033c8925accc1af2addd934fd9bf4e0aaa15e41f7b6a144987e8544360d4c",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -5124,16 +5192,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageLoading.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyMenu": {
       "source-class": "B4XDaisyMenu",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "285a41330f4c45d7aa4e50112e441013ed805ea92cafe6163ba05f4d134b76ac",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "58f9e91202d20312f577bb4e2b2ab0c018742bf797f43102aa0554b126e618f2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -5278,16 +5347,17 @@
         "B4XPageMenuRuntime.bas",
         "B4XPageMenuRuntime2.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyModal": {
       "source-class": "B4XDaisyModal",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "c5dbd4d067e15b751ad995f99bb5f9334070430bddb896daf71809af0c4cf248",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "e7034b6e9ef36785ebf7073309e3cb9a415022376bd62d2514c0d4d0097bc45d",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub GetComputedHeight As Int": "c5aabd8923712bb5fd06745328f2ffc0235426de80f12ec9a2985322aa4b0ccb",
@@ -5408,16 +5478,17 @@
         "B4XPageModal.bas",
         "B4XPagePicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyNavbar": {
       "source-class": "B4XDaisyNavbar",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "2626270b260a30137eb9ea80fa5c66173f240444216586ef447397e87ddf2243",
       "member_checksums": {
         "#Event": "4366b5b90b720f91c27338bfdd1da4204d4ae4c56209301443bd78e34c5bb320",
         "#DesignerProperty": "d1dd0c6a9170bd9db322683c0859a8b0dcae8767f99af9afa5a4f13e71eac9be",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -5546,16 +5617,17 @@
         "B4XPagePicker.bas",
         "B4XPageSheetModal.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyOTP": {
       "source-class": "B4XDaisyOTP",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "f6bdd636d2fdc41aa33ef9b3f56cfc768b4be7ef5b9b7ca487924571a6038735",
       "member_checksums": {
         "#Event": "4bc33b45b61640edd7dd32a1463bc2082d2e625f9b9e96102511ef8b8943f7e0",
         "#DesignerProperty": "6a212d8b92e56f512fc841296dd76e831a48e6f30a37146895bfe6fc337bb4d9",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -5636,16 +5708,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageOTP.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyOverlay": {
       "source-class": "B4XDaisyOverlay",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "5f31d76ab5c2cbd37b84c5d791fdde9f21668d55b4e7bed103ceb27db5f2c88d",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "cc71f46edac746a3fe91b9cd04b933ce07204f6634dca607691dc6735de0eeac",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -5698,16 +5771,17 @@
       "demos": [
         "B4XPageOverlay.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPageScroll": {
       "source-class": "B4XDaisyPageScroll",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "a2b7ec469d0d333769778e9e774a06aac95ca25ed405879079a0d1727e77dc5a",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "e826e24d2eb940b765d9efbbafec7d8a1710c09228d940ee614fbdf61927f9dc",
       "member_checksums": {
         "#Event": "014c02ec4041748ad83852152a07ba5c18e1c68acb4a4899800498a32dbd6742",
         "#DesignerProperty": "09f050648a084f085acab2e2b91620248097b5ca08df782cb810e38629af006b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -5800,16 +5874,17 @@
         "B4XPageSweetAlertInputs.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPagination": {
       "source-class": "B4XDaisyPagination",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "96fc6099dd9ddca5f696666faac144f306ad180bec89b12ebf4fb464edbb8e9c",
       "member_checksums": {
         "#Event": "96c379ff61f9d96980b91e92a6640a80fff0f6b65d895cd43e6b217750c4dea3",
         "#DesignerProperty": "2f3ab40d4ae8a2c62d7fb1b459ebf7cc0bf8e824ab4d7f7e1c0da69381cbee3f",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -5883,16 +5958,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPagePagination.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPDFView": {
       "source-class": "B4XDaisyPDFView",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "1cb0c8b0a42cecb875b3470fa03cc64c1f9763cdfb7bceec119b42662fbd409d",
       "member_checksums": {
         "#Event": "5e33827492e27fb36b01b60e3e1c6c0d334689a271a4c7902bdd18d0d976d760",
         "#DesignerProperty": "7302238acfc33ecd7dac0000bb294066a394daa59edd62d5669cbf23ebdff5f9",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub AddToParent": "678e74228cfef716c651051f9e863f072917ca882ce70258f9ef90877403e25d",
@@ -5937,16 +6013,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPagePDFView.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPicker": {
       "source-class": "B4XDaisyPicker",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "2a67e3b62e88fd632805712cd6c13ecbf5e2b738738a5f2c9b9178151285f8ec",
       "member_checksums": {
         "#Event": "28f2659bcc6fe75e3064e6e6de0768db608f5bdaa6e30572e491b8499d42c977",
         "#DesignerProperty": "3e1c921415fbf3757efb47b00dfe4e68cac9ad53b46258337eaf3b110cd5ff99",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -6032,14 +6109,15 @@
       "demos": [
         "B4XPagePicker.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPiecePlaceManager": {
       "source-class": "B4XDaisyPiecePlaceManager",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "56373b5f1e7261a936e2c73f65eed1a24b56da7e4deee002102f83b109149250",
       "member_checksums": {
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "a005cfc6507c8354b604d821cb06b83f26764c9dc59b0a0abbda214bbcd75301"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -6048,17 +6126,287 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyPocketBase": {
       "source-class": "B4XDaisyPocketBase",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ed0810c6a825a0e2c2347c59d16a084af3748b77d54d8f130771670579ad9e6c",
       "member_checksums": {
         "#Event": "019cfbef53754b76921c7f240cd52761a9c5e00bb66ff735f84f397fdcc619b0",
         "Public Sub Initialize": "7798c74cb4269b12f4eeb47364d63a892f085c5e592bd60b9d38e4a5c05cd6f9",
+        "Sub AddFilter": "e9584bcd4b3f73b424933564a19c360b37d2b443429035b29effb2b676bfe3d4",
+        "Sub ClearHeaders": "e6c1a723dccae283871e401cb8d51348c4c320711ed77d8fca044fc3324b82f2",
+        "Sub setApiKey": "22e816aa28e349302b52f4f4808e3195f52442898a76cb9a8679dbed85e4c230",
+        "Sub CancelAllRequests": "3b0b934b2a45e3af206f8d7cfcbe92134d347029b37dc8f1045c7022606576c0",
+        "Sub SetAutoCancellation": "998908b2a3ec8f676bafa82acc6bedfadef4c0a6481fe4e2b0eb51bcca81642e",
+        "Sub CancelRequest": "42d3490ac5684d537ec6a741a955cbbe62e1ef1244e0055ecac5c746a7203940",
+        "Sub setNoCache": "0007578c9c062d3ada3c532bc8f3f7fdc4089716a37548c37791dab8bfe26d25",
+        "Sub getNoCache As Boolean": "db427caa298dae758c2949f8e4f6093ea71e6b4193bbe96240dd1f84315e78d9",
+        "Sub SchemaAddLongText1": "e869de234a91014b2afed43daa5c3e0239e7ca6a778c0b4d99788c9265392e8f",
+        "Sub SchemaAddLongText": "e1488aa4e67391256e0710e0e98fe5e25f5ad8f08c0761bdf0173d1b2783c4e8",
+        "Sub PutRecursive": "6cf5341d0a7d3a37f9487d63d087bec5cece3024347e5b0fd84538b8fbaa654b",
+        "Sub GetRecursive": "62522df5db5f72e90597e7861b71201a5f6b2c3e0fdcf357254792cfb51a6f4e",
+        "Sub RealtimePublish": "4df2a6095df1fa6456c024043f47276a6254651e89536ec9b21bdd05ceb50a81",
+        "Sub DELETE_ALL_REST": "06cb1ee8d2a2ab44f9c0762cf6b961ae2d12ab84384e8641017bb4f848b02776",
+        "Sub DELETE_ALL_RESTAUTH": "6c70299c874407a3aef90d4fce58a11e1a7f2f8ce02f57588057097ee1b3e9a3",
+        "Sub SERVER_DATE_TIME As ResumableSub": "4917eebce3769eab94c08b972884b032a684862ce8bb4457943849e760a3493f",
+        "Sub SEND_EMAIL_REST": "0f5a32f2cd647e32bf8eec3710b74d712e7fbf047686542e0de987181d7d72f4",
+        "Sub SetSchemaFromDataModel1": "9d52d0e09e61adfd2b32cc38ae027457b4a2148f9408dc2e7f93e1df2ebf050d",
+        "Sub SetSchemaFromDataModel": "a25104ca9e1a33f9429443758cf3f165d56373c75de49b98e7c6b306e8f95c37",
+        "Sub SetFieldsFromDataModel": "6b1e9b5638e17d3949c0988042d4c765a526faf078d63dd227090d5f4aeb9882",
+        "Sub RemoveFields": "c25899b9c6589051b0609a54ccba9e1863eb145dd4c6dc7efa6e583b8bb1dfff",
+        "Sub BuildFileURL": "b263bcfd9635277fff45443fbf51f4571db2d9f1487669770049617a6020c0ac",
+        "Sub BuildFileThumbNailURL": "98a4a5bf21dba4f1d2d8f18816de1c911f9452514df48995259e4ac91932f8be",
+        "Sub getFileURL": "04b5f96fc46bbfeb3d53aa627ea6bfd57f417a334ad37859f8e40f24731cd50a",
+        "Sub GetURLLink": "c7578c23ef6e2566c68a9094fdf7cdbf6ccbbabb4f28e8cad6eff2436925742c",
+        "Sub GetRecordURLLink": "a0fc37bdef1d4a58a4780a667e5ab31b381f6dd20eefea7e7435c2eb7053153d",
+        "Sub setTableName": "934b2e338cbce5dfdc8074fbd4a5d2ece4c151cdf9ce4531c956d40f14944c28",
+        "Sub SchemaAddIndex": "6482e4840ec81af645bcb243c3fe4a302d7876bed9cb22fd4691570cdbf47fbe",
+        "Sub SchemaAddIndexes": "d864eadee3c687cbd52d3f1a8f0644b9ace569f7e84611401460d6f34c375467",
+        "Sub SchemaAddUniqueIndexes": "274eaec932587d219bfd9eadb92355e4ea6249dc98cd42e292c73262b55e8e45",
+        "Sub SchemaAddBlob": "046fac5422c62327819af9023102bd00557925fb4426b7f786b9ee91ef6908d5",
+        "Sub SchemaAddFile": "bf89dd1c5df9186c7b6a90e852ce47e41a256ceba5c23f1ff7cd462e44a78539",
+        "Sub SchemaAddFile1": "caefb1f8917f1ad25f7c1f82b228add5952febd7e0a4e0ab952037c6fa19b028",
+        "Sub SchemaAddBlob1": "6109d7bb3c25e51c5d69b253bdd94a2448f26f4bcadd48b3def9602b17b61171",
+        "Sub SchemaAddBoolean": "36f6959a195cd3268eead7bce8fee1a8fd2e8517ff092c883ae62769de578307",
+        "Sub SchemaAddBoolean1": "5f2f7aebc4c2fe9a0f58059b974d3bd8047a9734ea7edeeb5913c5748a0c24cc",
+        "Sub SchemaAddDouble1": "ca9f6b21c47e733ce4efdb580848269872e94659801eb4639bdefb68a934269d",
+        "Sub SchemaAddDouble": "a024c79257c2f182830279c25027f4fd4058c700a83ec4f9db2150f0ed9beea3",
+        "Sub SchemaAddFloat1": "b5f1c19edca6a91fdbc0120b9c8c7c9f255612099928943b488f5a555ccc578f",
+        "Sub SchemaAddFloat": "a7741cfd3419c0d30e74cc2203b1bbe2ac624b20f578c54504e7819eda494287",
+        "Sub SchemaAddText1": "fd295d0b2aac9bb3b2671fcb5b60f8f6d26f84708fd551490f02cbcc183facf7",
+        "Sub SchemaAddText": "27d928c8f74276ddd39af3ea485d57f55677135a2e247482de0acd6fa6b61731",
+        "Sub SchemaAddInt1": "39a0de09b9086028266141ea863d983d15401eda99a2355833007c5cd0047e04",
+        "Sub SchemaAddInt": "edf037cd5ac8658442710ddcabf524592e171052e5a4304e99a17be62e372d0c",
+        "Sub SchemaAddNumber": "af7df72d6866ec400c8234767abbc7177248e2ba1ef3f6fe5b310814b387e163",
+        "Sub SchemaAddNumber1": "085b81ad7bf5a3b5b9f11bfacb4093d503ed5b6e5ac33093e3488cb2c5a525d8",
+        "Sub SchemaAddRelation": "202eb45ba7040af5f77f05bb4039bfc3f957f07b565029da57c113ffe8d7476e",
+        "Sub SchemaAddRelation1": "86e614987dd8c6c985d7ad2391134fd3bd041ba20aa24a82489265afcdbb41f7",
+        "Sub SchemaAddJson": "ed9d7bee09ba4707d6271f63a6cb1fcb86d3d103c49f7fe73dc296ea6463ca88",
+        "Sub SchemaAddJson1": "e733616172b5ba102b1970701ed0ad22794ac69cdd39e9fb1b1e9594ddef7a07",
+        "Sub AddHeader": "0145ca3162c1c667c6a6d65fea36d44433691bb59cf97dea3bc10088c037917c",
+        "Sub SELECT_RAW": "6b4170da8d5555b55b694180bc709db91b9c94c268015618fcfa66af6fb75286",
+        "Sub SELECT_ALL As ResumableSub": "74a438c1f05e4836ed5be55622c7b6eab70fe3e9e46022647a19a6366f2b45e5",
+        "Sub SELECT_ALL_FETCH As ResumableSub": "aab8a555ee68087f01e72f7ea2b871ad30c241ea92b7bbf5f605846e3e3706eb",
+        "Sub CREATE As ResumableSub": "4dd179875620b127927446a44c6d3b3d33453d61abfd9eb18cef263542ed5fac",
+        "Sub UPDATE As ResumableSub": "870742ee8fc08121f4e546eb47df318a566e1568ea16581bb5e0a358be918c7c",
+        "Sub DELETE_FETCH": "918226d56dfd1728bf13357ee82c4f4e40fddae862bc4424488e2ede03d74cf7",
+        "Sub findWhereOrderByFetch": "5556699618b966dd8ac3510137872beeddffd7874d68e6afbd952e21e43b82cb",
+        "Sub SELECT_ALL_USERS As ResumableSub": "031b83964c07a8bd5182aa84400484065c65b115608d440b55a6bca88ecdd4e2",
+        "Sub SELECT_ALL_ADMINS As ResumableSub": "e76c5bb13d399b06f6dc1085cc0d798f0bd7a8a467bf887d6c4a4e2253f80edf",
+        "Sub GetDataModel As ResumableSub": "54aead09e4756c6d70e14c35c4cc4502f6b9bb1dcc26c3fe6fd4bd9b93696cff",
+        "Sub GetDataModelOfTable": "096886c7e30c4cd9c111d3ea92d52a8df6f43f167654c29c0f59ec7b20447712",
+        "Sub GetDataModels": "090081f07403be29b6520374894304bbaf835d14d897acffc087f995c151825d",
+        "Sub GetViews": "ce6d49d3f97f6f05a4acfd466b1fcfcbdd5a0473383dc9be2ba9dba43f40b3b2",
+        "Sub SELECT_ALL_COLLECTIONS_NAMES": "33a8c134853820d72249614076a8d506c5199bcf8763a63310586ceed33f5ff3",
+        "Sub SELECT_COLLECTIONS": "13780869fa8fca14b4acfb7b59cec927352d81091f776a1d36b3b1dbfaada5a2",
+        "Sub SELECT_ALL_COLLECTIONS": "2fc0d463a79893c0b6b07d36e0cdc77c33d41331f8344f222d9f44b99b3b7c50",
+        "Sub Subscribe": "6b409c50f766ee8fbfd79025b9007698d441dbc63e6d2bc11aa8d310208059e2",
+        "Sub RealtimeSubscribe": "a52e375f526e5b196b7e162b6f918527ee2ce11d92498f69ffaf0ee989a7dfe2",
+        "Sub RealtimeUnSubscribe": "a54f6252e0b5af33ac36e8bc2e832b8172c446778d8957a285456b2459cf78fe",
+        "Sub RealtimeUnSubscribeByPrefix": "6249f40df9c21a3a81bc9e335cc176138dc575b28e56593c6b2508e989f36150",
+        "Sub SubscribeToRecord": "40e92aa966279c3d8bc743ded1fad7466a6740eceed410cb05ffd0f9f1a37b79",
+        "Sub UnSubscribe": "13f9f3229c2ba76126af03274a51322d85cb114455ea4613af59e6cfdd803f33",
+        "Sub UnSubscribeToRecord": "c45dafb3a5a97111407b40e4bb2dab23984c8b8e99a5ebbedbdd3476a957ad47",
+        "Sub CREATE_OR_UPDATE As ResumableSub": "64efa193e8a89fad1e92bc2485b8198f14f2dd20dd41608546da777f7c5d2449",
+        "Sub GetAffectedID As B4XDaisyPocketBase": "9f84cd56042448d21a8f6938e2b4bd28e30242c1bbb6a3966e5bea0b912e780d",
+        "Sub CREATE_OR_UPDATE_BY_FIELD": "7bdb65fa5b294fb4f28313db985e0ebe12cda55eed7cb9e95f5a29169b84e504",
+        "Sub CREATE_FORM As ResumableSub": "7daa93204c37fd87e6ed6b6047774a9fade0172937dcc81cbf15e8fd59e6fc00",
+        "Sub CREATE_FORMDATA": "2e5248074be5e297cdf2651036aed26adb2856a7c28f64c5279082f4fda129f1",
+        "Sub EstablishFileUrl": "6af6997c01693ba278e62ccba5a377795d516bfe1ed9d496a231f8fbf8c9488b",
+        "Sub SELECT_VIEW": "7165cd08359b71dde2b06056a6908a4a698b63f9bbabd2f7b9ad8af0612c95ad",
+        "Sub GetRecordsCount As Int": "bd44b1d5dc8c347aab5bdbafbf91f3fec7f7d6dff766efc161946165720f1335",
+        "Sub EstablishFileUrl1": "42fcc2485f3f1ae93bcabe0e92a36c29d1c748879a1d9542808ff69cdc741fed",
+        "Sub GetDocumentURL": "5b83949b4430409300707056b0716de8929c02c9474b1f4a6706f86b3648bc89",
+        "Sub getFileURLTo": "58e8d2838b230632f8ee4ed5ff4b2ef92bf5243cf5c120578a26dbb13b66edcc",
+        "Sub GET_ID_BY_FIELD": "232d729ceab1f33dcf81ae86350de5b18c84fe919c3880d68b025e47d3ac90a0",
+        "Sub GET_ID_BY_FIELD_FETCH": "c3106e9363818552612d17f3ccfd5d7757436b059ce91715d4bb54262ace7a26",
+        "Sub READ_ID_BY_FETCH": "9ac65b8ea516686b2326b5b99e95e5b09b5927d3cb1506de532ab6d0134f021e",
+        "Sub UPDATE_BY_STRING": "d1cc45dbdab1399633bc0357edbd83fbe0f4415a2b91e3efe430c36b23c15355",
+        "Sub UPDATE_BY": "7ec3d7a05a497c1ac0d70e184317ad929bfca491faa43c824050040be3f18809",
+        "Sub UPDATE_PER_FIELD As ResumableSub": "c4cf09703e7edd21326cc240d8120026c4eea8da27d5579685665528e7c640a6",
+        "Sub READ": "ec45c3c9368edf871426ac4a0e4571748a27b32ed2e62f66a2142bfd5e8cd22d",
+        "Sub READ_FIELDS": "8a3fa14b8f85eb16479a7a9b039998cf67cec84ac602d0db595215d59e0468a7",
+        "Sub READ_USER": "ff68c34363babc5adb93d011e202ef8835dbcd62fd729764dd06cedadde15ad7",
+        "Sub READ_ADMIN": "c826745e9854986f8084df0ef9747b30a7198ee0d8914050795456bd3775c695",
+        "Sub READ_COLLECTION": "a43348790566ffc7cef24c2d033420a31fa90d222114e4bde969b150a075ecb8",
+        "Sub READ_BY_STRING": "8d8d2979f14cb1ac9eae478a3c6507bbbbe863c5b9b428029f27fd8b707a855e",
+        "Sub READ_ID_WHERE": "dd3a034bd7634cf9cab4fea28de4f527fdee6caead83edb8a4d8259afccd6d40",
+        "Sub READ_BY_STRING_FETCH": "9218027692635bbf08963f7262b85a06341ede7cbd3a2237813b8f3e28d7988c",
+        "Sub READ_BY_STRING_FIELDS": "cda927ab43cc6e5684bc1615082b2b5667651aeac5817a503415caaece7da16c",
+        "Sub READ_BY_STRING_FIELDS_FETCH": "6784ddeec778e1b19c067a1361f03a4a8190fa1f6a2c0c45c2cffb28e239dbaa",
+        "Sub READ_FETCH": "b0139ed031d03037ce310e2320a4879710056fc5e6735befee7727a2a4c409bf",
+        "Sub READ_FIELDS_FETCH": "1bc592cd2a7f9a4b335a2bed106bafe89bd2b892c2b7b0eef664befc89ef33ee",
+        "Sub READ_BY_STRING_FIELDS1": "0db3d44dc9aa52d1a7d8ba0a379eb7cb669772b09afb34533495f8bc80a1def3",
+        "Sub READ_ID_BY": "a20732d9253cb7be775dae2a0fe9a833e915c23af31921bd1bae86e02c3f755d",
+        "Sub READ_ID_BY_STRING": "51be80bdd7c3db10066050f46aaec0f8ad0ad2708b9d88c09dc8cb3534e4ff4c",
+        "Sub READ_ID_BY_STRING_FETCH": "7635e28b2702a1ee3612b9d461b5b497d615f7547d32f1d5db4943d632973957",
+        "Sub READ_BY": "31983a0b708e2a9b6cbf48ae7d907fd164838094dd87c3d428eca92b55b776bc",
+        "Sub READ_BY_FETCH": "d6997a46d365a096aa2c5d0e5475122977a88d10a4e095beca8cd84cc33e064f",
+        "Sub READ_BY_FIELDS": "cf97a9e9b43bc22a6d99282f7804827ba7cc7ebd874517dc8dc1f1e659e7ddcb",
+        "Sub READ_BY_FIELDS_FETCH": "f98591d3fdcbcb7ffcca586f4afc2829089bc1406185cea38f4255ec391dd8c7",
+        "Sub ContainsKey": "4b4c634cbc90fb6f6a6609bb671211e3e27ff99729851e85c0fa925696f00e93",
+        "Sub ContainsKeyFetch": "b6a1f5ec95ee3dd8bce474b8a766e6196cb7dd4590545ee7c81d550ea3ce9901",
+        "Sub ContainsField": "6bc4addce92b54f565afaa23ae2473a659d931cf761038ed021b4a8ab22d21c5",
+        "Sub ContainsFieldFetch": "518b6ce38b56f5cc279009b95df7968863a35e46504a61ff7e426810f896727c",
         "Public Sub ListKeys As ResumableSub": "251639677e80728e9adf37a761d4b008cd3616f29d32876f8e6b98576afc41da",
+        "Sub DELETE_ALL As ResumableSub": "bc0865414ef805841d4e4a7a627f2262f0c2a00dd410cc1e2ec0c1732dd29025",
+        "Sub GetKeyValues": "0f591f7dcc17b8eb199c6abe83879dd4221a6196ca777b0d6833325a4ebc3ccd",
+        "Sub GetKeyValuesFromList": "f5eaabaf4deaf746f305245c089e69541a43c4c27a8ad447114c2b8daebf6991",
+        "Sub DELETE": "8b092df9f94bb10201cc5c2d1848c8a6bd39bbcd516c4f07bfa98b8f22ef9d96",
+        "Sub DELETE_MULTIPLE": "6532a87a60c88faaaed32f491c7fcd520e61e65ceddb3e199391f43455394717",
+        "Sub SetField": "e0f384410e8a70a2ca21ccfc7ac546bb562a53cea9ee6cf13e6c6f485662adc5",
+        "Sub RecordFromMap": "2724103363a2f81503a578af031476fd52faa9a75fdd74063d00b702f1c8d9bc",
+        "Sub FirstRecord As Map": "485b8398a559651b3306d2548aaf15443dff181379797ed37aad36664ac033d4",
+        "Sub CLEAR_WHERE As B4XDaisyPocketBase": "b29c759727af2684ada1baa1ff17fcb836b7074342666fa4904636263dcc8acd",
+        "Sub ADD_GROUP_BY": "95f0c5b5c06c2fae0aa72789620dc3fe91ef684960a5610689de14b3e9d36bcf",
+        "Sub Reset As B4XDaisyPocketBase": "6b2e578a3120ff23868800cdfe739f63fbe679d3623932ded589b56ab352c44d",
+        "Sub ADD_FIELD": "fa09a71a0792b335a5a092d460598a2ab004990ac1669e47b3721e72fdf6ce14",
+        "Sub getFields As List": "3133c79a24c33ab4392201f4099318743c834be2e0b8a0a21db5f9d405dbc160",
+        "Sub setFields": "e0bb1163307c61f31acb586303bf89b9ddd07051863a6949c935e535b42efd3d",
+        "Sub FILE_FIELD": "64c8748481212e7d82b5e72d3f77f28a9616f8857ac2681bd094572bdc839e49",
+        "Sub ADD_FILE_FIELD": "c23182dc108010f0e42d44b3f5f97152900f67e0b4600a52626ff24be5597e8a",
+        "Sub ADD_FIELDS": "fe9f74c57b014b4e91f02ebc1d2579228cf7b9137b5876ff6f0a8a4e6fa70041",
+        "Sub ADD_EXPAND": "ef3cb5880c18b44c112b60a378d206450d5c13a73cb7a83921b42a49658b1a23",
+        "Sub ADD_WHERE": "d82fc0ee57852cdd92cf2d9c083e0d7416f15b4a90b6fd1ca48ff270c69fd6cf",
+        "Sub ADD_WHERE_STRING": "5069f545c50192e9179f65f93a5c6c9d0254281d8207a02eabd1e6daefebc0fa",
+        "Sub ADD_OR_WHERE_STRING": "343bc918928e7481b845c313386af3d489d1a5e02bc11c74496512249051dc57",
+        "Sub ADD_OR_WHERE": "50be77635f2b44874e9a56fb9af9b3dda663c4d9e0b362e23a8316bb114374b9",
+        "Sub WHERE_OR": "38c81a137f731d980c994a51cad7a872cc6452118d6da4830bf2304e275d34d3",
+        "Sub WHERE_AND": "da07df4337e126d5b13147f8bf5dba716664b8ee3a58732d84d03186b77ce68c",
+        "Sub ADD_ORDER_BY": "bc76971da9f0f2a0884fcf224f197bc4f4ed634e86657d219f23fcc712d50654",
+        "Sub ADD_ORDER_BY_DESC": "315658e19926fb3309c57b60d0ecfee4e9c9c67a5fbd1f109d646fa2c572669f",
+        "Sub NextRow As Boolean": "7c23c8a185ace06ea2ca53f3cb952a93c101f94fcd1f61d0f69b086dfe07e297",
+        "Sub SetRecord": "e4e8b0248d110a1ca7838879014a4cc5b4165f580a22304752e01068f42f1f93",
+        "Sub PrepareRecord": "f7871450e6f09720e77507897f5331aef0c885324c81ef89ca0bceaa909b6361",
+        "Sub PrepareForm": "8a780ebf9c2092731a68b4fe5f51c6e8fa1dd8dad3c7f94f81b6e99137b1662e",
+        "Sub SetFormFile": "b2fd392f256ae0dac35e0b9d03dee120adeb2028e7bc8c7d83c3bb61d0c343e4",
+        "Sub SetForm": "1beb08bfff5726ea09075d109b75315af9e6857380450da05df93133e4317ce5",
+        "Sub SetFormField": "af27ff9e3d78bcdede37785c17fd47e17a551c5a20bc0d79cdb7edeb39cb005b",
+        "Sub setPosition": "1f2d07c3940c60c0da577afc2e810bfda8ed34650e505109daea3bddea3d7694",
+        "Sub SetRecordAt": "069b38bfa20a1088c900e049011e794b7fa798292f343de22c8f0a25b983d094",
+        "Sub getPosition As Int": "d08e36bb2629322bf2fcac101fa7f7045c464dc5f0f1f98f82ee194efcc2e8d5",
+        "Sub GetInt": "f3e1ea6d4fdde39d916e421a6fc6862bb1bbf60166799d56cd7806aaac0e02bb",
+        "Sub GetLong": "aea030ab7ef2e3712342ab295b22a1554e164dcf0238e1c92ed9f84b4b70a50e",
+        "Sub GetString": "5654f823b2e60d7e21cb771e7eb04adb1d67fb0efceeaa8649d99f49120a445d",
+        "Sub GetImage": "9879bb62b62f2236059b5e750710b60afdce24e275ec9176559218afff8de981",
+        "Sub GetBoolean": "77cae1d05dabfaa3f2ee2b9abf50fbf75905fd3956b389f411e76208f633aa48",
+        "Sub GetDouble": "d9cf981a5ff1125e412a591c6b77f63e0387495cddb3dda563885d647495664b",
+        "Sub GetRecord": "89d9bcddc25dfbd9e6106c231a02c09a493c08f9dfe0ddd685ccc738f99be24b",
+        "Sub MoveFirst": "dbc7843fad38b55567f6e394dc79089cff4961e2c05e7fe967678511c994f648",
+        "Sub MoveLast": "b09943dec431e910a2b86392e379e9bf563f3d366cfcae26539ff0100f221131",
+        "Sub MovePrevious": "89da7b2d12511af3573b47ba5a5fd81a00e6876bd08286afcc74e2cfd8b4d4d3",
+        "Sub MoveNext": "632975ca452f5d66fbc62497f9f9733aeb2b530363c2cf7c91e52d55e171db4e",
+        "Sub findWhereOrderBy": "1dd2275b4dd078314de8fa06844dc2d64f1ed63fd6d98ff9b9a1e1fc839c92c6",
+        "Sub findWhere": "37612c0972e94adb2ccc10d2a86e0afe85c70149f47f85df39a307292ea6c8c5",
+        "Sub findWhereFetch": "042ba72d04b82b8634f0ed6ca4c8bb514d735e73477880b9116852b8e83eca66",
+        "Sub DELETE_BY": "2b971e124c19dbc0025386429bce37997fc05b4f6890e257c4036309796b5932",
+        "Sub DELETE_BY_STRING": "1fa620d153ea54bf297cee37d7542e12f9eb49b2c15b53566720ef317fb67b11",
+        "Sub deleteWhere": "7adb835ad3aa9258460ad48ba055577781ec9619f059ec548ede090c52b8e5ed",
+        "Sub DELETE_WHERE As ResumableSub": "c9a428c99c562ace8b074cab11117a074f673cf0d4c8243ad6eaf642a33d22b9",
+        "Sub ExistsByString": "b4534d2c4762357dd28e62553f3a9d541db69ab3f5d9eedcf5a7e56cf3dec15f",
+        "Sub ExistsByStringFetch": "69953af65ea007b140a16b77570ffada0c3ffc1bcb64eb5b3f29e2276fe380fa",
+        "Sub Exists": "db156ba329fc35a9e5f926398c197ab83900f96ba52cd4b0fa49a57d3644d4f2",
+        "Sub ExistsFetch": "cd954ab411cf30c8da6c1d7b5b28bdd33687c86708d0a857ac1ac06569d2d040",
+        "Sub ExistsWhere": "30b3c814558f4850d07e8c213b84cc2456d7de31880be277242af588993a3a83",
+        "Sub ExistsWhereFetch": "00f052938a5c6638df481475bcdf8f33f72c6a8f5dc16cab590fc8b6b79f97a5",
+        "Sub COUNT_ALL As ResumableSub": "25b55a9b1d9df4f3a3eefe57113d591829273acc2d122de7cda58fd629f2b860",
+        "Sub SELECT_WHERE As ResumableSub": "03eeaeb2ec23b127d1c501e1c52646d8d85bc873411b9694c5c307f1394cb08e",
+        "Sub SELECT_WHERE_FETCH As ResumableSub": "997ba02b31512040f1810aba62daccb062fab7b5fcd324be3059c6e699e317c5",
+        "Sub GetFirstListItem": "32ee7ef85c06bb178a046cfa047fa02f7bcd47b8dd4ef1883b6cdbaf6788538e",
+        "Sub GetFirstListItemFetch": "7f22f7ac87f07746773c815030436e85c596f2fa2fb275deeca094ae0278dde4",
+        "Sub SELECT_WHERE1 As ResumableSub": "9932e3be165b4715995dfffe1756f07fbdecf970930d4c23a19163a758de7f74",
+        "Sub SELECT_WHERE1_FETCH As ResumableSub": "ab01d740b433e04134fa9996c55694c48f98c737db9cd8d95dd9ee4d58b1fdb6",
+        "Sub SetRecords": "f578d2c878704cdf9051e1452ee84c43608c857ca8b98b199fc79fcbac77749d",
+        "Sub NextID As String": "c44a2885aa094fc9cb6376968af9863db9728132d0daa5a3aa179833ed7dc3ff",
+        "Sub AssignRealRecord": "1f5c9ae479e0264244df1ece93883a2f6ad4d550cc9f9abb2355b0303ceb8a18",
+        "Sub GetRealRecord": "170b4205016694a43fa0cdd38b7f78a7e27043445ac1e6f7878ed38222c8dea7",
+        "Sub CREATE_USER": "66ee2f5a3269055c5ed3496a7059038b3d2bee8622557ad06384e2058187193c",
+        "Sub CREATE_USER_FORM As ResumableSub": "209cbf360d0098981333cf06e2c54c0d6a1237e2005f1501ad875ebff115af93",
+        "Sub CHANGE_USER_PASSWORD": "cfa5c0bc7b9a98f595f6dc4edf601e969be2c22ece99b84285d5a55b19ede395",
+        "Sub CREATE_ADMIN": "457cc2ddb791689294eb376a213ab61da491fbf48a94eb9840e41bfb98d42bde",
+        "Sub CREATE_COLLECTION": "b88f44152a8c91e03a8f3aa241aa910566ca09d65e4d3cf963c73fd7104b4239",
+        "Sub Schema_CreateCollection": "dcebab6cd2f226de2f559bf5e295114b2fa6d44b2acc4ef78dee9d96d2ae42fa",
+        "Sub CREATE_COLLECTION1": "4f112f15093e07e1e914e5f8abc689cdeea60daf3e5c374228168ce3205e79ef",
+        "Sub CREATE_COLLECTION2": "30a4682183cbd181bc0742f01010bd0e01dca15a4b3b1d6f43f9311857ed0f7a",
+        "Sub CREATE_COLLECTION_ORIGINAL": "a51e482b62effa298383e80d0d059454d2802bb5eaa18f99cb6264ae56788dae",
+        "Sub UPDATE_COLLECTION": "0a0ab689958c271982d090925c3126df9c762a2f797e089986a0ca2887f99764",
+        "Sub UPDATE_COLLECTION_ORIGINAL": "8931ea714b0df259b4fed9a3a4ee47bcadbd542b6adfe580d3061a20dfe04713",
+        "Sub UPDATE_COLLECTION1": "e59b40665e5f98fb1eebbf18fc6e9abe47784776a7f19be72ae9e7e9752b7ddb",
+        "Sub UPDATE_COLLECTION2": "4eeb8c78f42082f747244244d307a4f2a60b64bbcae3f35774d12f70ca4a2962",
+        "Sub UPDATE_USER": "730f99fe348ee3ea4ae56529f44e7f36e483c247a56ac980f8c76e28a5657802",
+        "Sub UPDATE_ADMIN": "c9276a917b2dfc3d9c0e53099519f55dde1cd4954e6a2b7c32235bfcaacb9ac5",
+        "Sub DELETE_USER": "9683a3427a036842b04443f2f85547763d27c4d950d7db0e8450515c52a3617e",
+        "Sub DELETE_ADMIN": "f0c4dec68e8431db425ab93576edd0a066b6fd350e59b00f7898328229a0e9e4",
+        "Sub DELETE_COLLECTION": "68c9125d4da873670ac6dda5cffdf62d06a1a398d5d6c7d119ce5b4761c7db12",
+        "Sub USER_REQUEST_VERIFICATION": "31cc9272f59d9fdc3fd6c5be44188c025d60ab91dc6b28b9183bff64d44f7c7f",
+        "Sub USER_REQUEST_PASSWORD_RESET": "3319f176f72561d84516af72b505cf34fd1467bd3af97248644d418140cc7df9",
+        "Sub USER_REQUEST_EMAIL_CHANGE": "aae48e1fcab1038d5473d7b6b3c6dc652de1889c06066942e8d823fcfc676d80",
+        "Sub USER_CONFIRM_EMAIL_CHANGE": "73ab51b0b25307ee7ba006bcb71fcbbc09cccceec0bf677b66630f1a195af3c4",
+        "Sub USER_CONFIRM_VERIFICATION": "353e6e564687e00a19453b251c9ee62eb4f6912e3c4d7a5eabb83b853a8627cd",
+        "Sub USER_CONFIRM_PASSWORD_RESET": "fabe8449fdb87e8b8fffb52a23aeadad619ce805095ddaa902f62b5f28731e6d",
+        "Sub USER_AUTH_WITH_PASSWORD": "6c0868690f4f78bd6e44da068bb7bab17a5a0a45144fce66a852742b3462b78a",
+        "Sub USER_AUTH_REFRESH As ResumableSub": "99a46bffb776031f3179f7ca9fdc954cc943841fb890942aad1e36f759ad07fc",
+        "Sub ADMIN_AUTH_WITH_PASSWORD": "469460a5e5e7926c587211e0658a957980979c373ad9a9b3dd66eabc8d2403fc",
+        "Sub ADMIN_REQUEST_PASSWORD_RESET": "0ff58168990fa7e5e6eff5fcad0f197b68d6cae0fa0b6e64721cc80fdbea2acb",
+        "Sub ADMIN_CONFIRM_PASSWORD_RESET": "99850f0b726f2fb242b2e1325315de1f47223f895122f56db23fae7decf08a6e",
+        "Sub ADMIN_AUTH_REFRESH As ResumableSub": "9ec299929673944d1d41a413a104184d03c6a07b26e410c15984660331289817",
+        "Sub BATCH_CREATE": "d2f98fa9ae984b33753a81891b20e010d27deb366f3e88387af12ecc2302e95c",
+        "Sub BATCH_SEND As ResumableSub": "924f9c82b911702abf42fead16c29bfad61e95b29977314967055aef6bfad60b",
+        "Sub BATCH_ADD_CREATE": "ce2d5e9a4557bbad48e21c98f21d4d22d93f01a0e0048a90cdf55e8eed7093d3",
+        "Sub BATCH_ADD_UPSERT": "245a11771e7b3d99d33f5e3d9a46a2244d3c388504cfaed7830f0449a37eb5cb",
+        "Sub BATCH_ADD_UPDATE": "d2c6e130cd34ca872029565daad5376f82a9fcd302ad2bf191dd34bbdeb57542",
+        "Sub BATCH_ADD_DELETE": "d0f313b68c2025cbe1dc0b38bfc014a5a852bbc7725480e7ed8c72e21e2af3b2",
+        "Sub USER_SIGNOUT": "3c1c2562580f65e40a450c87c39b503d2cf17cff40222c7e636186832c880cd4",
+        "Sub USER_TOKEN As String": "0014dbfc32b2f63f9e3d527c9ded08b5cafd4e437543af58c48581321691dced",
+        "Sub USER_MODEL As String": "0668143fef5d0724c67e559c16c478089a0e677706ffc69562204fc0192df48d",
+        "Sub USER_ISVALID As Boolean": "3e68f3329ad20f7f0e22fca9b379c447a0ef55c0dcd5e69e0739cfa1b729e6bb",
+        "Sub SchemaToPocketBase As Map": "b83a636d7df362dd7b954e1a8e86c570ebd6411ce832e5de0f3b3d903bf27494",
+        "Sub SchemaRestoreFromAsset": "87696fed0a237ad5a951a0d274cf9d63b6e56dc88df6df7ed4ae520990f46585",
+        "Sub SchemaAddFromAsset": "fc1324275d642da20b61079a9954c911dae66ce2ea881a4560b18873abfefd36",
+        "Sub SchemaRestore": "31eea5abe75bef90d9fb918859fe07194b12ba1086f236acc5e38f70ec5ee582",
+        "Sub SchemaAdd": "140fb7826ff2e1e987b65af0f9db420f836868304d99c7d9bb49170997946d6b",
+        "Sub SchemaUpdate": "05d5370d8d2ed3638ee3bdcd2883da1e3223fa6c446c41533708dcf8628f15e0",
+        "Sub SchemaBackUp": "02f44d6cb9c9fde132d106526a9e00258181293d981553cf47e5bf0a046aa45c",
+        "Sub Download": "cfe9ef958e38d6c1817df53acb1ad90c93f38b858db7a9e85e85ea46bfab91e9",
+        "Sub SetRecordAsIs": "7096478a9442e97053dc4bbf8a8e2a6d9e3de9ab7616991f7b2101a562ca066d",
+        "Sub SchemaGet": "edad512d44ca9833f9c326da37c96f9ec0bd92740e617942bfa8f69cef6f47b6",
+        "Sub SchemaTableGet": "ca708edbfeb628c53a798e774c36add2cc5d6bcd0406b61670c6450c9bf6bc52",
+        "Sub MoveStart": "b157d4a3fd36a5a6932835a49b6167cf5306cbd7c5c1faacc9a22082efde0c07",
+        "Sub SetNextID": "c7aa7de2bd251bcfd7d7e199769d5192381e9836cc43306ba9e996d686d69990",
+        "Sub ADD_ORDER_BY_UPDATED_AT As B4XDaisyPocketBase": "25daffd6fffaa0bbe6e37e03c334656a9da73d8c5de3667cce93514a45f3d8b4",
+        "Sub ADD_ORDER_BY_CREATED_AT As B4XDaisyPocketBase": "91eca5f26ea57950e2dfdf7f1dcab2cf2b52e74b637281d41c76ad92e4b760c6",
+        "Sub USER_REVOKE_GOOGLE_TOKEN": "1c9c5b42931a489e7d96b47376e54be561e8b5b58e6a756666802167fef46cfb",
+        "Sub USER_AUTH_WITH_GOOGLE As ProfileType": "658fc72a4fa6d88bbb1b1308696ed036e3677091afd4d62978861632bfce30a1",
+        "Sub SchemaClear": "e7f79d4a606eaf785367928a734c3ac80aae155178450ddd5c7ab29f980a7163",
+        "Sub RemoveField": "28ae02ee5d6db43e7b57271aa8f650536ca11e96ffd0400f062fad39c3115b15",
+        "Sub SELECT_TO_VIEW": "e0f89456b2e74b6af482491de40aa1e7a9ac5af45f7eee91db2038d7d53b353e",
+        "Sub SELECT_TO_VIEW_ONLY": "3f7220f9a63b113006cdc9fe582acc90c68ca0cfc67f8b78bc4712c7c7e9a01f",
+        "Sub orderBy": "793415531d898bf1122ce35cc8e3f370b6c403bcefaae848aa39e12e621492dd",
+        "Sub groupBy": "9fb631ab532dadbc132db2ae4348f351e5f30be2a389756d9ccc423cf977239f",
+        "Sub orderByDesc": "e7d74f1e8aa5829054adae11b2006d7a544e416158cee5054709fdad3ce09245",
+        "Sub selectFields": "8c8870c383943e461c6798f7caa94e2f60c028ff1bcf58a337ddd740c1b9099c",
+        "Sub whereEqual": "cee8f42a1bd0c3b8cc56d08e5de7e8c60af19f797b06b7af0f3282cac9b5be13",
+        "Sub OrWhereEqual": "c982c0b0b2b67acccbfbb3342fa46b7a4b884981815a875425dc2db5eda7b140",
+        "Sub whereGreaterThan": "dbc43a3051158c4dca0e9f4fcaa4649985ec75be0f341f42a2911f300d1c2263",
+        "Sub OrWhereGreaterThan": "1b26920107dd6d0d28c01ac94a7886c3c9c4b0a8861b59392e5cbd0e1ef27dbe",
+        "Sub whereGreaterThanEqualTo": "2b2e89046a6a04de2e80cf5530c046760e350898094682ae5beedf84b7d93a5d",
+        "Sub OrWhereGreaterThanEqualTo": "6f314c778cb48e6e96b90d83c56201a9659a50dc7702eb2e9566bdcc9e428aa9",
+        "Sub whereLike": "755ad29140ee6b010d9a9d6c2d117d892602bcd73dc71157f820150ffe894518",
+        "Sub OrWhereLike": "4b09388dddf1f6871b06843b2a04e49e354ca85e7d38f7ea9fbbaf8b3ae2c6a6",
+        "Sub whereNotLike": "2ad94a7ce3c9951e5f3e2afd61b40c53b8a54b32ac5720ddc7e53cc7a94b80df",
+        "Sub OrWhereNotLike": "2da9b0795e8dd7a9c7baa0e1a45517f0444223f265911d9d921d915f6b17e942",
+        "Sub whereLessThanEqualTo": "d7ca0b86bd8d20c87cd2aa92d6fbad75880398bc9ecbbcdf5e4763fbe6cecce6",
+        "Sub OrWhereLessThanEqualTo": "668c5edc7c61fb5e93519f22d3f0c0fbc8baabb0d0bd7bf8d907ec642be9636d",
+        "Sub whereLessThan": "df53174a09757f5cddc6cf62806228a9c929cdb0f6268120043a08a7908768ac",
+        "Sub OrWhereLessThan": "cbdb71e7f5d1e43a064ef5197f4872f4f653669d49d68c1c990452b30cae45c4",
+        "Sub whereBetween": "cf74b9233b45e38642f684b681cb256dcf210d033eda8695c32a41c73610c954",
+        "Sub whereNotEqual": "4c4e5bc4db3e6f1334d7eb19968e09301bb8efdf2b46c771d636cfc4e5214f96",
+        "Sub OrWhereNotEqual": "e03ccf512b11cc31164acbe89a88d33691dc2c4ef143282f83b4c8348f875457",
+        "Sub SetAuthorizationBearerToken": "a5a41a75b2512e5d37b32da9d8b318718f717a68845a73b64311470fc6291d14",
+        "Sub CREATE_VIEW": "ee08356cabbd3dd19e355a2c26973cfc58f2fcb236614f2a1d58e30b8f74df08",
         "Public Sub GetJWTPayload": "17d3a460126ff2b147bcb5ab2233d287b6288d0bdcfd438fdf943957882e69e8"
       },
       "api-verification-status": "extracted_from_library_source",
@@ -6067,16 +6415,17 @@
       "styling-verification-status": "not_checked",
       "demo-evidence-status": "none_found",
       "demos": [],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyProgress": {
       "source-class": "B4XDaisyProgress",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "f1d273da696e283971b9adba5e700b8b6d7b83be7468347e6c63490a680550c4",
       "member_checksums": {
         "#Event": "4c747fa9c0ada11c6b2874cb07c855bebb957ba41d735d6ade8521f7d20908cf",
         "#DesignerProperty": "85fc3f506617d9285b83c2b1e2ba1b77cad548978c9164b5d52b619beeae4f1a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -6155,16 +6504,17 @@
         "B4XPageDrawerRail.bas",
         "B4XPageProgress.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRadialProgress": {
       "source-class": "B4XDaisyRadialProgress",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "283d47d3556e7393396ca0c699ceea7cdbb70c7b4b380243ee5a2f87e9abe7af",
       "member_checksums": {
         "#Event": "70373321dfb96ad03c94c758bbdb344d353bba69a2159ab753ff305ee35d303b",
         "#DesignerProperty": "2c683878deaa4b7e17c22fd2e14fb8784c0bc237d4165a4ed09d746ec228c634",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -6245,16 +6595,17 @@
         "B4XPageRadialProgress.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRadio": {
       "source-class": "B4XDaisyRadio",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ff14788046dd6740664f9272ef1c0f3279ee948229a90f177d80e393010b042a",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "1e54ec7733ce8dc559a2d7602a11a2970a19307683156ee35d8c8bb95e6c09b5",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setChecked": "0540d42bf5a838898b74e2ebe3a058c5b06351b9c9a4eb5a1ae4897cddf7dc3b",
@@ -6334,16 +6685,17 @@
         "B4XPageFocus.bas",
         "B4XPageRadio.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRadioGroup": {
       "source-class": "B4XDaisyRadioGroup",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "4187d2d28861bb35d5a3657a862cb6bdd0313bec544262a321265d537952c546",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "692d357e551fd31c6504b67c2a6415e56a604b7e118e5489799c97dd347553ac",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -6450,16 +6802,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageRadioGroup.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRange": {
       "source-class": "B4XDaisyRange",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "f738db00dbc390b92405517ef8ae19c5acd63e824eb7fba745dfeea37423e72d",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "7c4c3354962406665a109e5991fa21e35fc08f8d877b60df110f7667b7c0af35",
       "member_checksums": {
         "#Event": "2f4cfebf3046ccb039fbfdd4578303caaf89d487c5c77724ad99df2ebeffcc6a",
         "#DesignerProperty": "5665384d50fec989626ae6eaf6553bfc4fd55e14aeb0c2c610e5a0af80a755a2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setMinValue": "6d683e206dcd8fd3b6d81147b35d300386990ca224c12311808e9a1d513b249b",
@@ -6566,16 +6919,17 @@
         "B4XPageSignaturePad.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRating": {
       "source-class": "B4XDaisyRating",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "ccf86a1d138ddb2e8bef5035e9693fc3f91a0ed09516c5f33f36534c59b23c7e",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "9ed03d6fecbf8d6354cf729785f189187ebab0453a956c6d86f3f27262245b80",
       "member_checksums": {
         "#Event": "409ce8f13d55d072d20aeea87fa6621b7c4aede5028d325813ca4d45172e5446",
         "#DesignerProperty": "a861fa48c77f18e7c2c8376dca0e4df0c236b3cb35eeeca0c0b5224f59f03f6e",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setValue": "7a2805659902e96fd28c5bd44275366fb0fed937e82fba1822960b4588a155a9",
@@ -6661,16 +7015,17 @@
         "B4XPageNavScrollDock.bas",
         "B4XPageRating.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyRow": {
       "source-class": "B4XDaisyRow",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "cc6464a79b93adc235bd573b53da813765f4146232e03514124b27b50eff33e3",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "064dfe29f8e44186212ce82d5f8fa86187dc70ca3ca11ca3d3d397423bc98577",
       "member_checksums": {
         "#Event": "314cb95d0724c34a3c875613c7b4673ccc22a7ce102024bd3ff72f1c3c46f62e",
         "#DesignerProperty": "90e72b6d8c7c902b3b3f120210df31b43572d27ed1e3393c08a858f81cb3b6f4",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub getRowHeight As Int": "6993bd5423839da1ba868eac76d76346ddb9cf242aa500023b231407d0bea05f",
         "Public Sub setStaging": "65691ec335931d39e34757c04dbb84d0de852fe69b1c20a36f3352cddc299622",
         "Public Sub getStaging As B4XView": "f6ddf17645bc41c9aef04056193f22a5bd1bd143948d38c19f4408341ba808d4",
@@ -6712,16 +7067,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageFlexLayoutDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyScaffold": {
       "source-class": "B4XDaisyScaffold",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "ac1a1ccdc4fdd555a7bdc96858d43e87e31ab0fd672a6f0f3a82bb874ba9d674",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "770cd486711734175d71fbbc47e3f9f01da52549aed98b28a6edf0a42955c4e8",
       "member_checksums": {
         "#Event": "ad39185d5a3404653375785c012b72068480b4cf803325a229856cda5599c864",
         "#DesignerProperty": "c87d2ddbcd3f03b319aec0c131f2a8ad8247c66254ea28b7753dc0410da12aa4",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "b307fdf67433748423178b69e933747f425f075d2b11adcb6d49e86c6575d958",
         "Public Sub DesignerCreateView": "b940abc1fc399f3a537028470d3b4d320720ae303e1c1e5ad3690fe0c9da5c15",
         "Public Sub Create": "ea311d7fb50d6653ff2b5d316ae874071b7c9c6765d3f5a5cfbcf93a00537922",
@@ -6769,16 +7125,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageFlexLayoutDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySegment": {
       "source-class": "B4XDaisySegment",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "d5f83883067cb4612217aff1aed7ccf4f502c2a8459130abb10470a722ec9564",
       "member_checksums": {
         "#Event": "d6a92907698d91a76bf41f21b59d38e97ede3a6d4ff2b6bb47ec7c61acf73d04",
         "#DesignerProperty": "37559168fac7d08003b6294fbfa8d86f87e657f8ebc5265bad7a873a689be951",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -6841,16 +7198,17 @@
         "B4XPageSegment.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySelect": {
       "source-class": "B4XDaisySelect",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "1c5fa62b8b5ccafddc0c2fa6af59eb6eb3c5e784031b8edad80680b89445e91d",
       "member_checksums": {
         "#Event": "e69236961857b58f33b31047df34f48f1933698044c000fe4a9965d926daa6a6",
         "#DesignerProperty": "1384cfc895c33f588b266d44a02c44fe8d4ccf3c2ab8881536813364459d3d9c",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
@@ -6950,16 +7308,17 @@
         "B4XPageNavScrollDock.bas",
         "B4XPageSelect.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySheetModal": {
       "source-class": "B4XDaisySheetModal",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "2d3c94cb72bbc77b9423743e37f0d9c2eb7846a0a833bbf428421de816e7ac23",
       "member_checksums": {
         "#Event": "e2b91f5e775fb586a9a561649dc61549190ccc107868d83dfc59e570b514a74f",
         "#DesignerProperty": "13116ab4fa7994c83e6927de67ab3f47d043640f36a461c6c79ea630d828d260",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -7021,6 +7380,7 @@
         "Public Sub setBackdropOpacity": "1d7c0438966a10f94266b8312370366373a2d794b7979f7b1cbe0a1725e15093",
         "Public Sub getBackdropOpacity As Int": "85eb694694c8660324b3b477bfc4f8037b69e4037046f30287cc055187175db8",
         "Public Sub setBorderColor": "4f1a20a57b54af7a8971d9bb2db05c6a40cfd5c42d2b35ea4db1849ddda9512b",
+        "Sub Close": "f304596ef94462b15d6a04acd5823acfebdeb3c47137d215d6520d7d87adebee",
         "Public Sub getBorderColor As Int": "f602dad7c11c23a216b902380c1052768eaf9225539a00d4a4372ccf723b2825",
         "Public Sub setBorderWidth": "c8b2569bf18f62cecbbb8c17d324079cb63ac26ff2d74633b908f12608e423b0",
         "Public Sub getBorderWidth As Int": "06f6c4021fa1faa85cac3d7c85b00d1dcff207c73f1779749a007c7c56e2ddb4",
@@ -7062,16 +7422,17 @@
         "B4XPagePicker.bas",
         "B4XPageSheetModal.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyShineButton": {
       "source-class": "B4XDaisyShineButton",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "c764da23248912ff3216c8ac5c6cd3ac4cd44ae1c0dc04b2c971fce8a798a1d8",
       "member_checksums": {
         "#Event": "efd75b23caefd22eb32543637812ec31065295a774d9bcc825af57c16000b323",
         "#DesignerProperty": "bcb7267f281a58bb23daa4752796303548befbff8e1ead4259d2310579d69354",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "c1447fe3dd2f95fc683c7e64ba54977e53e98c6560d8c82092761656bdbe9e07",
@@ -7144,16 +7505,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageShineButton.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySignature": {
       "source-class": "B4XDaisySignature",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "6053ff75e25abafd78a601a7eb186a15b97f56730c5f480083859cb7e34fcb13",
       "member_checksums": {
         "#Event": "a2d20311acda2a4b32693585999d9232eee8fd56c0511a6a25aac21250f54373",
         "#DesignerProperty": "a6b781eb4e43e580c79933605d3502e1999bf35623fe080fd8b5b0504d1e384f",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -7276,16 +7638,17 @@
       "demos": [
         "B4XPageSignaturePad.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySignaturePad": {
       "source-class": "B4XDaisySignaturePad",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "08557a58013a4418762ef1f8950fac2aa9c68151f174b87f7a2d0e26162e0e93",
       "member_checksums": {
         "#Event": "a2d20311acda2a4b32693585999d9232eee8fd56c0511a6a25aac21250f54373",
         "#DesignerProperty": "1927b66798b2a5a14c575c4ea1577599d6febec9d47bb8e2525b32d8ff089f8a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -7366,15 +7729,16 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageSignaturePad.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyStack": {
       "source-class": "B4XDaisyStack",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "cb1fb0db208600958fb4cc57a4efaad48ee055cdf2daba228aec373d017d454d",
       "member_checksums": {
         "#DesignerProperty": "8702ead28599ea98c006c14a382b13367e589fc48930866d3d1f33bb380323c6",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -7383,6 +7747,7 @@
         "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
         "Public Sub View As B4XView": "7be5d04118b589983ae2d9eaf0f185ce8e4e3f8622451f14630b4b417967f55d",
         "Public Sub AddViewToContent": "872b0c1bf8ce8d23a306ab215bdb909084b9467dec20f4bdb92501fe30f11086",
+        "Sub IsReady As Boolean": "ef0cc57a2f92bdb6a69a256866b6336c2cdefb21a0e004c8f854127524ff257d",
         "Public Sub AddLayer": "5ac74c652af9843fed5c4a2ac2b536395d76c85846ce3a58bfeb7636bb01944c",
         "Public Sub AddLayerWithTag": "4a7d43c29f8ee7087fbac3a16307ee359cd0e4ca8e16f4245198f85c8a8f0ca2",
         "Public Sub SetLayers": "48ecd19bec802e7fda8231f6f9d15a08371ec03d3d7f3cfbfc3b52849c6f568d",
@@ -7441,16 +7806,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageStack.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyStat": {
       "source-class": "B4XDaisyStat",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "06ca95a0b8725cb645066251abbf83e73e13a25ada7245301d03dd583627e9c4",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "d8e2501b5bde6ed0ba9a57b4dae81d59fa449448fceed2f7e9fa83b3da86ce76",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub getContentWidth As Int": "0cdd62985231b9d38d359539a12611e7868b347ec3a35f51f485371234d65b11",
@@ -7507,16 +7873,17 @@
         "B4XPageDrawerRail.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyStatItem": {
       "source-class": "B4XDaisyStatItem",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "93fb40426c7d2ccc37e4c85afc9bcfeefad1aca31a0945d15c0ccc3281b07494",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "9b1d8f9a9bc110eced4cdcd04959d0c68fb86dc93a043fd7540db9eb84d453df",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "02d0e6143ef50b9abaa5c0917f17e46bdfab1c5881a1982583168bf61f042a6a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -7612,15 +7979,16 @@
         "B4XPageDrawerRail.bas",
         "B4XPageStat.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyStatus": {
       "source-class": "B4XDaisyStatus",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "391829607cdaa96acc895454d1cf365a9c991eeeb96b50b89bc06b9f2dd1f94b",
       "member_checksums": {
         "#DesignerProperty": "e7f8779b070c5ba103e53c9efc83d708ba60170685b2cf266dfa05d0d277d96b",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -7678,16 +8046,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageStatus.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySteps": {
       "source-class": "B4XDaisySteps",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "b518556625830d6e2fb7b854b442a31ea474255ae00ff97137edb7c504396cc4",
       "member_checksums": {
         "#Event": "590533ae5f4be7db87034ba0968ddbd6bcecc19cf6b016b16ee605dec839a5fd",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub MountDeclarative": "02fcc717a68f32eb8c4aa4f1acf211f8258a90ea029d73f21f5fccc52df041c4",
@@ -7751,16 +8120,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageSteps.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySvgIcon": {
       "source-class": "B4XDaisySvgIcon",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "52097d05e948facdea8c334b09d2d3ee04b37b0848b8f771b6cc747754d04235",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "9f275c23ee0607c066493de7c8fa999faa524dd8a06cc34a9c74ee1020e62ec9",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
@@ -7838,16 +8208,17 @@
         "B4XPageNavbar.bas",
         "B4XPageSvgIcon.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySwap": {
       "source-class": "B4XDaisySwap",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "cc99ab5fc7346da8b813e35e9c13e03389e38b6d6213e46062d10aab4615a17b",
       "member_checksums": {
         "#Event": "ccb39515db146370e30cc166216301dcd8e61562e395151f05671ea60c775138",
         "#DesignerProperty": "e96e17f6e163c1174f5da5c9d15a89c70f1dcb71c710caaff4e46077f2f3630d",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -7921,16 +8292,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageSwap.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySweetAlert": {
       "source-class": "B4XDaisySweetAlert",
-      "source-commit": "unknown",
-      "library-version": "0.98",
-      "checksum": "f2c5a3838b0fc5e34ecba9ed1357e7a87875f209f901714103b5b8ff8edf24ba",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
+      "checksum": "3032ffc8f8017edbb87b48779e05c5e69d03e76d6c5c4ac22de9304cc68e7e57",
       "member_checksums": {
         "#Event": "c4ed1a3f77fe997d53a2bb24d5688a6a0e07055f39446ab7d93e5c190a081a52",
         "#DesignerProperty": "d7ea9693219126c2da43a0f9548f259f9bd0d3e2e9313045c0016027d7ff02b8",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "d937885cf19039870a037ec6798ed06a5b634158487f1c89facf00eb43574f77",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub Refresh": "d2376e728ce7bd5840061b3e8a4be16466e7fab7f74e4c7bb7c0834f1cf6645a",
@@ -8048,15 +8420,16 @@
         "B4XPageSweetAlert.bas",
         "B4XPageSweetAlertInputs.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisySweetAlertIcon": {
       "source-class": "B4XDaisySweetAlertIcon",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "39219bb2e354e74d2a0bdbd154f6956325d576cc07d94d985fe9d616c20f5749",
       "member_checksums": {
         "#DesignerProperty": "168ee14f0bfb2791fe8393263ef62c4f3baef360bdc5990dd08f667ef33b51f1",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
@@ -8097,16 +8470,17 @@
       "demos": [
         "B4XPageDeclarativeDemo.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyTab": {
       "source-class": "B4XDaisyTab",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "5822ba2051323c256813ef098af26161f3cde5a86eb710ca4120646f520859a8",
       "member_checksums": {
         "#Event": "058bdcda83773c0472db3d1cf7c8c6511f439d3434f8d3cf1ad1ce9eef4dd02d",
         "#DesignerProperty": "447845d153645911d437b990f7505f276b90654c78b1b4c28dbe8e2acb5ddf71",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -8175,16 +8549,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageTab.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyTagSphere": {
       "source-class": "B4XDaisyTagSphere",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "b67549e5bdf95c929e8ea686ae513bef11b470125732fdbda7a89ace6212760d",
       "member_checksums": {
         "#Event": "f532d76d4ad1b9f064ccf9b2c8c1e5851ff7acf93f6684a869f8247d5fd12b3e",
         "#DesignerProperty": "0d8456ce14373b4d0fce6b98f53f5ac2ab669dcf6237ce7772649e4173d08eda",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -8253,16 +8628,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageTagSphere.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyText": {
       "source-class": "B4XDaisyText",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "5db6f9fa5eb03b55d45997fcd72237412a8c970253a2c1e389cde70d356bb32e",
       "member_checksums": {
         "#Event": "4af0c25f8de8e8b4cebd74eaff1503b23965b8aef3e46a56b8801a0f7a0f0024",
         "#DesignerProperty": "89c4d847e0a800d4feb94f708a523cd9477213b48217e2d89a491e3392dd0c31",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
@@ -8443,15 +8819,16 @@
         "B4XPageTooltip.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyTextRotate": {
       "source-class": "B4XDaisyTextRotate",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "26963b534d9c5e6c84b53dfcddd1eaa6d9c9e36c6cc1125175830f5373297150",
       "member_checksums": {
         "#DesignerProperty": "e18f6087c91d4750e52000251dbe1b84607b270b04959b7693cb893963097aa2",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub UpdateTheme": "7d4f9e58ce817fd55b5952855ed079424541df2dfd6c6e3be5fad4b52877f22e",
@@ -8499,16 +8876,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageTextRotate.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyTimeline": {
       "source-class": "B4XDaisyTimeline",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "186462b5fee45340f92a9ab549a120a15296c93393c50f27d69606475756a929",
       "member_checksums": {
         "#Event": "ec918c40af54a0ebaf2dc2fc5dd88f0f20bd00dc9c4fc80cd98d1945265e69c3",
         "#DesignerProperty": "f79e572d937b11dedf9575bcc3ca6456f77dde4f477968c4fc16cb5b128f4b51",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub AddItem": "5e2dae196c2c32efb1030adc13cf2a189c0f462c87ed0eb1ae8cca1a71af0628",
@@ -8575,16 +8953,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageTimeline.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyToast": {
       "source-class": "B4XDaisyToast",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "ed5c9fc8158499662051f1107afcd15a98919d277fce8347b2fb8a3ac3f9d913",
       "member_checksums": {
         "#Event": "6fc5ff734852cedce49e295b33996ad0cbad6062e22c3ae9f86de0274cd08e50",
         "#DesignerProperty": "bd7e54d50eb94d91018ffd88a8a4348c0f5ade07f49e5b15e2553818b4664fa1",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub CreateView As B4XView": "1f013c6f4d37d785703c11c89dbea760f6d0943cf451a8867452803fc0766e7c",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
@@ -8639,16 +9018,17 @@
         "B4XPageTagSphere.bas",
         "B4XPageToast.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyToggle": {
       "source-class": "B4XDaisyToggle",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "811d9b6e24150eb671e66ee9c5c1cd03ca05dd63019d740490c4dedd2ccd9d34",
       "member_checksums": {
         "#Event": "49a4b0fb3558efff5deb39a4c43ef834878666d0589d8f8f85c40657e52eb8c5",
         "#DesignerProperty": "08ce49b554e205334252ac28cf8d488677c4ff95f9b8f24ea02b61bf452fd08a",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub setChecked": "0540d42bf5a838898b74e2ebe3a058c5b06351b9c9a4eb5a1ae4897cddf7dc3b",
@@ -8736,16 +9116,17 @@
         "B4XPageTagSphere.bas",
         "B4XPageToggle.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyToggleGroup": {
       "source-class": "B4XDaisyToggleGroup",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "adf87b46275cdddacd23bf11b4de8ca7a9ead5ae77727e23e34dfac6d16ececc",
       "member_checksums": {
         "#Event": "2cb1a5ce383a092fd9eeed315ed7cc193d4e47b44995c42b075ab0e6702e0467",
         "#DesignerProperty": "b124162864af053cf1c138440724f26d486c59950b63f8532acca8311152a9f5",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -8854,16 +9235,17 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageToggleGroup.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyTooltip": {
       "source-class": "B4XDaisyTooltip",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "46ddfb9aa045c45b84bbfefdf4644f0601d030c54ec09460ca85398e99e2dcc1",
       "member_checksums": {
         "#Event": "d8c080b2443d64e0a056b7d166726671ad72aeba181ae60e151bcbab6fff58f9",
         "#DesignerProperty": "389159d7d3fea0973ead61fd4492722aea28ecf14a0676ccf9ed04a4dd83691d",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "f6541cfdf80d4c263db917c5264d8459946a21bd9a6620bd0e2176fccdf86d46",
         "Public Sub DesignerCreateView": "e5c195b9eb3a2c6642eaba626e4a8110955df393bd562b7c3a4abd50e275d4e1",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
@@ -8922,19 +9304,25 @@
       "demos": [
         "B4XPageTooltip.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyVariants": {
       "source-class": "B4XDaisyVariants",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "9f59048f0755c7bc3d0dd86751df1128c35eb7ea7cef8684574175238a0ae6dd",
       "member_checksums": {
+        "Sub Process_Globals": "968713b67a321cd61ea318eeebd72c3857dbd5b182603a0f8448783fc13bc99d",
         "Public Sub HSLToInt": "8df32673bfc26f650bf488da517e3d822f3baa9182d74a26c0ca110f8bd22f29",
+        "Sub isBase64": "89a1af8eb412ae052a7a8180465fa6673318345eae3a3d015d70dbfef9bd1a78",
+        "Sub ConvertStringToBase64": "44e134154243802047cb3b413fe9c04a402e40edf09053895c2eb9247b9f7b46",
+        "Sub ConvertBase64ToString": "8d699ddb6cef9ddf0d349693b9ffcf26928fd431adee83c4ab518815b194a9b5",
         "Public Sub SetTextOrCSBuilderToLabel": "3e98d2a40bb9372108e3c3c8869c6564b7d1dec2dafa81b42dcace5a9cba52d2",
         "Public Sub SetBitmapAndFill": "4d8453f1f42ee1c463d8c710609aed503df32affa8574f73801d9600bedec5b8",
         "Public Sub CreateLabel As B4XView": "cc5e203b25676d35876bfd1e95799989b54fa242c6674c4d8402aafad1faeaea",
         "Public Sub CreateB4XImageView As B4XImageView": "581932eab9a4ba2dcc2d93707b54b560efe82ee5a77c98428df980ce7ea139d4",
+        "Sub CreateHaloEffect": "814c631c4f59da9c740f657ba885c24faa22d3f50ed600eaadabf7d6416a81fc",
+        "Sub CreateHaloEffectHelper": "0fd6caedbdcb21926171d270eaf236ff471deae6049581378d2ddcf9b92935e9",
         "Public Sub GetCheckedRadio": "68efe20b3e85b74dcb82a405f8f7269508b6039921302152c47b9d629d16e9b5",
         "Public Sub CreateRipple": "9d3d109fc7f4518542c571c62b5f5311e4d0e8b7e02b81eb599b604345dce75b",
         "Public Sub GetCheckedValue": "598dcb364fc5c9a58640da77c94c01d04a5f5ceb3c0477968b31cd8ffc4c2ea3",
@@ -9023,6 +9411,7 @@
         "Public Sub GetPropLong": "36ef82378806d42d0b6443faf0d9b370b7ff5ce7bd2d2a5e11e9dbe9936f081c",
         "Public Sub GetPropBool": "76a7cfafeb50b8ae4fda979ae5ca56fed3325d07dff1c346304d04aa0b9fd4f2",
         "Public Sub GetPropColor": "9a3563710bb79e9da0894f97de0950b112bf535a2bc6965cc8fd0c1003e04fcd",
+        "Sub ResolveColorValue": "873ada08a5f040f7d46da3762d197a50ff81960bf7c6a2aca6121c2fbd8f0fc7",
         "Public Sub GetPropDip": "3a5e1c3e217e955e4c04d9eca05cadaa8a73bc487a297e9b3d67a966cb680c27",
         "Public Sub GetPropSizeDip": "bef1021a16f2d2858b72745881a89b1160565d6063d80c35d50a0c0d466512c6",
         "Public Sub TailwindSizeToPx": "16873b60bacf35fbc225accd58dcad4299c4c06c5692323770b426a11254bffb",
@@ -9086,6 +9475,7 @@
         "Public Sub ApplyEditTextBorder": "de67f1af3ec4c65e8ea6af7984979377985aeefa41c53c7e17294c7939ae08fa",
         "Public Sub ValidateRequiredControls": "d823a1bfc55aa2ca5198249d86b31e357ec732f7f3fd042da40290f48235dc41",
         "Public Sub ValidateControls": "c5d71ed6d7d46786595884d24b8a78d6360687fe8c2f3430119dbdcda574e8fc",
+        "Sub RaiseEventIfSubExists": "b9ec58872bac1828c82021ee5ec2913ec32f8ea2d791f4d9d7e99ee5f2eb562d",
         "Public Sub SubArgCount": "e16461969603faa2552d987ec6cf72fe0e3137363568718c61ffdcf12144d845",
         "Public Sub RequestDisallowParentIntercept": "e8f927fcb86010253ad12cc3dc97fc1d8e7f7be55911ce78b32b4b4b1ac4bbe7"
       },
@@ -9132,18 +9522,20 @@
         "B4XPageTagSphere.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     },
     "B4XDaisyWindow": {
       "source-class": "B4XDaisyWindow",
-      "source-commit": "unknown",
-      "library-version": "0.98",
+      "source-commit": "c23cde79",
+      "library-version": "0.99",
       "checksum": "677e0062f06cd0a683c15464bd6fab8fb6db242eff8f1b3952df708499243799",
       "member_checksums": {
         "#DesignerProperty": "9ebf506974a92178d59afa8b679a374768b4505edc6e72aa0d0ad46edc6f706f",
+        "Sub Class_Globals": "0d20568f5a309ad01550c33004197ec44d27e37eda5989b39e8f40da0d15ea43",
         "Public Sub Initialize": "1eeaa14d5c4542ac373f425f8ab0d90f390efaa8ed30d8203e74e5ed0ccfeb2a",
         "Public Sub CreateView": "bd05f0e70c9d1a592f0f70f4a1e37720d54af5c9c3d99570f8a3a2b22069670d",
         "Public Sub DesignerCreateView": "6a3038994582ef842ff7cdaadac21192468c2376d9eb757eb66f22ae6c257211",
+        "Sub ResolveColorValue": "873ada08a5f040f7d46da3762d197a50ff81960bf7c6a2aca6121c2fbd8f0fc7",
         "Public Sub Base_Resize": "521c648daffbd557f51a3425866f12eab716c471be81f24e65b5adff462c2fe0",
         "Public Sub AddToParent": "3bbb65d7b80d5379f4d6ddae09650365a1a1110ae83eeb8ef23019d61e95386f",
         "Public Sub Content As B4XView": "388f795222f67cf21e7b3150d5e9321f857bb034c535b738417737bb41a0185a",
@@ -9208,7 +9600,7 @@
         "B4XPageDeclarativeDemo.bas",
         "B4XPageWindow.bas"
       ],
-      "generated-at": "2026-12-02 13:37 UTC"
+      "generated-at": "2026-12-14 16:12 UTC"
     }
   }
 }

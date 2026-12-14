@@ -79,6 +79,7 @@ y = y + 200dip + 16dip
 - `Initialize(Callback As Object, EventName As String)`
 - `CreateView(Width As Int, Height As Int) As B4XView`
 - `DesignerCreateView(Base As Object, lblLbl As Label, Props As Map)`
+- `ResolveColorValue(Value As Object, DefaultColor As Int) As Int`
 - `Base_Resize(Width As Double, Height As Double)`
 - `AddToParent(Parent As B4XView, Left As Int, Top As Int, Width As Int, Height As Int) As B4XView`
 - `Content As B4XView`

@@ -281,4 +281,5 @@ mainDrawer.Toggle
 
 ## 7. Public Fields
 - `mBase As B4XView`
+- `ExtraWidth As Int`
 
